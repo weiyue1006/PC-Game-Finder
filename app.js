@@ -1360,4 +1360,304 @@
           </div>
           <label style="font-size:12px;display:flex;align-items:center;gap:6px;">
             預算上限（USD）：
-            <input type="number" id="budgetInput" min="1" step="5" value="${state.budgetUsd}" style="width:90px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background
+<input type="number" id="budgetInput" min="1" step="5" value="${state.budgetUsd}" style="width:90px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft);" />
+          </label>
+        </div>
+        <div class="progress-track"><div class="progress-fill ${over ? "over" : ""}" style="width:${pct}%;"></div></div>
+      </div>
+      ${rowsHtml}
+      <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);">
+        <h4 style="margin:0 0 6px;font-size:13px;">備份 / 還原清單（JSON 代碼）</h4>
+        <textarea class="json-box" id="wishlistJsonBox" placeholder="可在此貼上匯出的 JSON 代碼進行還原"></textarea>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+          <button class="btn btn-sm" id="exportWishBtn">產生匯出 JSON</button>
+          <button class="btn btn-primary btn-sm" id="importWishBtn">從 JSON 還原</button>
+          <button class="btn btn-sm" id="clearWishBtn">清空清單</button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("budgetInput")?.addEventListener("change", (e) => {
+      const val = Number(e.target.value);
+      if (Number.isFinite(val) && val > 0) {
+        state.budgetUsd = val;
+        safeStorageSet(STORAGE_KEY_BUDGET, String(val));
+        openWishlistModal();
+      }
+    });
+
+    body.querySelectorAll("button[data-rm-wish]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.wishlist = state.wishlist.filter((w) => w.key !== btn.dataset.rmWish);
+        saveWishlist();
+        openWishlistModal();
+        renderCurrentTab();
+      });
+    });
+
+    document.getElementById("exportWishBtn")?.addEventListener("click", () => {
+      const box = document.getElementById("wishlistJsonBox");
+      box.value = JSON.stringify({ budgetUsd: state.budgetUsd, wishlist: state.wishlist });
+      box.select();
+      showToast("已產生 JSON，全選複製即可保存！");
+    });
+
+    document.getElementById("importWishBtn")?.addEventListener("click", () => {
+      try {
+        const raw = JSON.parse(document.getElementById("wishlistJsonBox").value.trim());
+        if (Array.isArray(raw)) state.wishlist = raw;
+        else if (raw && Array.isArray(raw.wishlist)) {
+          state.wishlist = raw.wishlist;
+          if (Number.isFinite(Number(raw.budgetUsd))) state.budgetUsd = Number(raw.budgetUsd);
+        } else throw new Error("格式不正確");
+        saveWishlist();
+        openWishlistModal();
+        renderCurrentTab();
+        showToast("已成功還原待買清單！");
+      } catch {
+        showToast("JSON 格式錯誤，請確認完整貼上。");
+      }
+    });
+
+    document.getElementById("clearWishBtn")?.addEventListener("click", () => {
+      state.wishlist = [];
+      saveWishlist();
+      openWishlistModal();
+      renderCurrentTab();
+    });
+
+    openModal("wishlistModal");
+  }
+
+  function runQuizRecommend() {
+    const mood = document.getElementById("quizMood").value;
+    const length = document.getElementById("quizLength").value;
+    const os = document.getElementById("quizOs").value;
+    const store = document.getElementById("quizStore").value;
+
+    const moodGenres = {
+      any: [],
+      story: ["Role-playing (RPG)", "Adventure"],
+      action: ["Shooter", "Hack and slash/Beat 'em up", "Fighting", "Platform"],
+      brain: ["Strategy", "Turn-based strategy (TBS)", "Puzzle", "Tactical"],
+      chill: ["Indie", "Simulator", "Point-and-click"],
+    };
+    const targets = moodGenres[mood] || [];
+
+    const scored = state.games.map((g) => {
+      let score = (g.total_rating || 50) * 0.5 + Math.min(30, (g.total_rating_count || 0) / 20);
+      const reasons = [];
+      if (targets.length && (g.genres || []).some((gn) => targets.includes(gn))) {
+        score += 35;
+        reasons.push("符合今天想玩的類型");
+      }
+      const hrs = getPlaytimeHours(g);
+      if (length === "short") {
+        if (hrs !== null && hrs <= 12) { score += 30; reasons.push(`約 ${hrs}h 好上手`); }
+        else if (hrs !== null && hrs > 30) score -= 25;
+      } else if (length === "medium") {
+        if (hrs !== null && hrs >= 10 && hrs <= 35) { score += 30; reasons.push(`約 ${hrs}h 份量剛好`); }
+      } else if (length === "long") {
+        if (hrs !== null && hrs >= 30) { score += 30; reasons.push(`約 ${hrs}h 耐玩長篇`); }
+      }
+      if (os !== "any") {
+        if ((g.platforms || []).includes(os)) { score += 20; reasons.push(`支援 ${formatOsLabel(os)}`); }
+        else score -= 80;
+      }
+      if (store === "steam" && !g.steam_app_id && !g.steam_url) score -= 60;
+      if (store === "epic" && !g.epic_url) score -= 60;
+      return { game: g, score, reasons };
+    }).sort((a, b) => b.score - a.score).slice(0, 3);
+
+    const out = document.getElementById("quizResults");
+    out.innerHTML = scored.map(({ game, reasons }) => {
+      const s = scoreToStars(game.total_rating);
+      return `<div class="card">
+        <div class="card-cover-wrap" data-open="${escapeHtml(catalogKey(game.id))}">
+          ${game.cover_url ? `<img src="${safeHttpUrl(game.cover_url)}" alt="${escapeHtml(game.name)}" />` : ""}
+        </div>
+        <div class="card-body">
+          <h3 class="card-title" data-open="${escapeHtml(catalogKey(game.id))}">${escapeHtml(game.name)}</h3>
+          <div class="stars-row"><span class="stars">${renderStarsText(s)}</span><span>${s ? s.toFixed(1) : "—"}</span></div>
+          <div class="meta-tags">${reasons.map((r) => `<span class="tag os">${escapeHtml(r)}</span>`).join("")}</div>
+          <button class="btn btn-primary btn-sm" data-open="${escapeHtml(catalogKey(game.id))}">查看雙平台價格</button>
+        </div>
+      </div>`;
+    }).join("");
+
+    out.querySelectorAll("[data-open]").forEach((el) => {
+      el.addEventListener("click", () => {
+        closeModal("quizModal");
+        openDetailModal(el.dataset.open);
+      });
+    });
+  }
+
+  function pickRandomGame() {
+    if (state.tab === "deals" && state.deals.length) {
+      const pick = state.deals[Math.floor(Math.random() * state.deals.length)];
+      showToast(`🎲 隨機抽中：${pick.title}`);
+      openDetailModal(dealKey(pick.dealID));
+      return;
+    }
+    const pool = getFilteredCatalog();
+    if (!pool.length) {
+      showToast("目前篩選條件沒有可抽選的遊戲。");
+      return;
+    }
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    showToast(`🎲 隨機抽中：${pick.name}`);
+    openDetailModal(catalogKey(pick.id));
+  }
+
+  function switchToLiveSearch(keyword) {
+    state.tab = "deals";
+    state.dealsSearch = keyword;
+    state.dealsOnSale = false;
+    document.getElementById("dealSearchInput").value = keyword;
+    document.getElementById("dealOnSale").checked = false;
+    renderCurrentTab();
+    fetchLiveDeals(0);
+  }
+
+  // ---------- Event Wiring ----------
+  function bindUI() {
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.tab = btn.dataset.tab;
+        renderCurrentTab();
+      });
+    });
+
+    document.getElementById("currencyToggle").addEventListener("click", () => {
+      if (!state.fxRate) return;
+      state.currency = state.currency === "USD" ? "TWD" : "USD";
+      safeStorageSet(STORAGE_KEY_CURRENCY, state.currency);
+      syncCurrencyButton();
+      renderCurrentTab();
+    });
+
+    document.getElementById("openQuizBtn").addEventListener("click", () => openModal("quizModal"));
+    document.getElementById("runQuizBtn").addEventListener("click", runQuizRecommend);
+    document.getElementById("randomBtn").addEventListener("click", pickRandomGame);
+    document.getElementById("openWishlistBtn").addEventListener("click", openWishlistModal);
+    document.getElementById("openCompareDockBtn").addEventListener("click", openCompareModal);
+    document.getElementById("clearCompareBtn").addEventListener("click", () => {
+      state.compareList = [];
+      updateCompareDock();
+      renderCurrentTab();
+    });
+
+    document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+      btn.addEventListener("click", () => closeModal(btn.dataset.closeModal));
+    });
+    document.querySelectorAll(".modal-backdrop").forEach((bd) => {
+      bd.addEventListener("click", (e) => {
+        if (e.target === bd) bd.classList.add("hidden");
+      });
+    });
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllModals();
+    });
+
+    // Catalog controls
+    const catSearch = document.getElementById("catalogSearch");
+    catSearch.addEventListener("input", () => {
+      state.search = catSearch.value;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    catSearch.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && catSearch.value.trim()) {
+        switchToLiveSearch(catSearch.value.trim());
+      }
+    });
+    document.getElementById("liveSearchJumpBtn").addEventListener("click", () => {
+      switchToLiveSearch(catSearch.value.trim());
+    });
+    document.getElementById("preferredStore").addEventListener("change", (e) => {
+      state.preferredStore = e.target.value;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    document.getElementById("timeFilter").addEventListener("change", (e) => {
+      state.timeFilter = e.target.value;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    document.getElementById("releaseFilter").addEventListener("change", (e) => {
+      state.releaseFilter = e.target.value;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    document.getElementById("minStarsFilter").addEventListener("change", (e) => {
+      state.minStars = Number(e.target.value) || 0;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    document.getElementById("catalogSort").addEventListener("change", (e) => {
+      state.catalogSort = e.target.value;
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    document.querySelectorAll("#osChips button[data-os]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const os = btn.dataset.os;
+        if (state.selectedOS.has(os)) state.selectedOS.delete(os);
+        else state.selectedOS.add(os);
+        btn.classList.toggle("os-active");
+        state.catalogPage = 0;
+        renderCatalog();
+      });
+    });
+    document.getElementById("resetCatalogBtn").addEventListener("click", () => {
+      state.search = "";
+      state.preferredStore = "all";
+      state.selectedOS.clear();
+      state.selectedGenres.clear();
+      state.timeFilter = "all";
+      state.releaseFilter = "all";
+      state.minStars = 0;
+      state.catalogSort = "popular";
+      state.catalogPage = 0;
+      catSearch.value = "";
+      document.getElementById("preferredStore").value = "all";
+      document.getElementById("timeFilter").value = "all";
+      document.getElementById("releaseFilter").value = "all";
+      document.getElementById("minStarsFilter").value = "0";
+      document.getElementById("catalogSort").value = "popular";
+      document.querySelectorAll("#osChips .chip").forEach((c) => c.classList.remove("os-active"));
+      document.querySelectorAll("#genreChips .chip").forEach((c) => c.classList.remove("active"));
+      renderCatalog();
+    });
+    document.getElementById("loadPricesBtn").addEventListener("click", () => {
+      const filtered = getFilteredCatalog();
+      const start = state.catalogPage * PAGE_SIZE;
+      hydrateSteamPricesForVisible(filtered.slice(start, start + PAGE_SIZE));
+    });
+
+    // Live Deals controls
+    document.getElementById("fetchDealsBtn").addEventListener("click", () => {
+      state.dealsSearch = document.getElementById("dealSearchInput").value;
+      state.dealsStore = document.getElementById("dealStore").value;
+      state.dealsSort = document.getElementById("dealSort").value;
+      state.dealsUpperPrice = document.getElementById("dealUpperPrice").value;
+      state.dealsMinSteam = document.getElementById("dealMinSteam").value;
+      state.dealsMinMeta = document.getElementById("dealMinMeta").value;
+      state.dealsMaxAge = document.getElementById("dealMaxAge").value;
+      state.dealsOnSale = document.getElementById("dealOnSale").checked;
+      state.dealsAAA = document.getElementById("dealAAA").checked;
+      fetchLiveDeals(0);
+    });
+    document.getElementById("dealSearchInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") document.getElementById("fetchDealsBtn").click();
+    });
+  }
+
+  // ---------- Boot ----------
+  loadLocalPrefs();
+  bindUI();
+  syncCurrencyButton();
+  loadGamesData();
+  loadFxRate();
+})();
