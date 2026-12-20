@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:54:36.619473+00:00",
+  "updated_at": "2026-12-20T19:37:55.618881+00:00",
   "count": 299,
   "games": [
     {
@@ -57,7 +57,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5609,
+      "total_rating_count": 5610,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -162,7 +162,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4176,
+      "total_rating_count": 4177,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.0,
@@ -236,7 +236,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4010,
+      "total_rating_count": 4011,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -819,7 +819,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2395,
+      "total_rating_count": 2396,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1713,7 +1713,7 @@
       "rating": 95.4,
       "critic_rating": 94.5,
       "total_rating": 95.0,
-      "total_rating_count": 1709,
+      "total_rating_count": 1710,
       "time_to_beat_hours": {
         "hastily": 128.2,
         "normally": 132.1,
@@ -3397,10 +3397,10 @@
       "rating": 81.4,
       "critic_rating": 85.9,
       "total_rating": 83.6,
-      "total_rating_count": 1139,
+      "total_rating_count": 1140,
       "time_to_beat_hours": {
         "hastily": 35.5,
-        "normally": 49.6,
+        "normally": 51.0,
         "completely": 87.6
       },
       "similar_ids": [
@@ -3659,7 +3659,7 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1090,
+      "total_rating_count": 1089,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 67.5,
@@ -4438,7 +4438,7 @@
       "rating": 83.2,
       "critic_rating": 86.7,
       "total_rating": 84.9,
-      "total_rating_count": 942,
+      "total_rating_count": 943,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 10.3,
@@ -5183,7 +5183,7 @@
       "rating": 82.0,
       "critic_rating": 88.0,
       "total_rating": 85.0,
-      "total_rating_count": 851,
+      "total_rating_count": 850,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 57.5,
