@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PC Game Finder — 連線測試</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; }
+    header { padding: 24px; background: #1e293b; border-bottom: 1px solid #334155; }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    #status { margin: 0; color: #94a3b8; font-size: 14px; }
+    main { max-width: 1120px; margin: 24px auto; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+    .card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; background: #0f172a; }
+    .meta { padding: 12px; }
+    .title { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+    .sub { font-size: 12px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PC Game Finder（資料庫驗證頁）</h1>
+    <p id="status">正在讀取 data/games.json ...</p>
+  </header>
+  <main>
+    <div id="grid" class="grid"></div>
+  </main>
+  <script>
+    async function load() {
+      const status = document.getElementById("status");
+      const grid = document.getElementById("grid");
+      try {
+        const res = await fetch("./data/games.json");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const updated = new Date(data.updated_at).toLocaleString("zh-TW");
+        status.textContent = `連線成功！共收錄 ${data.count} 款 PC 遊戲（最後更新：${updated}），以下顯示前 12 款。`;
+        data.games.slice(0, 12).forEach((game) => {
+          const card = document.createElement("article");
+          card.className = "card";
+          if (game.cover_url) {
+            const img = document.createElement("img");
+            img.src = game.cover_url;
+            img.alt = game.name || "Game cover";
+            img.loading = "lazy";
+            card.appendChild(img);
+          }
+          const meta = document.createElement("div");
+          meta.className = "meta";
+          const title = document.createElement("div");
+          title.className = "title";
+          title.textContent = game.name || "未命名遊戲";
+          const sub = document.createElement("div");
+          sub.className = "sub";
+          const rating = game.total_rating ? `★ ${game.total_rating}` : "暫無評分";
+          const os = (game.platforms || []).join(" / ") || "未知平台";
+          sub.textContent = `${rating} ・ ${os}`;
+          meta.appendChild(title);
+          meta.appendChild(sub);
+          card.appendChild(meta);
+          grid.appendChild(card);
+        });
+      } catch (err) {
+        status.textContent = `讀取失敗：${err.message}`;
+      }
+    }
+    load();
+  </script>
+</body>
+</html>
