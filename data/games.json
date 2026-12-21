@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:37:55.618881+00:00",
+  "updated_at": "2026-12-21T19:42:49.620558+00:00",
   "count": 299,
   "games": [
     {
@@ -57,7 +57,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5610,
+      "total_rating_count": 5611,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -162,10 +162,10 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4177,
+      "total_rating_count": 4178,
       "time_to_beat_hours": {
         "hastily": 7.3,
-        "normally": 34.0,
+        "normally": 34.1,
         "completely": 31.4
       },
       "similar_ids": [
@@ -236,7 +236,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4011,
+      "total_rating_count": 4012,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -269,7 +269,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.1,
-      "total_rating_count": 3714,
+      "total_rating_count": 3715,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -340,7 +340,7 @@
       "rating": 86.7,
       "critic_rating": 90.2,
       "total_rating": 88.5,
-      "total_rating_count": 3276,
+      "total_rating_count": 3277,
       "time_to_beat_hours": {
         "hastily": 20.4,
         "normally": 24.6,
@@ -743,7 +743,7 @@
       "rating": 87.1,
       "critic_rating": 81.9,
       "total_rating": 84.5,
-      "total_rating_count": 2478,
+      "total_rating_count": 2479,
       "time_to_beat_hours": {
         "hastily": 21.1,
         "normally": 52.7,
@@ -819,7 +819,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2396,
+      "total_rating_count": 2397,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -858,7 +858,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2311,
+      "total_rating_count": 2312,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -930,7 +930,7 @@
       "rating": 85.2,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2122,
+      "total_rating_count": 2123,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -938,9 +938,9 @@
       },
       "similar_ids": [
         1879,
+        17000,
         472,
-        529,
-        17000
+        529
       ],
       "steam_app_id": null,
       "steam_url": null,
@@ -964,7 +964,7 @@
       "rating": 87.1,
       "critic_rating": 86.1,
       "total_rating": 86.6,
-      "total_rating_count": 2039,
+      "total_rating_count": 2040,
       "time_to_beat_hours": {
         "hastily": 28.4,
         "normally": 50.9,
@@ -1108,7 +1108,7 @@
       "rating": 85.9,
       "critic_rating": 96.4,
       "total_rating": 91.1,
-      "total_rating_count": 1931,
+      "total_rating_count": 1932,
       "time_to_beat_hours": {
         "hastily": 4.4,
         "normally": 8.3,
@@ -1289,7 +1289,7 @@
       "rating": 86.0,
       "critic_rating": 90.5,
       "total_rating": 88.2,
-      "total_rating_count": 1863,
+      "total_rating_count": 1864,
       "time_to_beat_hours": {
         "hastily": 50.0,
         "normally": 90.0,
@@ -1358,7 +1358,7 @@
       "rating": 89.3,
       "critic_rating": 93.5,
       "total_rating": 91.4,
-      "total_rating_count": 1825,
+      "total_rating_count": 1826,
       "time_to_beat_hours": {
         "hastily": 38.7,
         "normally": 68.6,
@@ -1569,7 +1569,7 @@
       "rating": 86.3,
       "critic_rating": 90.2,
       "total_rating": 88.2,
-      "total_rating_count": 1776,
+      "total_rating_count": 1777,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 59.4,
@@ -1640,7 +1640,7 @@
       "rating": 86.6,
       "critic_rating": 90.6,
       "total_rating": 88.6,
-      "total_rating_count": 1765,
+      "total_rating_count": 1766,
       "time_to_beat_hours": {
         "hastily": 37.3,
         "normally": 49.6,
@@ -1677,7 +1677,7 @@
       "rating": 83.5,
       "critic_rating": 75.2,
       "total_rating": 79.4,
-      "total_rating_count": 1714,
+      "total_rating_count": 1715,
       "time_to_beat_hours": {
         "hastily": 32.8,
         "normally": 72.7,
@@ -1919,7 +1919,7 @@
       "rating": 89.8,
       "critic_rating": 85.7,
       "total_rating": 87.7,
-      "total_rating_count": 1622,
+      "total_rating_count": 1623,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 33.3,
@@ -2060,7 +2060,7 @@
       "time_to_beat_hours": {
         "hastily": 7.0,
         "normally": 8.8,
-        "completely": 12.3
+        "completely": 12.4
       },
       "similar_ids": [
         9174
@@ -2196,7 +2196,7 @@
       "rating": 86.7,
       "critic_rating": 91.3,
       "total_rating": 89.0,
-      "total_rating_count": 1505,
+      "total_rating_count": 1507,
       "time_to_beat_hours": {
         "hastily": 10.6,
         "normally": 20.1,
@@ -2297,7 +2297,7 @@
       "rating": 89.7,
       "critic_rating": 90.1,
       "total_rating": 89.9,
-      "total_rating_count": 1447,
+      "total_rating_count": 1448,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 41.6,
@@ -2611,10 +2611,10 @@
       "rating": 81.4,
       "critic_rating": 72.6,
       "total_rating": 77.0,
-      "total_rating_count": 1287,
+      "total_rating_count": 1288,
       "time_to_beat_hours": {
         "normally": 16.1,
-        "completely": 39.3
+        "completely": 33.1
       },
       "similar_ids": [
         1020,
@@ -2748,7 +2748,7 @@
       "rating": 81.5,
       "critic_rating": 88.7,
       "total_rating": 85.1,
-      "total_rating_count": 1255,
+      "total_rating_count": 1256,
       "time_to_beat_hours": {
         "hastily": 117.0,
         "normally": 115.8,
@@ -2816,7 +2816,7 @@
       "rating": 92.6,
       "critic_rating": 89.1,
       "total_rating": 90.9,
-      "total_rating_count": 1244,
+      "total_rating_count": 1246,
       "time_to_beat_hours": {
         "hastily": 19.0,
         "normally": 33.1,
@@ -2983,7 +2983,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1220,
+      "total_rating_count": 1221,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -3295,7 +3295,7 @@
       "rating": 86.8,
       "critic_rating": 89.4,
       "total_rating": 88.1,
-      "total_rating_count": 1156,
+      "total_rating_count": 1157,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 25.0,
@@ -4059,10 +4059,10 @@
       "rating": 92.0,
       "critic_rating": 87.0,
       "total_rating": 89.5,
-      "total_rating_count": 1033,
+      "total_rating_count": 1035,
       "time_to_beat_hours": {
         "hastily": 28.5,
-        "normally": 41.0,
+        "normally": 41.7,
         "completely": 78.9
       },
       "similar_ids": [
@@ -4683,10 +4683,10 @@
       ],
       "release_date": "2019-05-28",
       "release_ts": 1559001600,
-      "rating": 89.3,
+      "rating": 89.5,
       "critic_rating": 84.7,
-      "total_rating": 87.0,
-      "total_rating_count": 911,
+      "total_rating": 87.1,
+      "total_rating_count": 912,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -5181,9 +5181,9 @@
       "release_date": "2007-10-26",
       "release_ts": 1193356800,
       "rating": 82.0,
-      "critic_rating": 88.0,
-      "total_rating": 85.0,
-      "total_rating_count": 850,
+      "critic_rating": 81.0,
+      "total_rating": 81.5,
+      "total_rating_count": 851,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 57.5,
@@ -6402,7 +6402,7 @@
       "rating": 83.9,
       "critic_rating": 80.7,
       "total_rating": 82.3,
-      "total_rating_count": 704,
+      "total_rating_count": 705,
       "time_to_beat_hours": {
         "hastily": 9.4,
         "normally": 10.8,
@@ -6696,7 +6696,7 @@
       "rating": 75.4,
       "critic_rating": 88.0,
       "total_rating": 81.7,
-      "total_rating_count": 683,
+      "total_rating_count": 684,
       "time_to_beat_hours": {
         "hastily": 35.3,
         "normally": 292.7,
@@ -6929,7 +6929,7 @@
       "rating": 92.5,
       "critic_rating": 89.5,
       "total_rating": 91.0,
-      "total_rating_count": 544,
+      "total_rating_count": 545,
       "time_to_beat_hours": {
         "hastily": 17.1,
         "normally": 51.5,
@@ -6966,7 +6966,7 @@
       "rating": 85.8,
       "critic_rating": 91.2,
       "total_rating": 88.5,
-      "total_rating_count": 430,
+      "total_rating_count": 431,
       "time_to_beat_hours": {
         "hastily": 4.5,
         "normally": 45.9,
@@ -7028,7 +7028,7 @@
       "rating": 75.5,
       "critic_rating": 78.5,
       "total_rating": 77.0,
-      "total_rating_count": 372,
+      "total_rating_count": 373,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 13.5,
@@ -7127,7 +7127,7 @@
       "rating": 86.4,
       "critic_rating": 85.0,
       "total_rating": 85.7,
-      "total_rating_count": 323,
+      "total_rating_count": 324,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -7190,10 +7190,10 @@
       ],
       "release_date": "2024-10-08",
       "release_ts": 1728345600,
-      "rating": 90.6,
+      "rating": 90.5,
       "critic_rating": 86.6,
       "total_rating": 88.6,
-      "total_rating_count": 308,
+      "total_rating_count": 309,
       "time_to_beat_hours": {
         "hastily": 10.7,
         "normally": 18.4,
@@ -7203,6 +7203,36 @@
       "steam_app_id": "2124490",
       "steam_url": "https://store.steampowered.com/app/2124490",
       "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-2-4542c7"
+    },
+    {
+      "id": 202956,
+      "name": "Wuthering Waves",
+      "slug": "wuthering-waves",
+      "summary": "Wuthering Waves is a story-rich open-world action RPG. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and surmount the Lament.\n\nThe game features fast-paced combat with a variety of mechanics such as Extreme Evasion and Dodge Counter. You can also absorb the remaining of the monsters you've defeated and use their power in battles.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddqy.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2024-05-22",
+      "release_ts": 1716336000,
+      "rating": 70.3,
+      "critic_rating": null,
+      "total_rating": 70.3,
+      "total_rating_count": 305,
+      "time_to_beat_hours": null,
+      "similar_ids": [
+        200551,
+        279661
+      ],
+      "steam_app_id": "3513350",
+      "steam_url": "https://store.steampowered.com/app/3513350",
+      "epic_url": "https://store.epicgames.com/en-US/p/wuthering-waves-76ebc5"
     },
     {
       "id": 15536,
@@ -7236,36 +7266,6 @@
       "steam_app_id": "3932890",
       "steam_url": "https://store.steampowered.com/app/3932890",
       "epic_url": null
-    },
-    {
-      "id": 202956,
-      "name": "Wuthering Waves",
-      "slug": "wuthering-waves",
-      "summary": "Wuthering Waves is a story-rich open-world action RPG. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and surmount the Lament.\n\nThe game features fast-paced combat with a variety of mechanics such as Extreme Evasion and Dodge Counter. You can also absorb the remaining of the monsters you've defeated and use their power in battles.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddqy.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2024-05-22",
-      "release_ts": 1716336000,
-      "rating": 70.3,
-      "critic_rating": null,
-      "total_rating": 70.3,
-      "total_rating_count": 304,
-      "time_to_beat_hours": null,
-      "similar_ids": [
-        200551,
-        279661
-      ],
-      "steam_app_id": "3513350",
-      "steam_url": "https://store.steampowered.com/app/3513350",
-      "epic_url": "https://store.epicgames.com/en-US/p/wuthering-waves-76ebc5"
     },
     {
       "id": 298526,
@@ -7442,10 +7442,10 @@
       ],
       "release_date": "2026-12-11",
       "release_ts": 1796947200,
-      "rating": 91.8,
+      "rating": 88.8,
       "critic_rating": null,
-      "total_rating": 91.8,
-      "total_rating_count": 238,
+      "total_rating": 88.8,
+      "total_rating_count": 240,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -7727,7 +7727,7 @@
       "rating": 88.6,
       "critic_rating": 93.0,
       "total_rating": 90.8,
-      "total_rating_count": 188,
+      "total_rating_count": 189,
       "time_to_beat_hours": {
         "normally": 39.5,
         "completely": 87.3
@@ -7759,7 +7759,7 @@
       "rating": 69.3,
       "critic_rating": 72.5,
       "total_rating": 70.9,
-      "total_rating_count": 176,
+      "total_rating_count": 177,
       "time_to_beat_hours": null,
       "similar_ids": [
         202956
@@ -9729,6 +9729,37 @@
       "epic_url": null
     },
     {
+      "id": 262538,
+      "name": "Thank Goodness You're Here!",
+      "slug": "thank-goodness-youre-here",
+      "summary": "Thank Goodness You're Here! is an absurd comedy slapformer set in the bizarre Northern English town of Barnsworth. As a traveling salesman, take the time to see the sights and meet the locals, who are very eager to give you a series of increasingly odd jobs…",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yyq.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2024-08-01",
+      "release_ts": 1722470400,
+      "rating": 80.8,
+      "critic_rating": 90.0,
+      "total_rating": 85.4,
+      "total_rating_count": 75,
+      "time_to_beat_hours": {
+        "normally": 3.0,
+        "completely": 4.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2366980",
+      "steam_url": "https://store.steampowered.com/app/2366980",
+      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813"
+    },
+    {
       "id": 262529,
       "name": "Little Nightmares III",
       "slug": "little-nightmares-iii--1",
@@ -9761,37 +9792,6 @@
       "steam_app_id": "1392860",
       "steam_url": "https://store.steampowered.com/app/1392860",
       "epic_url": null
-    },
-    {
-      "id": 262538,
-      "name": "Thank Goodness You're Here!",
-      "slug": "thank-goodness-youre-here",
-      "summary": "Thank Goodness You're Here! is an absurd comedy slapformer set in the bizarre Northern English town of Barnsworth. As a traveling salesman, take the time to see the sights and meet the locals, who are very eager to give you a series of increasingly odd jobs…",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yyq.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2024-08-01",
-      "release_ts": 1722470400,
-      "rating": 80.8,
-      "critic_rating": 90.0,
-      "total_rating": 85.4,
-      "total_rating_count": 74,
-      "time_to_beat_hours": {
-        "normally": 3.0,
-        "completely": 4.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2366980",
-      "steam_url": "https://store.steampowered.com/app/2366980",
-      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813"
     },
     {
       "id": 214394,
