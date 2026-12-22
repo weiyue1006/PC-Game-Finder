@@ -4,7 +4,20 @@
   const CHEAPSHARK_API = "https://www.cheapshark.com/api/1.0";
   const CHEAPSHARK_REDIRECT = "https://www.cheapshark.com/redirect?dealID=";
   const FRANKFURTER_RATE_URL = "https://api.frankfurter.dev/v2/rate/usd/twd";
+  const MYMEMORY_API = "https://api.mymemory.translated.net/get";
   const STORE_NAMES = { "1": "Steam", "25": "Epic Games Store" };
+  const REVIEW_DESC_ZH = {
+    "overwhelmingly positive": { label: "壓倒性好評", cls: "rev-best" },
+    "very positive":           { label: "極度好評",   cls: "rev-pos" },
+    "positive":                { label: "好評",       cls: "rev-pos" },
+    "mostly positive":         { label: "大多好評",   cls: "rev-mpos" },
+    "mixed":                   { label: "褒貶不一",   cls: "rev-mix" },
+    "mostly negative":         { label: "大多負評",   cls: "rev-neg" },
+    "negative":                { label: "負評",       cls: "rev-neg" },
+    "very negative":           { label: "極度負評",   cls: "rev-bad" },
+    "overwhelmingly negative": { label: "壓倒性負評", cls: "rev-bad" },
+  };
+
   const PAGE_SIZE = 24;
   const MAX_COMPARE = 3;
   const STORAGE_KEY_WISHLIST = "pcgf_wishlist_v1";
@@ -28,8 +41,17 @@
     timeFilter: "all", // "all" | "short" | "medium" | "long" | "has_ttb"
     releaseFilter: "all", // "all" | "1y" | "3y" | "classic"
     minStars: 0,
+    demoOnly: false,
+    autoTranslate: true,
+    translationCache: new Map(),
     catalogSort: "popular", // "popular" | "rating" | "recent" | "ttb_asc" | "ttb_desc" | "name"
     catalogPage: 0,
+    // Featured carousel
+    featuredItems: [],
+    featuredDeals: [],
+    featuredIndex: 0,
+    featuredTimer: null,
+    featuredPaused: false,
     // Deals state
     deals: [],
     dealsLoading: false,
@@ -47,13 +69,13 @@
     dealsAAA: false,
     dealsCache: new Map(),
     dealsCooldownUntil: 0,
-    // Steam / Epic price lookup cache keyed by steamAppId or normalized title
+    // Steam / Epic price lookup caches
     steamDealsByAppId: new Map(),
     epicDealsByTitle: new Map(),
     priceLookupLoading: false,
     // Comparison & Wishlist
-    compareList: [], // array of unified keys
-    wishlist: [], // array of wishlist item objects
+    compareList: [],
+    wishlist: [],
     budgetUsd: 60,
     // Charts
     chartA: null,
@@ -127,11 +149,11 @@
 
   function scoreToStars(score100) {
     if (typeof score100 !== "number" || Number.isNaN(score100) || score100 <= 0) return null;
-    return Math.round((score100 / 20) * 10) / 10; // 0..5.0
+    return Math.round((score100 / 20) * 10) / 10;
   }
 
   function renderStarsText(stars5) {
-    if (stars5 === null) return "暫無評分";
+    if (stars5 === null) return "☆☆☆☆☆";
     const full = Math.round(stars5);
     return `${"★".repeat(Math.max(0, Math.min(5, full)))}${"☆".repeat(Math.max(0, 5 - full))}`;
   }
@@ -170,14 +192,74 @@
       if (cleanSteam) return cleanSteam;
       return `https://store.steampowered.com/search/?term=${encodedName}`;
     }
-
     if (String(storeId) === "25") {
       if (cleanEpic) return cleanEpic;
       return `https://store.epicgames.com/zh-Hant/browse?q=${encodedName}`;
     }
-
     if (steamAppId) return `https://store.steampowered.com/app/${encodeURIComponent(steamAppId)}/`;
     return cleanSteam || cleanEpic || "";
+  }
+
+  // ---------- Review Badges & Translation ----------
+  function hasChinese(text) {
+    return /[\u4e00-\u9fff]/.test(String(text || ""));
+  }
+
+  function tierFromPct(pct, count = 0) {
+    if (pct >= 95 && count >= 500) return { label: "壓倒性好評", cls: "rev-best" };
+    if (pct >= 80 && count >= 50) return { label: "極度好評", cls: "rev-pos" };
+    if (pct >= 80) return { label: "好評", cls: "rev-pos" };
+    if (pct >= 70) return { label: "大多好評", cls: "rev-mpos" };
+    if (pct >= 40) return { label: "褒貶不一", cls: "rev-mix" };
+    if (pct >= 20) return { label: "大多負評", cls: "rev-neg" };
+    if (count >= 500) return { label: "壓倒性負評", cls: "rev-bad" };
+    if (count >= 50) return { label: "極度負評", cls: "rev-bad" };
+    return { label: "負評", cls: "rev-neg" };
+  }
+
+  function getReviewBadge(item) {
+    const desc = String(item?.steamReviewDesc || item?.steamRatingText || "").trim().toLowerCase();
+    const steamPct = item?.steamReviewPct ?? item?.steamRatingPercent ?? null;
+    const steamCnt = item?.steamReviewCount ?? item?.steamRatingCount ?? 0;
+    if (desc && REVIEW_DESC_ZH[desc]) {
+      return { ...REVIEW_DESC_ZH[desc], pct: steamPct, count: steamCnt, tooltip: "Steam 整體評價" };
+    }
+    if (typeof steamPct === "number" && steamPct > 0) {
+      return { ...tierFromPct(steamPct, steamCnt), pct: steamPct, count: steamCnt, tooltip: "依 Steam 好評率計算" };
+    }
+    if (typeof item?.rating100 === "number" && item.rating100 > 0) {
+      const cnt = item.ratingCount || 0;
+      return { ...tierFromPct(item.rating100, cnt), pct: Math.round(item.rating100), count: cnt, tooltip: "依 IGDB 綜合評分換算" };
+    }
+    return { label: "暫無評價", cls: "rev-none", pct: null, count: 0, tooltip: "" };
+  }
+
+  function renderReviewBadgeHtml(item) {
+    const b = getReviewBadge(item);
+    return `<span class="review-badge ${b.cls}" title="${escapeHtml(b.tooltip)}">${escapeHtml(b.label)}</span>`;
+  }
+
+  function googleTranslateUrl(text) {
+    return `https://translate.google.com/?sl=en&tl=zh-TW&text=${encodeURIComponent(String(text || "").slice(0, 600))}&op=translate`;
+  }
+
+  async function translateToZhTw(text) {
+    const raw = String(text || "").trim();
+    if (!raw || hasChinese(raw)) return raw;
+    const trimmed = raw.slice(0, 400);
+    if (state.translationCache.has(trimmed)) return state.translationCache.get(trimmed);
+    try {
+      const url = `${MYMEMORY_API}?q=${encodeURIComponent(trimmed)}&langpair=en|zh-TW`;
+      const res = await fetch(url);
+      if (!res.ok) return null;
+      const data = await res.json();
+      const translated = data?.responseData?.translatedText;
+      if (!translated || /MYMEMORY WARNING/i.test(translated)) return null;
+      state.translationCache.set(trimmed, translated);
+      return translated;
+    } catch {
+      return null;
+    }
   }
 
   // ---------- Unified Item Adapters ----------
@@ -189,16 +271,41 @@
     return `deal:${dealId}`;
   }
 
+  function findMatchingIgdbGame(steamAppId, title) {
+    if (steamAppId) {
+      const sid = String(steamAppId);
+      const foundById = state.games.find((g) => g.steam_app_id && String(g.steam_app_id) === sid);
+      if (foundById) return foundById;
+    }
+    const norm = normalizeTitle(title);
+    if (!norm) return null;
+    return state.games.find((g) => normalizeTitle(g.name) === norm) || null;
+  }
+
   function gameToUnified(game) {
-    const steamDeal = game.steam_app_id ? state.steamDealsByAppId.get(String(game.steam_app_id)) : null;
-    const epicDeal = state.epicDealsByTitle.get(normalizeTitle(game.name)) || null;
+    const steamAppId = game.steam_app_id ? String(game.steam_app_id) : "";
+    const normName = normalizeTitle(game.name);
+    const steamDeal = (steamAppId ? state.steamDealsByAppId.get(steamAppId) : null)
+      || state.steamDealsByAppId.get(`title:${normName}`)
+      || null;
+    const epicDeal = state.epicDealsByTitle.get(normName) || null;
+    const sdPct = Number(steamDeal?.steamRatingPercent);
+    const steamReviewPct = typeof game.steam_review_pct === "number"
+      ? game.steam_review_pct
+      : (Number.isFinite(sdPct) && sdPct > 0 ? sdPct : null);
+    const steamReviewCount = game.steam_review_count || Number(steamDeal?.steamRatingCount) || 0;
+    const steamReviewDesc = game.steam_review_desc || steamDeal?.steamRatingText || "";
+
     return {
       key: catalogKey(game.id),
       type: "igdb",
       id: game.id,
       name: game.name || "未命名遊戲",
+      nameZh: game.name_zh || "",
       cover: safeHttpUrl(game.cover_url),
+      headerImage: safeHttpUrl(game.header_image),
       summary: game.summary || "",
+      summaryZh: game.summary_zh || "",
       genres: Array.isArray(game.genres) ? game.genres : [],
       platforms: Array.isArray(game.platforms) ? game.platforms : [],
       releaseDate: game.release_date || "",
@@ -207,11 +314,17 @@
       ratingCount: game.total_rating_count || 0,
       ttb: game.time_to_beat_hours || null,
       similarIds: Array.isArray(game.similar_ids) ? game.similar_ids : [],
-      steamAppId: game.steam_app_id ? String(game.steam_app_id) : "",
+      steamAppId,
       steamUrl: safeHttpUrl(game.steam_url),
       epicUrl: safeHttpUrl(game.epic_url),
       steamDeal,
       epicDeal,
+      hasDemo: typeof game.has_demo === "boolean" ? game.has_demo : null,
+      demoUrl: safeHttpUrl(game.demo_url),
+      steamReviewDesc,
+      steamReviewPct,
+      steamReviewCount,
+      steamReviews: Array.isArray(game.steam_reviews) ? game.steam_reviews : [],
     };
   }
 
@@ -235,6 +348,7 @@
       steamUrl,
       epicUrl,
     });
+
     return {
       key: dealKey(deal.dealID),
       type: "deal",
@@ -242,7 +356,9 @@
       storeId,
       storeName: STORE_NAMES[storeId] || `商店 #${storeId}`,
       name: deal.title || "未命名遊戲",
+      nameZh: matchIgdb?.name_zh || "",
       cover: matchIgdb ? safeHttpUrl(matchIgdb.cover_url) : safeHttpUrl(deal.thumb),
+      headerImage: safeHttpUrl(matchIgdb?.header_image),
       thumb: safeHttpUrl(deal.thumb),
       salePrice: Number.isFinite(salePrice) ? salePrice : null,
       normalPrice: Number.isFinite(normalPrice) ? normalPrice : null,
@@ -266,21 +382,17 @@
       platforms: matchIgdb?.platforms || [],
       ttb: matchIgdb?.time_to_beat_hours || null,
       summary: matchIgdb?.summary || "",
+      summaryZh: matchIgdb?.summary_zh || "",
       similarIds: matchIgdb?.similar_ids || [],
       igdbId: matchIgdb?.id || null,
+      hasDemo: typeof matchIgdb?.has_demo === "boolean" ? matchIgdb.has_demo : null,
+      demoUrl: safeHttpUrl(matchIgdb?.demo_url),
+      steamReviewDesc: deal.steamRatingText || matchIgdb?.steam_review_desc || "",
+      steamReviewPct: steamPct > 0 ? steamPct : (matchIgdb?.steam_review_pct ?? null),
+      steamReviewCount: Number(deal.steamRatingCount) || matchIgdb?.steam_review_count || 0,
+      steamReviews: Array.isArray(matchIgdb?.steam_reviews) ? matchIgdb.steam_reviews : [],
       rawDeal: deal,
     };
-  }
-
-  function findMatchingIgdbGame(steamAppId, title) {
-    if (steamAppId) {
-      const sid = String(steamAppId);
-      const foundById = state.games.find((g) => g.steam_app_id && String(g.steam_app_id) === sid);
-      if (foundById) return foundById;
-    }
-    const norm = normalizeTitle(title);
-    if (!norm) return null;
-    return state.games.find((g) => normalizeTitle(g.name) === norm) || null;
   }
 
   function resolveUnifiedByKey(key) {
@@ -291,7 +403,8 @@
     }
     if (key.startsWith("deal:")) {
       const did = key.slice(5);
-      const d = state.deals.find((x) => x.dealID === did);
+      const d = state.deals.find((x) => x.dealID === did)
+        || state.featuredDeals.find((x) => x.dealID === did);
       if (d) return dealToUnified(d);
       const w = state.wishlist.find((x) => x.key === key);
       return w || null;
@@ -342,15 +455,21 @@
       state.games.forEach((g) => state.gamesById.set(g.id, g));
       state.updatedAt = data.updated_at || null;
       const updatedStr = state.updatedAt ? new Date(state.updatedAt).toLocaleString("zh-TW") : "未知";
+      const demoCount = state.games.filter((g) => g.has_demo === true).length;
       if (statusDot) statusDot.className = "status-dot";
-      if (statusText) statusText.textContent = `IGDB 資料庫：共 ${state.games.length} 款 PC 遊戲（更新：${updatedStr}）`;
+      if (statusText) {
+        statusText.textContent = `IGDB 資料庫：共 ${state.games.length} 款 PC 遊戲（含 ${demoCount} 款有 Demo，更新：${updatedStr}）`;
+      }
       buildGenreChips();
+      initFeaturedCarousel();
       renderCurrentTab();
     } catch (err) {
       if (statusDot) statusDot.className = "status-dot err";
       if (statusText) statusText.textContent = `資料庫讀取失敗：${err.message}`;
-      document.getElementById("catalogGrid").innerHTML =
-        `<div class="empty-state">無法讀取 data/games.json（${escapeHtml(err.message)}），請確認 GitHub Actions 已產生資料檔。</div>`;
+      const grid = document.getElementById("catalogGrid");
+      if (grid) {
+        grid.innerHTML = `<div class="empty-state">無法讀取 data/games.json（${escapeHtml(err.message)}），請確認 GitHub Actions 已產生資料檔。</div>`;
+      }
     }
   }
 
@@ -545,6 +664,162 @@
     };
   }
 
+  // ---------- PART 1/3 END ----------
+  // ---------- Featured Carousel (Steam-style) ----------
+  async function initFeaturedCarousel() {
+    const nowSec = Date.now() / 1000;
+    const recentPopular = state.games
+      .filter((g) => g.release_ts && (nowSec - g.release_ts) <= 365 * 3 * 86400 && (g.cover_url || g.header_image))
+      .sort((a, b) => (b.total_rating_count || 0) - (a.total_rating_count || 0));
+    const fallbackPopular = state.games
+      .filter((g) => g.cover_url || g.header_image)
+      .sort((a, b) => (b.total_rating_count || 0) - (a.total_rating_count || 0));
+
+    const picked = [];
+    const seen = new Set();
+    for (const g of [...recentPopular, ...fallbackPopular]) {
+      if (seen.has(g.id)) continue;
+      seen.add(g.id);
+      picked.push(g);
+      if (picked.length >= 6) break;
+    }
+    state.featuredItems = picked;
+    state.featuredIndex = 0;
+    renderFeaturedSlide();
+    startFeaturedAutoplay();
+
+    // Load a lightweight Steam/Epic trending deals strip (kept separate from state.deals)
+    try {
+      const { data } = await fetchCheapSharkJson(
+        "/deals?storeID=1,25&sortBy=DealRating&onSale=1&steamRating=75&pageSize=6"
+      );
+      state.featuredDeals = Array.isArray(data) ? data : [];
+      renderFeaturedStrip();
+    } catch {
+      state.featuredDeals = [];
+    }
+  }
+
+  function startFeaturedAutoplay() {
+    if (state.featuredTimer) clearInterval(state.featuredTimer);
+    if (state.featuredItems.length <= 1) return;
+    state.featuredTimer = setInterval(() => {
+      if (state.featuredPaused || state.tab !== "catalog") return;
+      state.featuredIndex = (state.featuredIndex + 1) % state.featuredItems.length;
+      renderFeaturedSlide();
+    }, 6000);
+  }
+
+  function renderFeaturedSlide() {
+    const box = document.getElementById("featuredCarousel");
+    const dots = document.getElementById("featuredDots");
+    if (!box || !state.featuredItems.length) return;
+    const game = state.featuredItems[state.featuredIndex];
+    const u = gameToUnified(game);
+    const stars5 = scoreToStars(u.steamReviewPct ?? u.rating100);
+    const bannerImg = u.headerImage || u.cover;
+    const isPortrait = !u.headerImage && Boolean(u.cover);
+    const descText = u.summaryZh || u.summary || "點開詳情查看 Steam / Epic 價格、試玩版資訊與玩家評價。";
+    const deal = u.steamDeal;
+    const directUrl = getDirectStoreUrl({
+      storeId: u.steamAppId ? "1" : "25",
+      steamAppId: u.steamAppId,
+      name: u.name,
+      steamUrl: u.steamUrl,
+      epicUrl: u.epicUrl,
+    });
+
+    box.innerHTML = `
+      <button class="featured-nav prev" id="featPrevBtn" aria-label="上一款">‹</button>
+      <div class="featured-slide">
+        <div class="featured-media" data-open="${escapeHtml(u.key)}">
+          ${bannerImg ? `<div class="featured-media-bg" style="background-image:url('${escapeHtml(bannerImg)}')"></div>` : ""}
+          ${bannerImg ? `<img class="${isPortrait ? "portrait-fit" : ""}" src="${escapeHtml(bannerImg)}" alt="${escapeHtml(u.name)}" />` : ""}
+        </div>
+        <div class="featured-info">
+          <div class="meta-tags">
+            <span class="tag steam">當期推薦 ${state.featuredIndex + 1}/${state.featuredItems.length}</span>
+            ${u.hasDemo === true ? `<span class="tag demo">🎮 有 Demo</span>` : ""}
+            ${u.releaseDate ? `<span class="tag">${escapeHtml(u.releaseDate.slice(0, 4))}</span>` : ""}
+          </div>
+          <h3 data-open="${escapeHtml(u.key)}">${escapeHtml(u.nameZh || u.name)}</h3>
+          ${u.nameZh && u.nameZh !== u.name ? `<div class="featured-name-sub">${escapeHtml(u.name)}</div>` : ""}
+          <div class="stars-row">
+            <span class="stars">${renderStarsText(stars5)}</span>
+            <strong>${stars5 !== null ? stars5.toFixed(1) : "—"}</strong>
+            ${renderReviewBadgeHtml(u)}
+          </div>
+          <p class="featured-desc">${escapeHtml(descText)}</p>
+          <div class="meta-tags">
+            ${u.platforms.map((os) => `<span class="tag os">${formatOsLabel(os)}</span>`).join("")}
+            ${u.genres.slice(0, 3).map((gn) => `<span class="tag">${escapeHtml(gn)}</span>`).join("")}
+          </div>
+          <div class="price-box">
+            ${deal
+              ? `<span class="price-now">${formatMoney(deal.salePrice)}</span>${deal.isOnSale === "1" ? `<span class="price-old">${formatMoney(deal.normalPrice)}</span><span class="tag demo">-${Math.round(Number(deal.savings))}%</span>` : ""}`
+              : `<span class="price-sub">點開查看 Steam / Epic 即時價格</span>`}
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button class="btn btn-primary btn-sm" data-open="${escapeHtml(u.key)}">查看詳情與評論</button>
+            ${u.hasDemo === true && u.demoUrl ? `<a class="btn btn-accent btn-sm" href="${escapeHtml(u.demoUrl)}" target="_blank" rel="noopener noreferrer">🎮 下載 Demo</a>` : ""}
+            ${directUrl ? `<a class="btn btn-sm" href="${escapeHtml(safeHttpUrl(directUrl))}" target="_blank" rel="noopener noreferrer">前往商店</a>` : ""}
+          </div>
+        </div>
+      </div>
+      <button class="featured-nav next" id="featNextBtn" aria-label="下一款">›</button>
+    `;
+
+    box.onmouseenter = () => { state.featuredPaused = true; };
+    box.onmouseleave = () => { state.featuredPaused = false; };
+    box.querySelector("#featPrevBtn")?.addEventListener("click", () => {
+      state.featuredIndex = (state.featuredIndex - 1 + state.featuredItems.length) % state.featuredItems.length;
+      renderFeaturedSlide();
+    });
+    box.querySelector("#featNextBtn")?.addEventListener("click", () => {
+      state.featuredIndex = (state.featuredIndex + 1) % state.featuredItems.length;
+      renderFeaturedSlide();
+    });
+    box.querySelectorAll("[data-open]").forEach((el) => {
+      el.addEventListener("click", () => openDetailModal(el.dataset.open));
+    });
+
+    if (dots) {
+      dots.innerHTML = state.featuredItems
+        .map((_, idx) => `<button class="featured-dot ${idx === state.featuredIndex ? "active" : ""}" data-slide="${idx}" aria-label="跳至第 ${idx + 1} 款"></button>`)
+        .join("");
+      dots.querySelectorAll("button[data-slide]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.featuredIndex = Number(btn.dataset.slide);
+          renderFeaturedSlide();
+        });
+      });
+    }
+  }
+
+  function renderFeaturedStrip() {
+    const wrap = document.getElementById("featuredStripWrap");
+    const strip = document.getElementById("featuredStrip");
+    if (!wrap || !strip || !state.featuredDeals.length) return;
+    wrap.classList.remove("hidden");
+    strip.innerHTML = state.featuredDeals.map((d) => {
+      const u = dealToUnified(d);
+      return `<article class="mini-deal-card" data-open="${escapeHtml(u.key)}">
+        ${u.thumb ? `<img src="${escapeHtml(u.thumb)}" alt="${escapeHtml(u.name)}" loading="lazy" />` : ""}
+        <div class="mini-deal-body">
+          <div class="mini-deal-title" title="${escapeHtml(u.name)}">${escapeHtml(u.nameZh || u.name)}</div>
+          <div class="stars-row">${renderReviewBadgeHtml(u)}</div>
+          <div style="display:flex;align-items:baseline;gap:6px;font-size:12px;">
+            <strong style="color:#34d399;">${formatMoney(u.salePrice)}</strong>
+            ${u.savings >= 1 ? `<span class="tag demo">-${Math.round(u.savings)}%</span>` : ""}
+          </div>
+        </div>
+      </article>`;
+    }).join("");
+    strip.querySelectorAll("[data-open]").forEach((el) => {
+      el.addEventListener("click", () => openDetailModal(el.dataset.open));
+    });
+  }
+
   // ---------- Filtering & Sorting ----------
   function getFilteredCatalog() {
     const q = state.search.trim().toLowerCase();
@@ -552,7 +827,7 @@
 
     let list = state.games.filter((g) => {
       if (q) {
-        const hay = `${g.name || ""} ${(g.genres || []).join(" ")}`.toLowerCase();
+        const hay = `${g.name || ""} ${g.name_zh || ""} ${(g.genres || []).join(" ")}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       if (state.preferredStore === "steam" && !g.steam_app_id && !g.steam_url) return false;
@@ -573,9 +848,11 @@
       }
 
       if (state.minStars > 0) {
-        const s = scoreToStars(g.total_rating);
+        const s = scoreToStars(g.steam_review_pct ?? g.total_rating);
         if (s === null || s < state.minStars) return false;
       }
+
+      if (state.demoOnly && g.has_demo !== true) return false;
 
       if (state.timeFilter !== "all") {
         const hrs = getPlaytimeHours(g);
@@ -600,7 +877,7 @@
     list = [...list];
     switch (state.catalogSort) {
       case "rating":
-        list.sort((a, b) => (b.total_rating || 0) - (a.total_rating || 0));
+        list.sort((a, b) => (b.steam_review_pct ?? b.total_rating ?? 0) - (a.steam_review_pct ?? a.total_rating ?? 0));
         break;
       case "recent":
         list.sort((a, b) => (b.release_ts || 0) - (a.release_ts || 0));
@@ -652,15 +929,19 @@
     document.querySelectorAll(".tab-btn").forEach((b) => {
       b.classList.toggle("active", b.dataset.tab === state.tab);
     });
-    document.getElementById("catalogSection").classList.toggle("hidden", state.tab !== "catalog");
-    document.getElementById("dealsSection").classList.toggle("hidden", state.tab !== "deals");
-    document.getElementById("chartsSection").classList.toggle("hidden", state.tab !== "charts");
+    document.getElementById("catalogSection")?.classList.toggle("hidden", state.tab !== "catalog");
+    document.getElementById("dealsSection")?.classList.toggle("hidden", state.tab !== "deals");
+    document.getElementById("chartsSection")?.classList.toggle("hidden", state.tab !== "charts");
 
-    if (state.tab === "catalog") renderCatalog();
-    else if (state.tab === "deals") {
+    if (state.tab === "catalog") {
+      renderFeaturedSlide();
+      renderCatalog();
+    } else if (state.tab === "deals") {
       if (!state.deals.length && !state.dealsLoading && !state.dealsError) fetchLiveDeals(0);
       else renderDeals();
-    } else if (state.tab === "charts") renderCharts();
+    } else if (state.tab === "charts") {
+      renderCharts();
+    }
   }
 
   function renderCatalog() {
@@ -670,27 +951,29 @@
     const start = state.catalogPage * PAGE_SIZE;
     const slice = filtered.slice(start, start + PAGE_SIZE);
 
-    document.getElementById("catalogCount").textContent =
-      `符合條件：${filtered.length} 款（第 ${state.catalogPage + 1} / ${totalPages} 頁）`;
+    const countEl = document.getElementById("catalogCount");
+    if (countEl) {
+      countEl.textContent = `符合條件：${filtered.length} 款（第 ${state.catalogPage + 1} / ${totalPages} 頁）`;
+    }
 
     const grid = document.getElementById("catalogGrid");
+    const pag = document.getElementById("catalogPagination");
+    if (!grid) return;
+
     if (!slice.length) {
       const searchVal = state.search.trim();
       grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
         <p>站內資料庫找不到符合條件的遊戲。</p>
         ${searchVal ? `<button class="btn btn-primary" id="jumpLiveSearchBtn">改用 Steam/Epic 即時搜尋「${escapeHtml(searchVal)}」</button>` : ""}
       </div>`;
-      const jumpBtn = document.getElementById("jumpLiveSearchBtn");
-      if (jumpBtn) {
-        jumpBtn.addEventListener("click", () => switchToLiveSearch(searchVal));
-      }
-      document.getElementById("catalogPagination").innerHTML = "";
+      document.getElementById("jumpLiveSearchBtn")?.addEventListener("click", () => switchToLiveSearch(searchVal));
+      if (pag) pag.innerHTML = "";
       return;
     }
 
     grid.innerHTML = slice.map((game) => {
       const u = gameToUnified(game);
-      const stars5 = scoreToStars(u.rating100);
+      const stars5 = scoreToStars(u.steamReviewPct ?? u.rating100);
       const hrs = getPlaytimeHours(game);
       const inCompare = state.compareList.includes(u.key);
       const inWish = state.wishlist.some((w) => w.key === u.key);
@@ -716,18 +999,20 @@
       return `<article class="card">
         <div class="card-cover-wrap" data-open="${escapeHtml(u.key)}">
           ${u.cover
-            ? `<img src="${u.cover}" alt="${escapeHtml(u.name)}" loading="lazy" />`
+            ? `<img src="${escapeHtml(u.cover)}" alt="${escapeHtml(u.name)}" loading="lazy" />`
             : `<div class="card-cover-placeholder">${escapeHtml(u.name)}</div>`}
           ${u.releaseDate ? `<span class="corner-badge">${escapeHtml(u.releaseDate.slice(0, 4))}</span>` : ""}
           ${discountBadge}
         </div>
         <div class="card-body">
-          <h3 class="card-title" data-open="${escapeHtml(u.key)}">${escapeHtml(u.name)}</h3>
+          <h3 class="card-title" data-open="${escapeHtml(u.key)}" title="${escapeHtml(u.name)}">${escapeHtml(u.nameZh || u.name)}</h3>
           <div class="stars-row">
-            <span class="stars">${stars5 !== null ? renderStarsText(stars5) : "☆☆☆☆☆"}</span>
-            <span>${stars5 !== null ? `${stars5.toFixed(1)} (${Math.round(u.rating100)})` : "無評分"}</span>
+            <span class="stars">${renderStarsText(stars5)}</span>
+            <span>${stars5 !== null ? stars5.toFixed(1) : "無"}</span>
+            ${renderReviewBadgeHtml(u)}
           </div>
           <div class="meta-tags">
+            ${u.hasDemo === true ? `<span class="tag demo">有 Demo</span>` : ""}
             ${u.platforms.map((os) => `<span class="tag os">${formatOsLabel(os)}</span>`).join("")}
             ${hrs !== null ? `<span class="tag time">約 ${hrs}h</span>` : ""}
             ${storeBadges.join("")}
@@ -750,47 +1035,49 @@
 
     bindCardEvents(grid);
 
-    const pag = document.getElementById("catalogPagination");
-    pag.innerHTML = `
-      <button class="btn btn-sm" id="catPrev" ${state.catalogPage === 0 ? "disabled" : ""}>← 上一頁</button>
-      <span>第 ${state.catalogPage + 1} / ${totalPages} 頁</span>
-      <button class="btn btn-sm" id="catNext" ${state.catalogPage >= totalPages - 1 ? "disabled" : ""}>下一頁 →</button>
-    `;
-    document.getElementById("catPrev")?.addEventListener("click", () => {
-      state.catalogPage--;
-      renderCatalog();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    document.getElementById("catNext")?.addEventListener("click", () => {
-      state.catalogPage++;
-      renderCatalog();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
+    if (pag) {
+      pag.innerHTML = `
+        <button class="btn btn-sm" id="catPrev" ${state.catalogPage === 0 ? "disabled" : ""}>← 上一頁</button>
+        <span>第 ${state.catalogPage + 1} / ${totalPages} 頁</span>
+        <button class="btn btn-sm" id="catNext" ${state.catalogPage >= totalPages - 1 ? "disabled" : ""}>下一頁 →</button>
+      `;
+      document.getElementById("catPrev")?.addEventListener("click", () => {
+        state.catalogPage--;
+        renderCatalog();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      document.getElementById("catNext")?.addEventListener("click", () => {
+        state.catalogPage++;
+        renderCatalog();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
   }
 
   function renderDeals() {
     const grid = document.getElementById("dealsGrid");
     const info = document.getElementById("dealsCount");
     const pag = document.getElementById("dealsPagination");
+    if (!grid || !info) return;
 
     if (state.dealsLoading) {
       info.textContent = "向 CheapShark API 查詢 Steam / Epic 最新價格中...";
       grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">載入即時特價資料中...</div>`;
-      pag.innerHTML = "";
+      if (pag) pag.innerHTML = "";
       return;
     }
 
     if (state.dealsError) {
       info.textContent = "查詢發生錯誤";
       grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">${escapeHtml(state.dealsError)}</div>`;
-      pag.innerHTML = "";
+      if (pag) pag.innerHTML = "";
       return;
     }
 
     if (!state.deals.length) {
       info.textContent = "查無符合條件的特價項目";
       grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">沒有符合目前篩選條件的特價，可以試著放寬價格上限或取消「只看特價中」。</div>`;
-      pag.innerHTML = "";
+      if (pag) pag.innerHTML = "";
       return;
     }
 
@@ -798,7 +1085,7 @@
 
     grid.innerHTML = state.deals.map((deal) => {
       const u = dealToUnified(deal);
-      const stars5 = scoreToStars(u.rating100);
+      const stars5 = scoreToStars(u.steamReviewPct ?? u.rating100);
       const inCompare = state.compareList.includes(u.key);
       const inWish = state.wishlist.some((w) => w.key === u.key);
       const discount = u.savings >= 1 ? `<span class="corner-badge discount">-${Math.round(u.savings)}%</span>` : "";
@@ -807,18 +1094,20 @@
       return `<article class="card">
         <div class="card-cover-wrap landscape" data-open="${escapeHtml(u.key)}">
           ${u.thumb
-            ? `<img src="${u.thumb}" alt="${escapeHtml(u.name)}" loading="lazy" />`
+            ? `<img src="${escapeHtml(u.thumb)}" alt="${escapeHtml(u.name)}" loading="lazy" />`
             : `<div class="card-cover-placeholder">${escapeHtml(u.name)}</div>`}
           <span class="corner-badge">${escapeHtml(u.storeName)}</span>
           ${discount}
         </div>
         <div class="card-body">
-          <h3 class="card-title" data-open="${escapeHtml(u.key)}">${escapeHtml(u.name)}</h3>
+          <h3 class="card-title" data-open="${escapeHtml(u.key)}" title="${escapeHtml(u.name)}">${escapeHtml(u.nameZh || u.name)}</h3>
           <div class="stars-row">
-            <span class="stars">${stars5 !== null ? renderStarsText(stars5) : "☆☆☆☆☆"}</span>
-            <span>${u.steamRatingPercent ? `Steam ${u.steamRatingPercent}%` : u.metacriticScore ? `MC ${u.metacriticScore}` : "無評分"}</span>
+            <span class="stars">${renderStarsText(stars5)}</span>
+            <span>${u.steamRatingPercent ? `${u.steamRatingPercent}%` : u.metacriticScore ? `MC ${u.metacriticScore}` : "無"}</span>
+            ${renderReviewBadgeHtml(u)}
           </div>
           <div class="meta-tags">
+            ${u.hasDemo === true ? `<span class="tag demo">有 Demo</span>` : ""}
             <span class="tag ${u.storeId === "1" ? "steam" : "epic"}">${escapeHtml(u.storeName)}</span>
             <span class="tag time">划算 ${u.dealRating.toFixed(1)}/10</span>
             ${u.metacriticScore ? `<span class="tag">MC ${u.metacriticScore}</span>` : ""}
@@ -834,7 +1123,7 @@
             <button class="btn ${inWish ? "btn-accent" : ""}" data-wish="${escapeHtml(u.key)}">
               ${inWish ? "♥ 已收藏" : "♡ 清單"}
             </button>
-            <a class="btn btn-primary" href="${safeHttpUrl(u.storeUrl || u.redirectUrl)}" target="_blank" rel="noopener noreferrer">${goLabel}</a>
+            <a class="btn btn-primary" href="${escapeHtml(safeHttpUrl(u.storeUrl || u.redirectUrl))}" target="_blank" rel="noopener noreferrer">${goLabel}</a>
           </div>
         </div>
       </article>`;
@@ -842,19 +1131,21 @@
 
     bindCardEvents(grid);
 
-    pag.innerHTML = `
-      <button class="btn btn-sm" id="dealPrev" ${state.dealsPage === 0 ? "disabled" : ""}>← 上一頁</button>
-      <span>第 ${state.dealsPage + 1} / ${state.dealsTotalPages} 頁</span>
-      <button class="btn btn-sm" id="dealNext" ${state.dealsPage >= state.dealsTotalPages - 1 ? "disabled" : ""}>下一頁 →</button>
-    `;
-    document.getElementById("dealPrev")?.addEventListener("click", () => {
-      fetchLiveDeals(state.dealsPage - 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    document.getElementById("dealNext")?.addEventListener("click", () => {
-      fetchLiveDeals(state.dealsPage + 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
+    if (pag) {
+      pag.innerHTML = `
+        <button class="btn btn-sm" id="dealPrev" ${state.dealsPage === 0 ? "disabled" : ""}>← 上一頁</button>
+        <span>第 ${state.dealsPage + 1} / ${state.dealsTotalPages} 頁</span>
+        <button class="btn btn-sm" id="dealNext" ${state.dealsPage >= state.dealsTotalPages - 1 ? "disabled" : ""}>下一頁 →</button>
+      `;
+      document.getElementById("dealPrev")?.addEventListener("click", () => {
+        fetchLiveDeals(state.dealsPage - 1);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      document.getElementById("dealNext")?.addEventListener("click", () => {
+        fetchLiveDeals(state.dealsPage + 1);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
   }
 
   function bindCardEvents(container) {
@@ -872,10 +1163,10 @@
   function renderCharts() {
     const notice = document.getElementById("chartNotice");
     if (typeof window.Chart === "undefined") {
-      notice.textContent = "圖表套件 Chart.js 暫時無法載入（可能受到網路或防火牆限制），其他功能仍可正常使用。";
+      if (notice) notice.textContent = "圖表套件 Chart.js 暫時無法載入（可能受到網路或防火牆限制），其他功能仍可正常使用。";
       return;
     }
-    notice.textContent = "圖表會依據你目前的「遊戲庫篩選結果」即時重繪。";
+    if (notice) notice.textContent = "圖表會依據你目前的「遊戲庫篩選結果」即時重繪。";
 
     const filtered = getFilteredCatalog();
     const genreCounts = new Map();
@@ -884,73 +1175,79 @@
     });
     const topGenres = [...genreCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
 
-    if (state.chartA) state.chartA.destroy();
-    const ctxA = document.getElementById("genreChart").getContext("2d");
-    state.chartA = new window.Chart(ctxA, {
-      type: "bar",
-      data: {
-        labels: topGenres.map(([k]) => k),
-        datasets: [{
-          label: "遊戲數量",
-          data: topGenres.map(([, v]) => v),
-          backgroundColor: "rgba(56, 189, 248, 0.72)",
-          borderRadius: 6,
-        }],
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: { legend: { display: false } },
-        scales: {
-          x: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" } },
-          y: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" }, beginAtZero: true },
+    const canvasA = document.getElementById("genreChart");
+    if (canvasA) {
+      if (state.chartA) state.chartA.destroy();
+      state.chartA = new window.Chart(canvasA.getContext("2d"), {
+        type: "bar",
+        data: {
+          labels: topGenres.map(([k]) => k),
+          datasets: [{
+            label: "遊戲數量",
+            data: topGenres.map(([, v]) => v),
+            backgroundColor: "rgba(56, 189, 248, 0.72)",
+            borderRadius: 6,
+          }],
         },
-      },
-    });
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" } },
+            y: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" }, beginAtZero: true },
+          },
+        },
+      });
+    }
 
     const scatterPoints = filtered
       .map((g) => {
         const hrs = getPlaytimeHours(g);
-        if (hrs === null || typeof g.total_rating !== "number") return null;
-        return { x: hrs, y: g.total_rating, label: g.name };
+        const score = g.steam_review_pct ?? g.total_rating;
+        if (hrs === null || typeof score !== "number") return null;
+        return { x: hrs, y: score, label: g.name_zh || g.name };
       })
       .filter(Boolean)
       .slice(0, 120);
 
-    if (state.chartB) state.chartB.destroy();
-    const ctxB = document.getElementById("scatterChart").getContext("2d");
-    state.chartB = new window.Chart(ctxB, {
-      type: "scatter",
-      data: {
-        datasets: [{
-          label: "遊戲（破關時數 vs 綜合評分）",
-          data: scatterPoints,
-          backgroundColor: "rgba(16, 185, 129, 0.75)",
-          pointRadius: 5,
-        }],
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: { labels: { color: "#cbd5e1" } },
-          tooltip: {
-            callbacks: {
-              label(ctx) {
-                const p = ctx.raw;
-                return `${p.label}：約 ${p.x}h，評分 ${p.y}`;
+    const canvasB = document.getElementById("scatterChart");
+    if (canvasB) {
+      if (state.chartB) state.chartB.destroy();
+      state.chartB = new window.Chart(canvasB.getContext("2d"), {
+        type: "scatter",
+        data: {
+          datasets: [{
+            label: "遊戲（破關時數 vs 綜合評分）",
+            data: scatterPoints,
+            backgroundColor: "rgba(16, 185, 129, 0.75)",
+            pointRadius: 5,
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { labels: { color: "#cbd5e1" } },
+            tooltip: {
+              callbacks: {
+                label(ctx) {
+                  const p = ctx.raw;
+                  return `${p.label}：約 ${p.x}h，評分 ${p.y}`;
+                },
               },
             },
           },
+          scales: {
+            x: { title: { display: true, text: "預計破關時間（小時）", color: "#94a3b8" }, ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" } },
+            y: { title: { display: true, text: "綜合評分（0–100）", color: "#94a3b8" }, ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" }, min: 0, max: 100 },
+          },
         },
-        scales: {
-          x: { title: { display: true, text: "預計破關時間（小時）", color: "#94a3b8" }, ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" } },
-          y: { title: { display: true, text: "綜合評分（0–100）", color: "#94a3b8" }, ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.12)" }, min: 0, max: 100 },
-        },
-      },
-    });
+      });
+    }
   }
 
+  // ---------- PART 2/3 END ----------
   // ---------- Compare & Wishlist ----------
   function toggleCompare(key) {
     const idx = state.compareList.indexOf(key);
@@ -971,6 +1268,7 @@
     const dock = document.getElementById("compareDock");
     const countEl = document.getElementById("compareDockCount");
     const namesEl = document.getElementById("compareDockNames");
+    if (!dock || !countEl || !namesEl) return;
     if (!state.compareList.length) {
       dock.classList.add("hidden");
       return;
@@ -978,7 +1276,10 @@
     dock.classList.remove("hidden");
     countEl.textContent = String(state.compareList.length);
     namesEl.textContent = state.compareList
-      .map((k) => resolveUnifiedByKey(k)?.name || k)
+      .map((k) => {
+        const it = resolveUnifiedByKey(k);
+        return it ? (it.nameZh || it.name) : k;
+      })
       .join(" / ");
   }
 
@@ -996,7 +1297,7 @@
         : (item.steamDeal ? Number(item.steamDeal.salePrice) : null);
       let buyUrl = "";
       if (item.type === "deal") {
-        buyUrl = item.storeUrl || item.redirectUrl;
+        buyUrl = item.storeUrl || item.redirectUrl || "";
       } else if (item.steamDeal) {
         buyUrl = getDirectStoreUrl({
           storeId: "1",
@@ -1017,13 +1318,16 @@
         key: item.key,
         type: item.type,
         name: item.name,
-        cover: item.cover,
+        nameZh: item.nameZh || "",
+        cover: item.cover || "",
         priceUsd: Number.isFinite(priceUsd) ? priceUsd : null,
-        storeName: item.type === "deal" ? item.storeName : (item.steamDeal ? "Steam" : item.epicDeal ? "Epic Games Store" : ""),
+        storeName: item.type === "deal"
+          ? item.storeName
+          : (item.steamDeal ? "Steam" : item.epicDeal ? "Epic Games Store" : ""),
         url: safeHttpUrl(buyUrl),
       });
       saveWishlist();
-      showToast(`已加入待買清單：${item.name}`);
+      showToast(`已加入待買清單：${item.nameZh || item.name}`);
     }
     renderCurrentTab();
   }
@@ -1047,13 +1351,62 @@
     state.currentDetailItem = item;
     const body = document.getElementById("detailBody");
     const title = document.getElementById("detailTitle");
-    title.textContent = item.name;
+    if (!body || !title) return;
 
-    const stars5 = scoreToStars(item.rating100);
+    title.textContent = item.nameZh && item.nameZh !== item.name
+      ? `${item.nameZh}（${item.name}）`
+      : item.name;
+
+    const platforms = Array.isArray(item.platforms) ? item.platforms : [];
+    const genres = Array.isArray(item.genres) ? item.genres : [];
+    const stars5 = scoreToStars(item.steamReviewPct ?? item.rating100);
+    const revBadge = getReviewBadge(item);
     const ttb = item.ttb;
     const ttbHtml = ttb
       ? `主線速通 ${ttb.hastily ?? "—"}h ／ 一般遊玩 ${ttb.normally ?? "—"}h ／ 全收集 ${ttb.completely ?? "—"}h`
       : "暫無破關時數資料";
+
+    let demoBoxHtml = "";
+    if (item.hasDemo === true) {
+      demoBoxHtml = `<div class="demo-box">
+        <span>🎮 <strong>提供 Steam 試玩版（Demo）！</strong>先試玩再決定要不要買。</span>
+        ${item.demoUrl ? `<a class="btn btn-accent btn-sm" href="${escapeHtml(item.demoUrl)}" target="_blank" rel="noopener noreferrer">下載 Demo</a>` : ""}
+      </div>`;
+    } else if (item.hasDemo === false) {
+      demoBoxHtml = `<p style="font-size:12px;color:var(--muted);margin:6px 0;"><strong>試玩版：</strong>目前未偵測到 Steam Demo（實際以商店頁為準）。</p>`;
+    } else {
+      demoBoxHtml = `<p style="font-size:12px;color:var(--muted);margin:6px 0;"><strong>試玩版：</strong>尚未檢查（新批次 Actions 會自動補抓，亦可點商店頁確認）。</p>`;
+    }
+
+    const hasZhSummary = Boolean(item.summaryZh);
+    const rawSummary = item.summary || "";
+    const summaryHtml = hasZhSummary
+      ? `<p style="font-size:14px;color:#e2e8f0;margin:10px 0 4px;">${escapeHtml(item.summaryZh)}</p>
+         <div class="tr-note"><span>來源：Steam 官方繁體中文簡介</span></div>`
+      : `<p id="detailSummaryText" style="font-size:14px;color:#e2e8f0;margin:10px 0 4px;">${escapeHtml(rawSummary || "暫無遊戲簡介。")}</p>
+         ${rawSummary && !hasChinese(rawSummary) ? `<div class="tr-note" id="detailSummaryNote">
+           <button class="btn btn-sm" id="trSummaryBtn">🌐 翻譯簡介成繁中</button>
+           <a href="${escapeHtml(googleTranslateUrl(rawSummary))}" target="_blank" rel="noopener noreferrer">用 Google 翻譯開啟</a>
+         </div>` : ""}`;
+
+    const reviews = Array.isArray(item.steamReviews) ? item.steamReviews : [];
+    const reviewsHtml = reviews.length
+      ? reviews.map((rv, idx) => `
+          <div class="review-card">
+            <div class="review-card-head">
+              <span class="review-badge ${rv.voted_up ? "rev-pos" : "rev-neg"}">${rv.voted_up ? "👍 推薦" : "👎 不推薦"}</span>
+              ${rv.hours ? `<span style="color:var(--muted);">遊玩 ${rv.hours} 小時</span>` : ""}
+              <span class="tag">${rv.language === "tchinese" ? "繁中評論" : "英文評論"}</span>
+            </div>
+            <p class="review-card-text" id="rvText-${idx}">${escapeHtml(rv.text)}</p>
+            ${rv.language !== "tchinese" && !hasChinese(rv.text) ? `
+              <p class="review-card-orig hidden" id="rvOrig-${idx}">原文：${escapeHtml(rv.text)}</p>
+              <div class="tr-note" id="rvNote-${idx}">
+                <button class="btn btn-sm" data-tr-rv="${idx}">🌐 翻譯成繁中</button>
+                <a href="${escapeHtml(googleTranslateUrl(rv.text))}" target="_blank" rel="noopener noreferrer">Google 翻譯</a>
+              </div>` : ""}
+          </div>`).join("")
+      : `<p style="font-size:13px;color:var(--muted);margin:0;">尚未收錄此遊戲的玩家評論文字（可直接點上方商店按鈕查看 Steam 評論）。</p>`;
 
     const similarGames = (item.similarIds || [])
       .map((sid) => state.gamesById.get(sid))
@@ -1062,8 +1415,8 @@
     const similarHtml = similarGames.length
       ? similarGames.map((sg) => `
           <div class="similar-card" data-open="${escapeHtml(catalogKey(sg.id))}">
-            ${sg.cover_url ? `<img src="${safeHttpUrl(sg.cover_url)}" alt="${escapeHtml(sg.name)}" loading="lazy" />` : ""}
-            <div>${escapeHtml(sg.name)}</div>
+            ${sg.cover_url ? `<img src="${escapeHtml(safeHttpUrl(sg.cover_url))}" alt="${escapeHtml(sg.name)}" loading="lazy" />` : ""}
+            <div>${escapeHtml(sg.name_zh || sg.name)}</div>
           </div>`).join("")
       : `<div style="color:var(--muted);font-size:13px;">資料庫暫無對應相似作品。</div>`;
 
@@ -1074,7 +1427,7 @@
       <div class="detail-layout">
         <div>
           ${item.cover
-            ? `<img class="detail-cover" src="${item.cover}" alt="${escapeHtml(item.name)}" />`
+            ? `<img class="detail-cover" src="${escapeHtml(item.cover)}" alt="${escapeHtml(item.name)}" />`
             : `<div class="card-cover-placeholder" style="height:260px;border:1px solid var(--border);border-radius:12px;">${escapeHtml(item.name)}</div>`}
           <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px;">
             <button class="btn ${inCmp ? "btn-primary" : ""}" id="detailCmpBtn">${inCmp ? "✓ 已在比較清單" : "＋ 加入比較差異"}</button>
@@ -1083,21 +1436,28 @@
         </div>
         <div>
           <div class="stars-row" style="margin-bottom:8px;">
-            <span class="stars" style="font-size:18px;">${stars5 !== null ? renderStarsText(stars5) : "☆☆☆☆☆"}</span>
+            <span class="stars" style="font-size:18px;">${renderStarsText(stars5)}</span>
             <strong>${stars5 !== null ? `${stars5.toFixed(1)} / 5.0` : "暫無評分"}</strong>
-            <span style="color:var(--muted);font-size:12px;">${item.releaseDate ? `發售：${escapeHtml(item.releaseDate)}` : ""}</span>
+            ${renderReviewBadgeHtml(item)}
+            ${revBadge.count ? `<span style="color:var(--muted);font-size:12px;">（${revBadge.pct ? `${revBadge.pct}% 好評・` : ""}${Number(revBadge.count).toLocaleString()} 則）</span>` : ""}
           </div>
-          <div class="meta-tags" style="margin-bottom:10px;">
-            ${item.platforms.map((os) => `<span class="tag os">${formatOsLabel(os)}</span>`).join("")}
-            ${item.genres.map((gn) => `<span class="tag">${escapeHtml(gn)}</span>`).join("")}
+          <div class="meta-tags" style="margin-bottom:8px;">
+            ${item.releaseDate ? `<span class="tag">發售：${escapeHtml(item.releaseDate)}</span>` : ""}
+            ${platforms.map((os) => `<span class="tag os">${formatOsLabel(os)}</span>`).join("")}
+            ${genres.map((gn) => `<span class="tag">${escapeHtml(gn)}</span>`).join("")}
           </div>
+          ${demoBoxHtml}
           <p style="font-size:13px;color:var(--muted);margin:6px 0;"><strong>預計破關時間：</strong>${escapeHtml(ttbHtml)}</p>
-          <p style="font-size:14px;color:#e2e8f0;margin:10px 0;">${escapeHtml(item.summary || "暫無遊戲簡介。")}</p>
+          ${summaryHtml}
           <h3 style="margin:14px 0 6px;font-size:15px;">Steam / Epic 即時價格比較</h3>
           <div id="detailStoreArea" class="store-cards">
             <div class="store-card">查詢雙平台最新價格中...</div>
           </div>
         </div>
+      </div>
+      <div style="margin-top:18px;">
+        <h3 style="margin:0 0 8px;font-size:15px;">玩家評價精選（繁中優先／英文支援自動翻譯）</h3>
+        ${reviewsHtml}
       </div>
       <div style="margin-top:18px;">
         <h3 style="margin:0 0 8px;font-size:15px;">相似作品推薦</h3>
@@ -1117,16 +1477,72 @@
       el.addEventListener("click", () => openDetailModal(el.dataset.open));
     });
 
+    const runSummaryTranslate = async () => {
+      const note = document.getElementById("detailSummaryNote");
+      const target = document.getElementById("detailSummaryText");
+      if (!target || !rawSummary) return;
+      if (note) note.textContent = "翻譯中...";
+      const zh = await translateToZhTw(rawSummary);
+      if (state.currentDetailItem?.key !== item.key) return;
+      if (zh) {
+        target.textContent = zh;
+        if (note) note.innerHTML = `<span>已由 MyMemory 自動翻譯</span><a href="${escapeHtml(googleTranslateUrl(rawSummary))}" target="_blank" rel="noopener noreferrer">對照 Google 翻譯</a>`;
+      } else if (note) {
+        note.innerHTML = `<span>免費翻譯額度暫滿或連線失敗</span><a href="${escapeHtml(googleTranslateUrl(rawSummary))}" target="_blank" rel="noopener noreferrer">點此用 Google 翻譯開啟</a>`;
+      }
+    };
+
+    const runReviewTranslate = async (idx) => {
+      const rv = reviews[idx];
+      if (!rv) return;
+      const textEl = document.getElementById(`rvText-${idx}`);
+      const origEl = document.getElementById(`rvOrig-${idx}`);
+      const noteEl = document.getElementById(`rvNote-${idx}`);
+      if (!textEl) return;
+      if (noteEl) noteEl.textContent = "翻譯中...";
+      const zh = await translateToZhTw(rv.text);
+      if (state.currentDetailItem?.key !== item.key) return;
+      if (zh) {
+        textEl.textContent = zh;
+        origEl?.classList.remove("hidden");
+        if (noteEl) noteEl.innerHTML = `<span>已由 MyMemory 自動翻譯</span><a href="${escapeHtml(googleTranslateUrl(rv.text))}" target="_blank" rel="noopener noreferrer">對照原文／Google 翻譯</a>`;
+      } else if (noteEl) {
+        noteEl.innerHTML = `<span>免費翻譯額度暫滿或失敗</span><a href="${escapeHtml(googleTranslateUrl(rv.text))}" target="_blank" rel="noopener noreferrer">點此用 Google 翻譯開啟</a>`;
+      }
+    };
+
+    document.getElementById("trSummaryBtn")?.addEventListener("click", runSummaryTranslate);
+    body.querySelectorAll("button[data-tr-rv]").forEach((btn) => {
+      btn.addEventListener("click", () => runReviewTranslate(Number(btn.dataset.trRv)));
+    });
+
     openModal("detailModal");
+
+    // Auto-translate sequentially in the background if enabled
+    if (state.autoTranslate) {
+      (async () => {
+        if (!hasZhSummary && rawSummary && !hasChinese(rawSummary)) {
+          await runSummaryTranslate();
+        }
+        for (let i = 0; i < reviews.length; i++) {
+          if (state.currentDetailItem?.key !== item.key) break;
+          if (reviews[i].language !== "tchinese" && !hasChinese(reviews[i].text)) {
+            await runReviewTranslate(i);
+          }
+        }
+      })();
+    }
 
     // Populate Steam & Epic live store cards
     const storeArea = document.getElementById("detailStoreArea");
-    if (item.type === "deal") {
+    if (!storeArea) return;
+
+    if (item.type === "deal" && item.dealID) {
       const storeUrl = safeHttpUrl(item.storeUrl || item.redirectUrl);
       const cheapSharkUrl = safeHttpUrl(item.redirectUrl);
       const otherStoreId = item.storeId === "1" ? "25" : "1";
       const otherStoreName = STORE_NAMES[otherStoreId];
-      let otherHtml = `<p style="font-size:12px;color:var(--muted);margin:0;">查詢 ${otherStoreName} 中...</p>`;
+      const dealRatingVal = Number(item.dealRating) || 0;
       storeArea.innerHTML = `
         <div class="store-card">
           <h4>${escapeHtml(item.storeName)}</h4>
@@ -1135,16 +1551,16 @@
             ${item.isOnSale && item.normalPrice > item.salePrice ? `<span class="price-old">${formatMoney(item.normalPrice)}</span>` : ""}
           </div>
           <p style="font-size:12px;color:var(--muted);margin:6px 0;">
-            划算指數 ${item.dealRating.toFixed(1)}/10
-            ${item.steamRatingPercent ? ` ・ Steam 好評 ${item.steamRatingPercent}% (${item.steamRatingCount.toLocaleString()})` : ""}
+            划算指數 ${dealRatingVal.toFixed(1)}/10
+            ${item.steamRatingPercent ? ` ・ Steam 好評 ${item.steamRatingPercent}% (${Number(item.steamRatingCount || 0).toLocaleString()})` : ""}
             ${item.metacriticScore ? ` ・ Metacritic ${item.metacriticScore}` : ""}
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
-            <a class="btn btn-primary btn-sm" href="${storeUrl}" target="_blank" rel="noopener noreferrer">前往 ${escapeHtml(item.storeName)}</a>
-            <a class="btn btn-ghost btn-sm" href="${cheapSharkUrl}" target="_blank" rel="noopener noreferrer">特價來源</a>
+            <a class="btn btn-primary btn-sm" href="${escapeHtml(storeUrl)}" target="_blank" rel="noopener noreferrer">前往 ${escapeHtml(item.storeName)}</a>
+            ${cheapSharkUrl ? `<a class="btn btn-ghost btn-sm" href="${escapeHtml(cheapSharkUrl)}" target="_blank" rel="noopener noreferrer">特價來源</a>` : ""}
           </div>
         </div>
-        <div class="store-card" id="otherStoreCard"><h4>${otherStoreName}</h4>${otherHtml}</div>
+        <div class="store-card" id="otherStoreCard"><h4>${otherStoreName}</h4><p style="font-size:12px;color:var(--muted);margin:0;">查詢 ${otherStoreName} 中...</p></div>
       `;
       try {
         const { data } = await fetchCheapSharkJson(
@@ -1163,14 +1579,14 @@
             }));
             const otherCsUrl = `${CHEAPSHARK_REDIRECT}${encodeURIComponent(best.dealID)}`;
             card.innerHTML = `<h4>${otherStoreName}</h4>
-               <div class="price-box">
-                 <span class="price-now">${formatMoney(best.salePrice)}</span>
-                 ${best.isOnSale === "1" && Number(best.normalPrice) > Number(best.salePrice) ? `<span class="price-old">${formatMoney(best.normalPrice)}</span>` : ""}
-               </div>
-               <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;">
-                 <a class="btn btn-primary btn-sm" href="${otherDirectUrl}" target="_blank" rel="noopener noreferrer">前往 ${otherStoreName}</a>
-                 <a class="btn btn-ghost btn-sm" href="${otherCsUrl}" target="_blank" rel="noopener noreferrer">特價來源</a>
-               </div>`;
+              <div class="price-box">
+                <span class="price-now">${formatMoney(best.salePrice)}</span>
+                ${best.isOnSale === "1" && Number(best.normalPrice) > Number(best.salePrice) ? `<span class="price-old">${formatMoney(best.normalPrice)}</span>` : ""}
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;">
+                <a class="btn btn-primary btn-sm" href="${escapeHtml(otherDirectUrl)}" target="_blank" rel="noopener noreferrer">前往 ${otherStoreName}</a>
+                <a class="btn btn-ghost btn-sm" href="${escapeHtml(otherCsUrl)}" target="_blank" rel="noopener noreferrer">特價來源</a>
+              </div>`;
           } else {
             card.innerHTML = `<h4>${otherStoreName}</h4><p style="font-size:12px;color:var(--muted);margin:0;">CheapShark 暫無完全相符的 ${otherStoreName} 價格。</p>`;
           }
@@ -1182,9 +1598,16 @@
       return;
     }
 
-    // IGDB item: look up both Steam & Epic
-    const game = state.gamesById.get(item.id);
-    if (!game) return;
+    const game = item.type === "igdb" ? state.gamesById.get(item.id) : null;
+    if (!game) {
+      storeArea.innerHTML = `<div class="store-card">
+        <h4>${escapeHtml(item.storeName || "已收藏參考價格")}</h4>
+        <p style="font-size:12px;color:var(--muted);margin:4px 0 8px;">${Number.isFinite(item.priceUsd) ? formatMoney(item.priceUsd) : "暫無即時報價"}</p>
+        ${item.url ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(safeHttpUrl(item.url))}" target="_blank" rel="noopener noreferrer">前往商店</a>` : ""}
+      </div>`;
+      return;
+    }
+
     const { steamDeal, epicDeal } = await lookupBothStoresForGame(game);
     if (state.currentDetailItem?.key !== item.key) return;
 
@@ -1210,12 +1633,12 @@
            ${steamDeal.metacriticScore > 0 ? ` ・ MC ${steamDeal.metacriticScore}` : ""}
          </p>
          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
-           <a class="btn btn-primary btn-sm" href="${steamDirectUrl}" target="_blank" rel="noopener noreferrer">前往 Steam 商店</a>
-           <a class="btn btn-ghost btn-sm" href="${CHEAPSHARK_REDIRECT}${encodeURIComponent(steamDeal.dealID)}" target="_blank" rel="noopener noreferrer">特價來源</a>
+           <a class="btn btn-primary btn-sm" href="${escapeHtml(steamDirectUrl)}" target="_blank" rel="noopener noreferrer">前往 Steam 商店</a>
+           <a class="btn btn-ghost btn-sm" href="${escapeHtml(`${CHEAPSHARK_REDIRECT}${encodeURIComponent(steamDeal.dealID)}`)}" target="_blank" rel="noopener noreferrer">特價來源</a>
          </div>`
       : (item.steamUrl
           ? `<p style="font-size:12px;color:var(--muted);margin:4px 0 8px;">CheapShark 暫無即時報價</p>
-             <a class="btn btn-sm" href="${item.steamUrl}" target="_blank" rel="noopener noreferrer">開啟 Steam 商店頁</a>`
+             <a class="btn btn-sm" href="${escapeHtml(item.steamUrl)}" target="_blank" rel="noopener noreferrer">開啟 Steam 商店頁</a>`
           : `<p style="font-size:12px;color:var(--muted);margin:0;">未收錄 Steam 商店資訊</p>`);
 
     const epicHtml = epicDeal
@@ -1225,12 +1648,12 @@
          </div>
          <p style="font-size:12px;color:var(--muted);margin:6px 0;">划算指數 ${Number(epicDeal.dealRating || 0).toFixed(1)}/10</p>
          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
-           <a class="btn btn-primary btn-sm" href="${epicDirectUrl}" target="_blank" rel="noopener noreferrer">前往 Epic 商店</a>
-           <a class="btn btn-ghost btn-sm" href="${CHEAPSHARK_REDIRECT}${encodeURIComponent(epicDeal.dealID)}" target="_blank" rel="noopener noreferrer">特價來源</a>
+           <a class="btn btn-primary btn-sm" href="${escapeHtml(epicDirectUrl)}" target="_blank" rel="noopener noreferrer">前往 Epic 商店</a>
+           <a class="btn btn-ghost btn-sm" href="${escapeHtml(`${CHEAPSHARK_REDIRECT}${encodeURIComponent(epicDeal.dealID)}`)}" target="_blank" rel="noopener noreferrer">特價來源</a>
          </div>`
       : (item.epicUrl
           ? `<p style="font-size:12px;color:var(--muted);margin:4px 0 8px;">CheapShark 暫無即時報價</p>
-             <a class="btn btn-sm" href="${item.epicUrl}" target="_blank" rel="noopener noreferrer">開啟 Epic 商店頁</a>`
+             <a class="btn btn-sm" href="${escapeHtml(item.epicUrl)}" target="_blank" rel="noopener noreferrer">開啟 Epic 商店頁</a>`
           : `<p style="font-size:12px;color:var(--muted);margin:0;">CheapShark 暫無 Epic 報價</p>`);
 
     storeArea.innerHTML = `
@@ -1242,6 +1665,7 @@
   async function openCompareModal() {
     if (!state.compareList.length) return;
     const body = document.getElementById("compareBody");
+    if (!body) return;
     body.innerHTML = `<p style="color:var(--muted);">正在同步各遊戲 Steam / Epic 最新價格...</p>`;
     openModal("compareModal");
 
@@ -1251,14 +1675,17 @@
       if (!it) continue;
       if (it.type === "igdb") {
         const g = state.gamesById.get(it.id);
-        if (g) await lookupBothStoresForGame(g);
-        items.push(gameToUnified(g));
+        if (g) {
+          await lookupBothStoresForGame(g);
+          items.push(gameToUnified(g));
+        }
       } else {
         items.push(it);
       }
     }
+    if (!items.length) return;
 
-    const bestRating = Math.max(...items.map((x) => x.rating100 || 0));
+    const bestRating = Math.max(0, ...items.map((x) => x.steamReviewPct ?? x.rating100 ?? 0));
     const ttbVals = items.map((x) => (x.ttb?.normally ?? x.ttb?.hastily ?? null)).filter((v) => v !== null);
     const shortestTtb = ttbVals.length ? Math.min(...ttbVals) : null;
     const priceVals = items.map((x) => {
@@ -1273,8 +1700,8 @@
 
     const headCols = items.map((it) => `
       <td>
-        ${it.cover ? `<img src="${it.cover}" alt="${escapeHtml(it.name)}" style="width:90px;border-radius:8px;display:block;margin-bottom:6px;" />` : ""}
-        <strong>${escapeHtml(it.name)}</strong>
+        ${it.cover ? `<img src="${escapeHtml(it.cover)}" alt="${escapeHtml(it.name)}" style="width:90px;border-radius:8px;display:block;margin-bottom:6px;" />` : ""}
+        <strong title="${escapeHtml(it.name)}">${escapeHtml(it.nameZh || it.name)}</strong>
         <div><button class="btn btn-ghost btn-sm" data-rm-cmp="${escapeHtml(it.key)}">移除</button></div>
       </td>`).join("");
 
@@ -1282,13 +1709,21 @@
       <tbody>
         <tr><th>遊戲</th>${headCols}</tr>
         <tr><th>發售日期</th>${items.map((x) => `<td>${escapeHtml(x.releaseDate || "未知")}</td>`).join("")}</tr>
-        <tr><th>推薦星數 / 評分</th>${items.map((x) => {
-          const s = scoreToStars(x.rating100);
-          const isBest = bestRating > 0 && x.rating100 === bestRating;
-          return `<td class="${isBest ? "highlight-best" : ""}">${s !== null ? `${renderStarsText(s)} ${s.toFixed(1)} (${Math.round(x.rating100)})` : "暫無評分"}</td>`;
+        <tr><th>推薦星數 / 整體評價</th>${items.map((x) => {
+          const val = x.steamReviewPct ?? x.rating100 ?? 0;
+          const s = scoreToStars(val);
+          const isBest = bestRating > 0 && val === bestRating;
+          return `<td class="${isBest ? "highlight-best" : ""}">${s !== null ? `${renderStarsText(s)} ${s.toFixed(1)}` : "暫無"}<div style="margin-top:4px;">${renderReviewBadgeHtml(x)}</div></td>`;
         }).join("")}</tr>
-        <tr><th>作業系統</th>${items.map((x) => `<td>${x.platforms.length ? x.platforms.map(formatOsLabel).join(" / ") : "未知"}</td>`).join("")}</tr>
-        <tr><th>遊戲類型</th>${items.map((x) => `<td>${escapeHtml(x.genres.join("、") || "未知")}</td>`).join("")}</tr>
+        <tr><th>Demo 試玩版</th>${items.map((x) => `<td>${x.hasDemo === true ? `<span class="tag demo">有試玩版</span>` : x.hasDemo === false ? "未偵測到" : "尚未檢查"}</td>`).join("")}</tr>
+        <tr><th>作業系統</th>${items.map((x) => {
+          const p = Array.isArray(x.platforms) ? x.platforms : [];
+          return `<td>${p.length ? p.map(formatOsLabel).join(" / ") : "未知"}</td>`;
+        }).join("")}</tr>
+        <tr><th>遊戲類型</th>${items.map((x) => {
+          const gn = Array.isArray(x.genres) ? x.genres : [];
+          return `<td>${escapeHtml(gn.join("、") || "未知")}</td>`;
+        }).join("")}</tr>
         <tr><th>預計破關時間</th>${items.map((x) => {
           const hrs = x.ttb?.normally ?? x.ttb?.hastily ?? null;
           const isBest = shortestTtb !== null && hrs === shortestTtb;
@@ -1322,6 +1757,7 @@
 
   function openWishlistModal() {
     const body = document.getElementById("wishlistBody");
+    if (!body) return;
     const totalUsd = state.wishlist.reduce((sum, w) => sum + (Number.isFinite(w.priceUsd) ? w.priceUsd : 0), 0);
     const pct = Math.min(100, (totalUsd / Math.max(1, state.budgetUsd)) * 100);
     const over = totalUsd > state.budgetUsd;
@@ -1331,13 +1767,13 @@
       ? state.wishlist.map((w) => `
           <div class="wishlist-row">
             <div>
-              <strong>${escapeHtml(w.name)}</strong>
+              <strong>${escapeHtml(w.nameZh || w.name)}</strong>
               <div style="font-size:12px;color:var(--muted);">
                 ${Number.isFinite(w.priceUsd) ? `${escapeHtml(w.storeName || "參考價")}：${formatMoney(w.priceUsd)}` : "尚未同步即時價格（點進遊戲詳情查價）"}
               </div>
             </div>
             <div style="display:flex;gap:6px;">
-              ${w.url ? `<a class="btn btn-primary btn-sm" href="${safeHttpUrl(w.url)}" target="_blank" rel="noopener noreferrer">前往</a>` : ""}
+              ${w.url ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(safeHttpUrl(w.url))}" target="_blank" rel="noopener noreferrer">前往</a>` : ""}
               <button class="btn btn-sm" data-rm-wish="${escapeHtml(w.key)}">移除</button>
             </div>
           </div>`).join("")
@@ -1360,7 +1796,7 @@
           </div>
           <label style="font-size:12px;display:flex;align-items:center;gap:6px;">
             預算上限（USD）：
-<input type="number" id="budgetInput" min="1" step="5" value="${state.budgetUsd}" style="width:90px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft);" />
+            <input type="number" id="budgetInput" min="1" step="5" value="${state.budgetUsd}" style="width:90px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft);" />
           </label>
         </div>
         <div class="progress-track"><div class="progress-fill ${over ? "over" : ""}" style="width:${pct}%;"></div></div>
@@ -1385,7 +1821,6 @@
         openWishlistModal();
       }
     });
-
     body.querySelectorAll("button[data-rm-wish]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.wishlist = state.wishlist.filter((w) => w.key !== btn.dataset.rmWish);
@@ -1394,14 +1829,13 @@
         renderCurrentTab();
       });
     });
-
     document.getElementById("exportWishBtn")?.addEventListener("click", () => {
       const box = document.getElementById("wishlistJsonBox");
+      if (!box) return;
       box.value = JSON.stringify({ budgetUsd: state.budgetUsd, wishlist: state.wishlist });
       box.select();
       showToast("已產生 JSON，全選複製即可保存！");
     });
-
     document.getElementById("importWishBtn")?.addEventListener("click", () => {
       try {
         const raw = JSON.parse(document.getElementById("wishlistJsonBox").value.trim());
@@ -1418,7 +1852,6 @@
         showToast("JSON 格式錯誤，請確認完整貼上。");
       }
     });
-
     document.getElementById("clearWishBtn")?.addEventListener("click", () => {
       state.wishlist = [];
       saveWishlist();
@@ -1430,10 +1863,10 @@
   }
 
   function runQuizRecommend() {
-    const mood = document.getElementById("quizMood").value;
-    const length = document.getElementById("quizLength").value;
-    const os = document.getElementById("quizOs").value;
-    const store = document.getElementById("quizStore").value;
+    const mood = document.getElementById("quizMood")?.value || "any";
+    const length = document.getElementById("quizLength")?.value || "any";
+    const os = document.getElementById("quizOs")?.value || "any";
+    const store = document.getElementById("quizStore")?.value || "all";
 
     const moodGenres = {
       any: [],
@@ -1470,17 +1903,26 @@
     }).sort((a, b) => b.score - a.score).slice(0, 3);
 
     const out = document.getElementById("quizResults");
+    if (!out) return;
     out.innerHTML = scored.map(({ game, reasons }) => {
-      const s = scoreToStars(game.total_rating);
+      const u = gameToUnified(game);
+      const s = scoreToStars(u.steamReviewPct ?? u.rating100);
       return `<div class="card">
-        <div class="card-cover-wrap" data-open="${escapeHtml(catalogKey(game.id))}">
-          ${game.cover_url ? `<img src="${safeHttpUrl(game.cover_url)}" alt="${escapeHtml(game.name)}" />` : ""}
+        <div class="card-cover-wrap" data-open="${escapeHtml(u.key)}">
+          ${u.cover ? `<img src="${escapeHtml(u.cover)}" alt="${escapeHtml(u.name)}" />` : ""}
         </div>
         <div class="card-body">
-          <h3 class="card-title" data-open="${escapeHtml(catalogKey(game.id))}">${escapeHtml(game.name)}</h3>
-          <div class="stars-row"><span class="stars">${renderStarsText(s)}</span><span>${s ? s.toFixed(1) : "—"}</span></div>
-          <div class="meta-tags">${reasons.map((r) => `<span class="tag os">${escapeHtml(r)}</span>`).join("")}</div>
-          <button class="btn btn-primary btn-sm" data-open="${escapeHtml(catalogKey(game.id))}">查看雙平台價格</button>
+          <h3 class="card-title" data-open="${escapeHtml(u.key)}">${escapeHtml(u.nameZh || u.name)}</h3>
+          <div class="stars-row">
+            <span class="stars">${renderStarsText(s)}</span>
+            <span>${s !== null ? s.toFixed(1) : "—"}</span>
+            ${renderReviewBadgeHtml(u)}
+          </div>
+          <div class="meta-tags">
+            ${u.hasDemo === true ? `<span class="tag demo">有 Demo</span>` : ""}
+            ${reasons.map((r) => `<span class="tag os">${escapeHtml(r)}</span>`).join("")}
+          </div>
+          <button class="btn btn-primary btn-sm" data-open="${escapeHtml(u.key)}">查看詳情與價格</button>
         </div>
       </div>`;
     }).join("");
@@ -1506,7 +1948,7 @@
       return;
     }
     const pick = pool[Math.floor(Math.random() * pool.length)];
-    showToast(`🎲 隨機抽中：${pick.name}`);
+    showToast(`🎲 隨機抽中：${pick.name_zh || pick.name}`);
     openDetailModal(catalogKey(pick.id));
   }
 
@@ -1514,8 +1956,10 @@
     state.tab = "deals";
     state.dealsSearch = keyword;
     state.dealsOnSale = false;
-    document.getElementById("dealSearchInput").value = keyword;
-    document.getElementById("dealOnSale").checked = false;
+    const input = document.getElementById("dealSearchInput");
+    const chk = document.getElementById("dealOnSale");
+    if (input) input.value = keyword;
+    if (chk) chk.checked = false;
     renderCurrentTab();
     fetchLiveDeals(0);
   }
@@ -1529,7 +1973,7 @@
       });
     });
 
-    document.getElementById("currencyToggle").addEventListener("click", () => {
+    document.getElementById("currencyToggle")?.addEventListener("click", () => {
       if (!state.fxRate) return;
       state.currency = state.currency === "USD" ? "TWD" : "USD";
       safeStorageSet(STORAGE_KEY_CURRENCY, state.currency);
@@ -1537,12 +1981,17 @@
       renderCurrentTab();
     });
 
-    document.getElementById("openQuizBtn").addEventListener("click", () => openModal("quizModal"));
-    document.getElementById("runQuizBtn").addEventListener("click", runQuizRecommend);
-    document.getElementById("randomBtn").addEventListener("click", pickRandomGame);
-    document.getElementById("openWishlistBtn").addEventListener("click", openWishlistModal);
-    document.getElementById("openCompareDockBtn").addEventListener("click", openCompareModal);
-    document.getElementById("clearCompareBtn").addEventListener("click", () => {
+    document.getElementById("openQuizBtn")?.addEventListener("click", () => openModal("quizModal"));
+    document.getElementById("heroQuizBtn")?.addEventListener("click", () => openModal("quizModal"));
+    document.getElementById("heroDealsBtn")?.addEventListener("click", () => {
+      state.tab = "deals";
+      renderCurrentTab();
+    });
+    document.getElementById("runQuizBtn")?.addEventListener("click", runQuizRecommend);
+    document.getElementById("randomBtn")?.addEventListener("click", pickRandomGame);
+    document.getElementById("openWishlistBtn")?.addEventListener("click", openWishlistModal);
+    document.getElementById("openCompareDockBtn")?.addEventListener("click", openCompareModal);
+    document.getElementById("clearCompareBtn")?.addEventListener("click", () => {
       state.compareList = [];
       updateCompareDock();
       renderCurrentTab();
@@ -1560,42 +2009,41 @@
       if (e.key === "Escape") closeAllModals();
     });
 
-    // Catalog controls
     const catSearch = document.getElementById("catalogSearch");
-    catSearch.addEventListener("input", () => {
+    catSearch?.addEventListener("input", () => {
       state.search = catSearch.value;
       state.catalogPage = 0;
       renderCatalog();
     });
-    catSearch.addEventListener("keydown", (e) => {
+    catSearch?.addEventListener("keydown", (e) => {
       if (e.key === "Enter" && catSearch.value.trim()) {
         switchToLiveSearch(catSearch.value.trim());
       }
     });
-    document.getElementById("liveSearchJumpBtn").addEventListener("click", () => {
-      switchToLiveSearch(catSearch.value.trim());
+    document.getElementById("liveSearchJumpBtn")?.addEventListener("click", () => {
+      switchToLiveSearch(catSearch ? catSearch.value.trim() : "");
     });
-    document.getElementById("preferredStore").addEventListener("change", (e) => {
+    document.getElementById("preferredStore")?.addEventListener("change", (e) => {
       state.preferredStore = e.target.value;
       state.catalogPage = 0;
       renderCatalog();
     });
-    document.getElementById("timeFilter").addEventListener("change", (e) => {
+    document.getElementById("timeFilter")?.addEventListener("change", (e) => {
       state.timeFilter = e.target.value;
       state.catalogPage = 0;
       renderCatalog();
     });
-    document.getElementById("releaseFilter").addEventListener("change", (e) => {
+    document.getElementById("releaseFilter")?.addEventListener("change", (e) => {
       state.releaseFilter = e.target.value;
       state.catalogPage = 0;
       renderCatalog();
     });
-    document.getElementById("minStarsFilter").addEventListener("change", (e) => {
+    document.getElementById("minStarsFilter")?.addEventListener("change", (e) => {
       state.minStars = Number(e.target.value) || 0;
       state.catalogPage = 0;
       renderCatalog();
     });
-    document.getElementById("catalogSort").addEventListener("change", (e) => {
+    document.getElementById("catalogSort")?.addEventListener("change", (e) => {
       state.catalogSort = e.target.value;
       state.catalogPage = 0;
       renderCatalog();
@@ -1610,7 +2058,21 @@
         renderCatalog();
       });
     });
-    document.getElementById("resetCatalogBtn").addEventListener("click", () => {
+    document.getElementById("demoOnlyChip")?.addEventListener("click", (e) => {
+      state.demoOnly = !state.demoOnly;
+      e.currentTarget.classList.toggle("demo-active", state.demoOnly);
+      state.catalogPage = 0;
+      renderCatalog();
+    });
+    const autoTrEl = document.getElementById("autoTranslateToggle");
+    if (autoTrEl) {
+      state.autoTranslate = autoTrEl.checked;
+      autoTrEl.addEventListener("change", (e) => {
+        state.autoTranslate = e.target.checked;
+        showToast(state.autoTranslate ? "已開啟詳情自動翻譯" : "已關閉自動翻譯（仍可手動翻譯）");
+      });
+    }
+    document.getElementById("resetCatalogBtn")?.addEventListener("click", () => {
       state.search = "";
       state.preferredStore = "all";
       state.selectedOS.clear();
@@ -1618,9 +2080,10 @@
       state.timeFilter = "all";
       state.releaseFilter = "all";
       state.minStars = 0;
+      state.demoOnly = false;
       state.catalogSort = "popular";
       state.catalogPage = 0;
-      catSearch.value = "";
+      if (catSearch) catSearch.value = "";
       document.getElementById("preferredStore").value = "all";
       document.getElementById("timeFilter").value = "all";
       document.getElementById("releaseFilter").value = "all";
@@ -1628,16 +2091,17 @@
       document.getElementById("catalogSort").value = "popular";
       document.querySelectorAll("#osChips .chip").forEach((c) => c.classList.remove("os-active"));
       document.querySelectorAll("#genreChips .chip").forEach((c) => c.classList.remove("active"));
+      document.getElementById("demoOnlyChip")?.classList.remove("demo-active");
       renderCatalog();
     });
-    document.getElementById("loadPricesBtn").addEventListener("click", () => {
+    document.getElementById("loadPricesBtn")?.addEventListener("click", () => {
       const filtered = getFilteredCatalog();
       const start = state.catalogPage * PAGE_SIZE;
       hydrateSteamPricesForVisible(filtered.slice(start, start + PAGE_SIZE));
     });
 
     // Live Deals controls
-    document.getElementById("fetchDealsBtn").addEventListener("click", () => {
+    document.getElementById("fetchDealsBtn")?.addEventListener("click", () => {
       state.dealsSearch = document.getElementById("dealSearchInput").value;
       state.dealsStore = document.getElementById("dealStore").value;
       state.dealsSort = document.getElementById("dealSort").value;
@@ -1649,8 +2113,8 @@
       state.dealsAAA = document.getElementById("dealAAA").checked;
       fetchLiveDeals(0);
     });
-    document.getElementById("dealSearchInput").addEventListener("keydown", (e) => {
-      if (e.key === "Enter") document.getElementById("fetchDealsBtn").click();
+    document.getElementById("dealSearchInput")?.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") document.getElementById("fetchDealsBtn")?.click();
     });
   }
 
