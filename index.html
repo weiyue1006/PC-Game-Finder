@@ -122,6 +122,14 @@
           <button class="chip" data-os="mac">macOS</button>
           <button class="chip" data-os="linux">Linux</button>
         </div>
+        <div class="chip-row">
+          <span class="chip-label">試玩與翻譯：</span>
+          <button class="chip" id="demoOnlyChip">🎮 只看有 Demo 試玩版</button>
+          <label class="inline-toggle">
+            <input type="checkbox" id="autoTranslateToggle" checked />
+            開啟詳情時自動將英文簡介／評論翻成繁中
+          </label>
+        </div>
 
         <div class="chip-row" id="genreChips"></div>
       </div>
@@ -237,7 +245,7 @@
   </main>
 
   <footer class="footer">
-    PC Game Finder（期末專題展示網站）・遊戲資料來源：<a href="https://www.igdb.com/" target="_blank" rel="noopener noreferrer">IGDB</a>・即時價格資料：<a href="https://apidocs.cheapshark.com/" target="_blank" rel="noopener noreferrer">CheapShark API</a>・參考匯率：<a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter API</a>（價格為美國區美元參考報價，實際金額與地區定價請以商店結帳頁為準）。
+    PC Game Finder（期末專題展示網站）・遊戲資料：<a href="https://www.igdb.com/" target="_blank" rel="noopener noreferrer">IGDB</a>・即時價格：<a href="https://apidocs.cheapshark.com/" target="_blank" rel="noopener noreferrer">CheapShark API</a>・Demo／評論資訊：Steam 商店公開頁面・匯率：<a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter API</a>・機器翻譯：<a href="https://mymemory.translated.net/" target="_blank" rel="noopener noreferrer">MyMemory API</a>。
   </footer>
 
   <!-- Floating Compare Dock -->
