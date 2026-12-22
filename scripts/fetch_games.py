@@ -1,5 +1,7 @@
+import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -10,8 +12,14 @@ from pathlib import Path
 
 TWITCH_TOKEN_URL = "https://id.twitch.tv/oauth2/token"
 IGDB_BASE_URL = "https://api.igdb.com/v4"
-USER_AGENT = "PC-Game-Finder/1.0 (GitHub Actions)"
-REQUEST_INTERVAL = 0.35  # 保持低於 IGDB 每秒 4 次請求上限
+STEAM_APPDETAILS_URL = "https://store.steampowered.com/api/appdetails"
+STEAM_APPREVIEWS_URL = "https://store.steampowered.com/appreviews"
+USER_AGENT = "PC-Game-Finder/1.1 (GitHub Actions)"
+
+REQUEST_INTERVAL = 0.35   # 低於 IGDB 每秒 4 次限制
+STEAM_INTERVAL = 0.7      # 避免連續請求 Steam 商店端點過快
+MAX_STEAM_ENRICH = 50     # 每次執行最多補抓 50 款未快取/過期的 Steam 遊戲
+STEAM_CACHE_TTL = 7 * 86400  # 快取保留 7 天
 
 PLATFORM_MAP = {
     6: "windows",
@@ -19,7 +27,25 @@ PLATFORM_MAP = {
     3: "linux",
 }
 
+STEAM_EXTRA_KEYS = (
+    "has_demo",
+    "demo_appid",
+    "demo_url",
+    "header_image",
+    "summary_zh",
+    "name_zh",
+    "steam_review_desc",
+    "steam_review_pct",
+    "steam_review_count",
+    "steam_reviews",
+    "steam_checked_at",
+)
+
 OUTPUT_PATH = Path("data/games.json")
+
+
+class SteamRateLimitError(RuntimeError):
+    pass
 
 
 def get_env_required(name: str) -> str:
@@ -28,6 +54,28 @@ def get_env_required(name: str) -> str:
         print(f"錯誤：找不到環境變數 {name}，請確認 GitHub Secrets 已設定。", file=sys.stderr)
         sys.exit(1)
     return value
+
+
+def has_cjk(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
+
+
+def clean_text(raw: str, limit: int = 380) -> str:
+    if not raw:
+        return ""
+    text = re.sub(r"<br\s*/?>|</p>", " ", str(raw), flags=re.IGNORECASE)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) > limit:
+        return text[:limit].rstrip() + "..."
+    return text
+
+
+def safe_http_url(url) -> str | None:
+    if isinstance(url, str) and url.startswith(("https://", "http://")):
+        return url
+    return None
 
 
 def get_twitch_token(client_id: str, client_secret: str) -> str:
@@ -91,6 +139,163 @@ def igdb_post(endpoint: str, query: str, client_id: str, token: str) -> list:
     return []
 
 
+def steam_get_json(url: str) -> dict | None:
+    time.sleep(STEAM_INTERVAL)
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; PC-Game-Finder/1.1)",
+            "Accept": "application/json",
+        },
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as err:
+        if err.code in (429, 403):
+            raise SteamRateLimitError(f"Steam 回傳 HTTP {err.code}") from err
+        return None
+    except (urllib.error.URLError, json.JSONDecodeError, TimeoutError):
+        return None
+
+
+def load_previous_steam_cache() -> dict[int, dict]:
+    if not OUTPUT_PATH.exists():
+        return {}
+    try:
+        old = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    cache: dict[int, dict] = {}
+    for g in old.get("games", []):
+        gid = g.get("id")
+        if isinstance(gid, int) and g.get("steam_checked_at"):
+            cache[gid] = {k: g.get(k) for k in STEAM_EXTRA_KEYS}
+    print(f"已載入既有 Steam 快取：{len(cache)} 筆。")
+    return cache
+
+
+def parse_reviews(payload: dict | None, language: str, max_items: int) -> list[dict]:
+    if not isinstance(payload, dict) or payload.get("success") != 1:
+        return []
+    items = []
+    for r in payload.get("reviews") or []:
+        text = clean_text(r.get("review", ""), limit=340)
+        if not text:
+            continue
+        author = r.get("author") or {}
+        playtime_min = author.get("playtime_forever")
+        hours = round(playtime_min / 60, 1) if isinstance(playtime_min, (int, float)) and playtime_min > 0 else None
+        items.append(
+            {
+                "text": text,
+                "voted_up": bool(r.get("voted_up", True)),
+                "language": language,
+                "hours": hours,
+            }
+        )
+        if len(items) >= max_items:
+            break
+    return items
+
+
+def fetch_steam_extra(app_id: str) -> dict:
+    result = {k: None for k in STEAM_EXTRA_KEYS}
+    result["steam_reviews"] = []
+
+    details_url = f"{STEAM_APPDETAILS_URL}?appids={urllib.parse.quote(app_id)}&l=tchinese"
+    details_payload = steam_get_json(details_url)
+    app_block = details_payload.get(app_id) if isinstance(details_payload, dict) else None
+    if isinstance(app_block, dict) and app_block.get("success") and isinstance(app_block.get("data"), dict):
+        d = app_block["data"]
+        demos = d.get("demos")
+        if isinstance(demos, list) and demos:
+            result["has_demo"] = True
+            first_demo_id = str(demos[0].get("appid", "")).strip()
+            if first_demo_id.isdigit():
+                result["demo_appid"] = first_demo_id
+                result["demo_url"] = f"https://store.steampowered.com/app/{first_demo_id}/"
+        else:
+            result["has_demo"] = False
+
+        result["header_image"] = safe_http_url(d.get("header_image"))
+        short_desc = clean_text(d.get("short_description", ""), limit=380)
+        if short_desc and has_cjk(short_desc):
+            result["summary_zh"] = short_desc
+        localized_name = clean_text(d.get("name", ""), limit=120)
+        if localized_name and has_cjk(localized_name):
+            result["name_zh"] = localized_name
+
+    # Overall Steam review summary across all languages
+    summary_url = f"{STEAM_APPREVIEWS_URL}/{urllib.parse.quote(app_id)}?json=1&language=all&purchase_type=all&num_per_page=0"
+    summary_payload = steam_get_json(summary_url)
+    if isinstance(summary_payload, dict) and isinstance(summary_payload.get("query_summary"), dict):
+        qs = summary_payload["query_summary"]
+        total_reviews = qs.get("total_reviews") or 0
+        total_pos = qs.get("total_positive") or 0
+        desc = str(qs.get("review_score_desc") or "").strip()
+        if desc:
+            result["steam_review_desc"] = desc
+        if isinstance(total_reviews, int) and total_reviews > 0:
+            result["steam_review_count"] = total_reviews
+            result["steam_review_pct"] = round((total_pos / total_reviews) * 100)
+
+    # Prefer Traditional Chinese reviews, fall back to English if fewer than 2
+    tc_url = f"{STEAM_APPREVIEWS_URL}/{urllib.parse.quote(app_id)}?json=1&language=tchinese&purchase_type=all&num_per_page=3&filter=all"
+    reviews = parse_reviews(steam_get_json(tc_url), "tchinese", 3)
+    if len(reviews) < 2:
+        en_url = f"{STEAM_APPREVIEWS_URL}/{urllib.parse.quote(app_id)}?json=1&language=english&purchase_type=all&num_per_page=3&filter=all"
+        reviews.extend(parse_reviews(steam_get_json(en_url), "english", 3 - len(reviews)))
+    result["steam_reviews"] = reviews
+    result["steam_checked_at"] = int(time.time())
+    return result
+
+
+def enrich_steam_games(
+    merged_by_id: dict[int, dict],
+    links_map: dict[int, dict],
+    previous_cache: dict[int, dict],
+    three_years_ago_ts: int,
+) -> dict[int, dict]:
+    steam_map = dict(previous_cache)
+    now_ts = int(time.time())
+
+    candidates = []
+    for gid, g in merged_by_id.items():
+        app_id = str(links_map.get(gid, {}).get("steam_app_id") or "").strip()
+        if app_id.isdigit():
+            candidates.append((gid, app_id, g))
+
+    # Prioritize recent releases and high review count games (matches Featured carousel)
+    candidates.sort(
+        key=lambda item: (
+            1 if (isinstance(item[2].get("first_release_date"), (int, float)) and item[2]["first_release_date"] >= three_years_ago_ts) else 0,
+            item[2].get("total_rating_count") or 0,
+        ),
+        reverse=True,
+    )
+
+    fetched = 0
+    for gid, app_id, g in candidates:
+        cached = steam_map.get(gid)
+        if cached and isinstance(cached.get("steam_checked_at"), int):
+            if now_ts - cached["steam_checked_at"] < STEAM_CACHE_TTL:
+                continue
+        if fetched >= MAX_STEAM_ENRICH:
+            break
+        try:
+            print(f"  Steam 補抓 ({fetched + 1}/{MAX_STEAM_ENRICH})：{g.get('name')} (appID={app_id})")
+            steam_map[gid] = fetch_steam_extra(app_id)
+            fetched += 1
+        except SteamRateLimitError as err:
+            print(f"  偵測到限流，暫停後續 Steam 補抓（保留已取得與快取資料）：{err}")
+            break
+
+    print(f"本次 Steam 補抓完成：新更新 {fetched} 款。")
+    return steam_map
+
+
 def fetch_all_rows(endpoint: str, fields: str, client_id: str, token: str, max_pages: int = 10) -> list:
     rows = []
     for page in range(max_pages):
@@ -118,7 +323,7 @@ def detect_external_sources(client_id: str, token: str) -> tuple[set[int], set[i
         elif name in ("epic game store", "epic games store", "epic games"):
             epic_ids.add(sid)
     if not steam_ids:
-        steam_ids.add(1)  # 備援：Steam 常見 source ID
+        steam_ids.add(1)
     print(f"偵測到商店來源 ID — Steam: {sorted(steam_ids)}, Epic: {sorted(epic_ids)}")
     return steam_ids, epic_ids
 
@@ -139,12 +344,7 @@ def detect_playable_game_types(client_id: str, token: str) -> list[int]:
     return matched
 
 
-def fetch_games_slice(
-    where_clause: str,
-    pages: int,
-    client_id: str,
-    token: str,
-) -> list:
+def fetch_games_slice(where_clause: str, pages: int, client_id: str, token: str) -> list:
     fields = (
         "id,name,summary,cover.image_id,genres.name,"
         "platforms.id,platforms.name,first_release_date,"
@@ -246,10 +446,12 @@ def main() -> None:
     client_id = get_env_required("IGDB_CLIENT_ID")
     client_secret = get_env_required("IGDB_CLIENT_SECRET")
 
-    print("1/5 取得 Twitch OAuth Token...")
+    previous_steam_cache = load_previous_steam_cache()
+
+    print("1/6 取得 Twitch OAuth Token...")
     token = get_twitch_token(client_id, client_secret)
 
-    print("2/5 偵測商店來源與遊戲類型...")
+    print("2/6 偵測商店來源與遊戲類型...")
     steam_ids, epic_ids = detect_external_sources(client_id, token)
     playable_types = detect_playable_game_types(client_id, token)
 
@@ -261,7 +463,7 @@ def main() -> None:
     now_ts = int(time.time())
     three_years_ago_ts = now_ts - (3 * 365 * 86400)
 
-    print("3/5 抓取熱門與近期 PC 遊戲...")
+    print("3/6 抓取熱門與近期 PC 遊戲...")
     popular_games = fetch_games_slice(f"{base_filter} & total_rating_count >= 20", 4, client_id, token)
     recent_games = fetch_games_slice(
         f"{base_filter} & first_release_date >= {three_years_ago_ts} "
@@ -282,11 +484,14 @@ def main() -> None:
     if not game_ids:
         raise RuntimeError("未抓到任何遊戲資料，請檢查 IGDB 篩選條件或憑證。")
 
-    print("4/5 抓取破關時數與 Steam / Epic 關聯...")
+    print("4/6 抓取破關時數與 Steam / Epic 關聯...")
     ttb_map = fetch_time_to_beats(game_ids, client_id, token)
     links_map = fetch_external_links(game_ids, steam_ids, epic_ids, client_id, token)
 
-    print("5/5 整理並輸出 data/games.json...")
+    print("5/6 補抓 Steam Demo、橫版封面、繁中簡介與玩家評論...")
+    steam_map = enrich_steam_games(merged_by_id, links_map, previous_steam_cache, three_years_ago_ts)
+
+    print("6/6 整理並輸出 data/games.json...")
     valid_ids = set(game_ids)
     records = []
     for gid in game_ids:
@@ -316,32 +521,34 @@ def main() -> None:
         ][:6]
 
         ext = links_map.get(gid, {})
+        st = steam_map.get(gid, {})
         total_rating = g.get("total_rating")
         user_rating = g.get("rating")
         critic_rating = g.get("aggregated_rating")
 
-        records.append(
-            {
-                "id": gid,
-                "name": g.get("name"),
-                "slug": g.get("slug"),
-                "summary": g.get("summary") or "",
-                "cover_url": cover_url,
-                "genres": genres,
-                "platforms": os_list,
-                "release_date": format_release_date(g.get("first_release_date")),
-                "release_ts": g.get("first_release_date"),
-                "rating": round(user_rating, 1) if isinstance(user_rating, (int, float)) else None,
-                "critic_rating": round(critic_rating, 1) if isinstance(critic_rating, (int, float)) else None,
-                "total_rating": round(total_rating, 1) if isinstance(total_rating, (int, float)) else None,
-                "total_rating_count": g.get("total_rating_count") or 0,
-                "time_to_beat_hours": ttb_map.get(gid),
-                "similar_ids": sim_ids,
-                "steam_app_id": ext.get("steam_app_id"),
-                "steam_url": ext.get("steam_url"),
-                "epic_url": ext.get("epic_url"),
-            }
-        )
+        record = {
+            "id": gid,
+            "name": g.get("name"),
+            "slug": g.get("slug"),
+            "summary": g.get("summary") or "",
+            "cover_url": cover_url,
+            "genres": genres,
+            "platforms": os_list,
+            "release_date": format_release_date(g.get("first_release_date")),
+            "release_ts": g.get("first_release_date"),
+            "rating": round(user_rating, 1) if isinstance(user_rating, (int, float)) else None,
+            "critic_rating": round(critic_rating, 1) if isinstance(critic_rating, (int, float)) else None,
+            "total_rating": round(total_rating, 1) if isinstance(total_rating, (int, float)) else None,
+            "total_rating_count": g.get("total_rating_count") or 0,
+            "time_to_beat_hours": ttb_map.get(gid),
+            "similar_ids": sim_ids,
+            "steam_app_id": ext.get("steam_app_id"),
+            "steam_url": ext.get("steam_url"),
+            "epic_url": ext.get("epic_url"),
+        }
+        for k in STEAM_EXTRA_KEYS:
+            record[k] = st.get(k) if k != "steam_reviews" else (st.get("steam_reviews") or [])
+        records.append(record)
 
     records.sort(key=lambda x: x["total_rating_count"], reverse=True)
 
