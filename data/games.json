@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:42:49.620558+00:00",
+  "updated_at": "2026-12-22T16:03:16.045194+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6130,
+      "total_rating_count": 6131,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -37,7 +37,18 @@
       ],
       "steam_app_id": "271590",
       "steam_url": "https://store.steampowered.com/app/271590",
-      "epic_url": "https://www.epicgames.com/store/p/grand-theft-auto-v"
+      "epic_url": "https://www.epicgames.com/store/p/grand-theft-auto-v",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1942,
@@ -72,7 +83,18 @@
       ],
       "steam_app_id": "292030",
       "steam_url": "https://store.steampowered.com/app/292030",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 72,
@@ -104,7 +126,18 @@
       "similar_ids": [],
       "steam_app_id": "620",
       "steam_url": "https://store.steampowered.com/app/620",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 472,
@@ -140,7 +173,18 @@
       ],
       "steam_app_id": "72850",
       "steam_url": "https://store.steampowered.com/app/72850",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 732,
@@ -176,7 +220,18 @@
       ],
       "steam_app_id": "12250",
       "steam_url": "https://store.steampowered.com/app/12250",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 71,
@@ -215,7 +270,18 @@
       ],
       "steam_app_id": "52003",
       "steam_url": "https://store.steampowered.com/app/400",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 25076,
@@ -248,7 +314,18 @@
       ],
       "steam_app_id": "1174180",
       "steam_url": "https://store.steampowered.com/app/1174180",
-      "epic_url": "https://store.epicgames.com/en-US/p/red-dead-redemption-2"
+      "epic_url": "https://store.epicgames.com/en-US/p/red-dead-redemption-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19560,
@@ -284,7 +361,18 @@
       ],
       "steam_app_id": "1593500",
       "steam_url": "https://store.steampowered.com/app/1593500",
-      "epic_url": "https://www.epicgames.com/store/p/god-of-war"
+      "epic_url": "https://www.epicgames.com/store/p/god-of-war",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 233,
@@ -319,7 +407,18 @@
       ],
       "steam_app_id": "220",
       "steam_url": "https://store.steampowered.com/app/220",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 127,
@@ -356,7 +455,18 @@
       ],
       "steam_app_id": "33230",
       "steam_url": "https://store.steampowered.com/app/33230",
-      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-2"
+      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 20,
@@ -395,7 +505,18 @@
       ],
       "steam_app_id": "7670",
       "steam_url": "https://store.steampowered.com/app/7670",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 733,
@@ -432,7 +553,18 @@
       ],
       "steam_app_id": "12110",
       "steam_url": "https://store.steampowered.com/app/12110",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 231,
@@ -471,7 +603,18 @@
       ],
       "steam_app_id": "70",
       "steam_url": "https://store.steampowered.com/app/70",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 74,
@@ -508,7 +651,18 @@
       ],
       "steam_app_id": "2362420",
       "steam_url": "https://store.steampowered.com/app/2362420",
-      "epic_url": "https://store.epicgames.com/en-US/p/mass-effect-2-digital-deluxe-edition-1427fe"
+      "epic_url": "https://store.epicgames.com/en-US/p/mass-effect-2-digital-deluxe-edition-1427fe",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 501,
@@ -542,7 +696,18 @@
       ],
       "steam_app_id": "57400",
       "steam_url": "https://store.steampowered.com/app/57400",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 538,
@@ -580,7 +745,18 @@
       ],
       "steam_app_id": "8870",
       "steam_url": "https://store.steampowered.com/app/8870",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 500,
@@ -616,7 +792,18 @@
       ],
       "steam_app_id": "35010",
       "steam_url": "https://store.steampowered.com/app/35010",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 434,
@@ -652,7 +839,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 73,
@@ -688,7 +886,18 @@
       ],
       "steam_app_id": "17460",
       "steam_url": "https://store.steampowered.com/app/17460",
-      "epic_url": "https://store.epicgames.com/en-US/p/mass-effect-effe55"
+      "epic_url": "https://store.epicgames.com/en-US/p/mass-effect-effe55",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11156,
@@ -723,7 +932,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 16,
@@ -759,7 +979,18 @@
       ],
       "steam_app_id": "22380",
       "steam_url": "https://store.steampowered.com/app/22380",
-      "epic_url": "https://store.epicgames.com/en-US/p/fallout-new-vegas"
+      "epic_url": "https://store.epicgames.com/en-US/p/fallout-new-vegas",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1164,
@@ -799,7 +1030,18 @@
       ],
       "steam_app_id": "203160",
       "steam_url": "https://store.steampowered.com/app/203160",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 119133,
@@ -819,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2397,
+      "total_rating_count": 2398,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -835,7 +1077,18 @@
       ],
       "steam_app_id": "1245620",
       "steam_url": "https://store.steampowered.com/app/1245620",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 14593,
@@ -871,7 +1124,18 @@
       ],
       "steam_app_id": "367520",
       "steam_url": "https://store.steampowered.com/app/367520",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 529,
@@ -907,7 +1171,18 @@
       ],
       "steam_app_id": "220240",
       "steam_url": "https://store.steampowered.com/app/220240",
-      "epic_url": "https://store.epicgames.com/en-US/p/far-cry-3"
+      "epic_url": "https://store.epicgames.com/en-US/p/far-cry-3",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 121,
@@ -930,7 +1205,7 @@
       "rating": 85.2,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2123,
+      "total_rating_count": 2124,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -944,7 +1219,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11133,
@@ -977,7 +1263,18 @@
       ],
       "steam_app_id": "374320",
       "steam_url": "https://store.steampowered.com/app/374320",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7351,
@@ -1011,7 +1308,18 @@
       ],
       "steam_app_id": "379720",
       "steam_url": "https://store.steampowered.com/app/379720",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 731,
@@ -1047,7 +1355,18 @@
       ],
       "steam_app_id": "12210",
       "steam_url": "https://store.steampowered.com/app/12210",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 533,
@@ -1084,7 +1403,18 @@
       ],
       "steam_app_id": "217980",
       "steam_url": "https://store.steampowered.com/app/217980/",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 12517,
@@ -1120,7 +1450,18 @@
       ],
       "steam_app_id": "391540",
       "steam_url": "https://store.steampowered.com/app/391540",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7599,
@@ -1155,7 +1496,18 @@
       ],
       "steam_app_id": "319630",
       "steam_url": "https://store.steampowered.com/app/319630",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1011,
@@ -1189,7 +1541,18 @@
       ],
       "steam_app_id": "49520",
       "steam_url": "https://store.steampowered.com/app/49520",
-      "epic_url": "https://store.epicgames.com/en-US/p/borderlands-2"
+      "epic_url": "https://store.epicgames.com/en-US/p/borderlands-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 75,
@@ -1227,7 +1590,18 @@
       ],
       "steam_app_id": "1238020",
       "steam_url": "https://store.steampowered.com/app/1238020",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 623,
@@ -1248,7 +1622,7 @@
       "rating": 84.3,
       "critic_rating": 87.9,
       "total_rating": 86.1,
-      "total_rating_count": 1876,
+      "total_rating_count": 1877,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1264,7 +1638,18 @@
       ],
       "steam_app_id": "7940",
       "steam_url": "https://store.steampowered.com/app/7940",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 17000,
@@ -1300,7 +1685,18 @@
       ],
       "steam_app_id": "413150",
       "steam_url": "https://store.steampowered.com/app/413150",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1970,
@@ -1319,7 +1715,7 @@
       "rating": 83.3,
       "critic_rating": 84.6,
       "total_rating": 83.9,
-      "total_rating_count": 1845,
+      "total_rating_count": 1846,
       "time_to_beat_hours": {
         "hastily": 24.1,
         "normally": 36.0,
@@ -1335,7 +1731,18 @@
       ],
       "steam_app_id": "242050",
       "steam_url": "https://store.steampowered.com/app/242050",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 113112,
@@ -1370,7 +1777,18 @@
       ],
       "steam_app_id": "1145360",
       "steam_url": "https://store.steampowered.com/app/1145360",
-      "epic_url": "https://store.epicgames.com/en-US/p/hades"
+      "epic_url": "https://store.epicgames.com/en-US/p/hades",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 128,
@@ -1406,7 +1824,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 18,
@@ -1440,7 +1869,18 @@
       ],
       "steam_app_id": "12140",
       "steam_url": "https://store.steampowered.com/app/12140",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 15,
@@ -1476,7 +1916,18 @@
       ],
       "steam_app_id": "22300",
       "steam_url": "https://store.steampowered.com/app/22300",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9630,
@@ -1512,7 +1963,18 @@
       ],
       "steam_app_id": "377160",
       "steam_url": "https://store.steampowered.com/app/377160",
-      "epic_url": "https://store.epicgames.com/en-US/p/fallout-4"
+      "epic_url": "https://store.epicgames.com/en-US/p/fallout-4",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 113,
@@ -1549,7 +2011,18 @@
       ],
       "steam_app_id": "48190",
       "steam_url": "https://store.steampowered.com/app/48190",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 76,
@@ -1585,7 +2058,18 @@
       ],
       "steam_app_id": "17450",
       "steam_url": "https://store.steampowered.com/app/17450",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1871,
@@ -1620,7 +2104,18 @@
       ],
       "steam_app_id": "207610",
       "steam_url": "https://store.steampowered.com/app/207610",
-      "epic_url": "https://www.epicgames.com/store/p/walking-dead-season-one"
+      "epic_url": "https://www.epicgames.com/store/p/walking-dead-season-one",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2155,
@@ -1655,7 +2150,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1877,
@@ -1689,7 +2195,18 @@
       ],
       "steam_app_id": "1091500",
       "steam_url": "https://store.steampowered.com/app/1091500",
-      "epic_url": "https://store.epicgames.com/en-US/p/cyberpunk-2077"
+      "epic_url": "https://store.epicgames.com/en-US/p/cyberpunk-2077",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 119171,
@@ -1713,7 +2230,7 @@
       "rating": 95.4,
       "critic_rating": 94.5,
       "total_rating": 95.0,
-      "total_rating_count": 1710,
+      "total_rating_count": 1711,
       "time_to_beat_hours": {
         "hastily": 128.2,
         "normally": 132.1,
@@ -1726,7 +2243,18 @@
       ],
       "steam_app_id": "1086940",
       "steam_url": "https://store.steampowered.com/app/1086940",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 132,
@@ -1756,7 +2284,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7342,
@@ -1793,7 +2332,18 @@
       ],
       "steam_app_id": "304430",
       "steam_url": "https://store.steampowered.com/app/304430",
-      "epic_url": "https://www.epicgames.com/store/p/inside"
+      "epic_url": "https://www.epicgames.com/store/p/inside",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 730,
@@ -1830,7 +2380,18 @@
       ],
       "steam_app_id": "12100",
       "steam_url": "https://store.steampowered.com/app/12100",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1331,
@@ -1866,7 +2427,18 @@
       ],
       "steam_app_id": "48000",
       "steam_url": "https://store.steampowered.com/app/48000",
-      "epic_url": "https://www.epicgames.com/store/p/limbo"
+      "epic_url": "https://www.epicgames.com/store/p/limbo",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 126,
@@ -1899,7 +2471,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11208,
@@ -1932,7 +2515,18 @@
       ],
       "steam_app_id": "524220",
       "steam_url": "https://store.steampowered.com/app/524220",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 59,
@@ -1968,7 +2562,18 @@
       ],
       "steam_app_id": "22330",
       "steam_url": "https://store.steampowered.com/app/22330",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 559,
@@ -2000,7 +2605,18 @@
       ],
       "steam_app_id": "10180",
       "steam_url": "https://store.steampowered.com/app/10180",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 39,
@@ -2035,7 +2651,18 @@
       ],
       "steam_app_id": "40990",
       "steam_url": "https://store.steampowered.com/app/40990",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7344,
@@ -2067,7 +2694,18 @@
       ],
       "steam_app_id": "261570",
       "steam_url": "https://store.steampowered.com/app/261570",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 5503,
@@ -2101,7 +2739,18 @@
       ],
       "steam_app_id": "208650",
       "steam_url": "https://store.steampowered.com/app/208650",
-      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight"
+      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1266,
@@ -2136,7 +2785,18 @@
       ],
       "steam_app_id": "208480",
       "steam_url": "https://store.steampowered.com/app/208480",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 116,
@@ -2173,7 +2833,18 @@
       ],
       "steam_app_id": "32370",
       "steam_url": "https://store.steampowered.com/app/32370",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 26226,
@@ -2208,7 +2879,18 @@
       ],
       "steam_app_id": "504230",
       "steam_url": "https://store.steampowered.com/app/504230",
-      "epic_url": "https://www.epicgames.com/store/p/celeste"
+      "epic_url": "https://www.epicgames.com/store/p/celeste",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 247,
@@ -2230,7 +2912,7 @@
       "rating": 87.6,
       "critic_rating": 70.0,
       "total_rating": 78.8,
-      "total_rating_count": 1475,
+      "total_rating_count": 1476,
       "time_to_beat_hours": {
         "hastily": 3.9,
         "normally": 6.2,
@@ -2246,7 +2928,18 @@
       ],
       "steam_app_id": "420",
       "steam_url": "https://store.steampowered.com/app/420",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19686,
@@ -2278,7 +2971,18 @@
       ],
       "steam_app_id": "883710",
       "steam_url": "https://store.steampowered.com/app/883710",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 76882,
@@ -2310,7 +3014,18 @@
       ],
       "steam_app_id": "814380",
       "steam_url": "https://store.steampowered.com/app/814380",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 3025,
@@ -2346,7 +3061,18 @@
       ],
       "steam_app_id": "241930",
       "steam_url": "https://store.steampowered.com/app/241930",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 478,
@@ -2384,7 +3110,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7323,
@@ -2420,7 +3157,18 @@
       ],
       "steam_app_id": "391220",
       "steam_url": "https://store.steampowered.com/app/391220",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 545,
@@ -2456,7 +3204,18 @@
       ],
       "steam_app_id": "42710",
       "steam_url": "https://store.steampowered.com/app/42710",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1372,
@@ -2492,7 +3251,18 @@
       ],
       "steam_app_id": "4465480",
       "steam_url": "https://store.steampowered.com/app/4465480/",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2031,
@@ -2527,7 +3297,18 @@
       ],
       "steam_app_id": "201810",
       "steam_url": "https://store.steampowered.com/app/201810",
-      "epic_url": "https://store.epicgames.com/en-US/p/wolfenstein-the-new-order"
+      "epic_url": "https://store.epicgames.com/en-US/p/wolfenstein-the-new-order",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 14362,
@@ -2558,7 +3339,18 @@
       ],
       "steam_app_id": "1222140",
       "steam_url": "https://store.steampowered.com/app/1222140",
-      "epic_url": "https://store.epicgames.com/en-US/p/detroit-become-human"
+      "epic_url": "https://store.epicgames.com/en-US/p/detroit-become-human",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1384,
@@ -2590,7 +3382,18 @@
       "similar_ids": [],
       "steam_app_id": "219150",
       "steam_url": "https://store.steampowered.com/app/219150",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 40,
@@ -2626,7 +3429,18 @@
       ],
       "steam_app_id": "50130",
       "steam_url": "https://store.steampowered.com/app/50130",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 230,
@@ -2654,7 +3468,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 37,
@@ -2690,7 +3515,18 @@
       ],
       "steam_app_id": "17470",
       "steam_url": "https://store.steampowered.com/app/17470",
-      "epic_url": "https://store.epicgames.com/en-US/p/dead-space-2008-f45921"
+      "epic_url": "https://store.epicgames.com/en-US/p/dead-space-2008-f45921",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 537,
@@ -2725,7 +3561,18 @@
       ],
       "steam_app_id": "201870",
       "steam_url": "https://store.steampowered.com/app/201870",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11198,
@@ -2759,7 +3606,18 @@
       ],
       "steam_app_id": "252950",
       "steam_url": "https://store.steampowered.com/app/252950",
-      "epic_url": "https://store.epicgames.com/en-US/p/rocket-league"
+      "epic_url": "https://store.epicgames.com/en-US/p/rocket-league",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1262,
@@ -2794,7 +3652,18 @@
       ],
       "steam_app_id": "213670",
       "steam_url": "https://store.steampowered.com/app/213670",
-      "epic_url": "https://store.epicgames.com/en-US/p/south-park-the-stick-of-truth"
+      "epic_url": "https://store.epicgames.com/en-US/p/south-park-the-stick-of-truth",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 26472,
@@ -2825,7 +3694,18 @@
       "similar_ids": [],
       "steam_app_id": "632470",
       "steam_url": "https://store.steampowered.com/app/632470",
-      "epic_url": "https://store.epicgames.com/en-US/p/disco-elysium"
+      "epic_url": "https://store.epicgames.com/en-US/p/disco-elysium",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 112875,
@@ -2860,7 +3740,18 @@
       ],
       "steam_app_id": "2322010",
       "steam_url": "https://store.steampowered.com/app/2322010",
-      "epic_url": "https://store.epicgames.com/en-US/p/god-of-war-ragnarok-3ca641"
+      "epic_url": "https://store.epicgames.com/en-US/p/god-of-war-ragnarok-3ca641",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2993,
@@ -2896,7 +3787,18 @@
       ],
       "steam_app_id": "250320",
       "steam_url": "https://store.steampowered.com/app/250320",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-wolf-among-us"
+      "epic_url": "https://store.epicgames.com/en-US/p/the-wolf-among-us",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9730,
@@ -2932,7 +3834,18 @@
       ],
       "steam_app_id": "383870",
       "steam_url": "https://store.steampowered.com/app/383870",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 124,
@@ -2962,7 +3875,18 @@
       "similar_ids": [],
       "steam_app_id": "550",
       "steam_url": "https://store.steampowered.com/app/550",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 135243,
@@ -2994,7 +3918,18 @@
       ],
       "steam_app_id": "1426210",
       "steam_url": "https://store.steampowered.com/app/1426210",
-      "epic_url": "https://www.epicgames.com/store/p/it-takes-two"
+      "epic_url": "https://www.epicgames.com/store/p/it-takes-two",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1985,
@@ -3030,7 +3965,18 @@
       ],
       "steam_app_id": "287700",
       "steam_url": "https://store.steampowered.com/app/287700",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1352,
@@ -3060,7 +4006,18 @@
       "similar_ids": [],
       "steam_app_id": "638230",
       "steam_url": "https://store.steampowered.com/app/638230",
-      "epic_url": "https://www.epicgames.com/store/p/journey"
+      "epic_url": "https://www.epicgames.com/store/p/journey",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 8173,
@@ -3095,7 +4052,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 6801,
@@ -3132,7 +4100,18 @@
       ],
       "steam_app_id": "298110",
       "steam_url": "https://store.steampowered.com/app/298110",
-      "epic_url": "https://store.epicgames.com/en-US/p/far-cry-4"
+      "epic_url": "https://store.epicgames.com/en-US/p/far-cry-4",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1121,
@@ -3168,7 +4147,18 @@
       ],
       "steam_app_id": "243470",
       "steam_url": "https://store.steampowered.com/app/243470",
-      "epic_url": "https://www.epicgames.com/store/p/watch-dogs"
+      "epic_url": "https://www.epicgames.com/store/p/watch-dogs",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 979,
@@ -3206,7 +4196,18 @@
       ],
       "steam_app_id": "42690",
       "steam_url": "https://store.steampowered.com/app/42690/",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 866,
@@ -3238,7 +4239,18 @@
       "similar_ids": [],
       "steam_app_id": "8930",
       "steam_url": "https://store.steampowered.com/app/8930",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 960,
@@ -3274,7 +4286,18 @@
       ],
       "steam_app_id": "204100",
       "steam_url": "https://store.steampowered.com/app/204100",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 239,
@@ -3304,7 +4327,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 493,
@@ -3339,7 +4373,18 @@
       ],
       "steam_app_id": "960910",
       "steam_url": "https://store.steampowered.com/app/960910",
-      "epic_url": "https://store.epicgames.com/en-US/p/heavy-rain"
+      "epic_url": "https://store.epicgames.com/en-US/p/heavy-rain",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19562,
@@ -3377,7 +4422,18 @@
       ],
       "steam_app_id": "418370",
       "steam_url": "https://store.steampowered.com/app/418370",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 28540,
@@ -3397,7 +4453,7 @@
       "rating": 81.4,
       "critic_rating": 85.9,
       "total_rating": 83.6,
-      "total_rating_count": 1140,
+      "total_rating_count": 1141,
       "time_to_beat_hours": {
         "hastily": 35.5,
         "normally": 51.0,
@@ -3411,7 +4467,18 @@
       ],
       "steam_app_id": "582160",
       "steam_url": "https://store.steampowered.com/app/582160",
-      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-origins"
+      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-origins",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 21,
@@ -3450,7 +4517,18 @@
       ],
       "steam_app_id": "8850",
       "steam_url": "https://store.steampowered.com/app/8850",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 7603,
@@ -3488,7 +4566,18 @@
       ],
       "steam_app_id": "414340",
       "steam_url": "https://store.steampowered.com/app/414340",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 38,
@@ -3523,7 +4612,18 @@
       ],
       "steam_app_id": "47780",
       "steam_url": "https://store.steampowered.com/app/47780",
-      "epic_url": "https://store.epicgames.com/en-US/p/dead-space-2-1467b0"
+      "epic_url": "https://store.epicgames.com/en-US/p/dead-space-2-1467b0",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1887,
@@ -3559,7 +4659,18 @@
       ],
       "steam_app_id": "1222690",
       "steam_url": "https://store.steampowered.com/app/1222690",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 343,
@@ -3594,7 +4705,18 @@
       ],
       "steam_app_id": "1238820",
       "steam_url": "https://store.steampowered.com/app/1238820",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 3042,
@@ -3633,7 +4755,18 @@
       ],
       "steam_app_id": "239140",
       "steam_url": "https://store.steampowered.com/app/239140",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1879,
@@ -3672,7 +4805,18 @@
       ],
       "steam_app_id": "105600",
       "steam_url": "https://store.steampowered.com/app/105600",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 622,
@@ -3708,7 +4852,18 @@
       ],
       "steam_app_id": "2630",
       "steam_url": "https://store.steampowered.com/app/2630",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19,
@@ -3738,7 +4893,18 @@
       ],
       "steam_app_id": "12150",
       "steam_url": "https://store.steampowered.com/app/12150",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 74701,
@@ -3768,7 +4934,18 @@
       ],
       "steam_app_id": "1172380",
       "steam_url": "https://store.steampowered.com/app/1172380",
-      "epic_url": "https://www.epicgames.com/store/p/star-wars-jedi-fallen-order"
+      "epic_url": "https://www.epicgames.com/store/p/star-wars-jedi-fallen-order",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 109,
@@ -3804,7 +4981,18 @@
       ],
       "steam_app_id": "110800",
       "steam_url": "https://store.steampowered.com/app/110800",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 43,
@@ -3842,7 +5030,18 @@
       ],
       "steam_app_id": "28050",
       "steam_url": "https://store.steampowered.com/app/28050/",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1062,
@@ -3878,7 +5077,18 @@
       ],
       "steam_app_id": "108710",
       "steam_url": "https://store.steampowered.com/app/108710",
-      "epic_url": "https://store.epicgames.com/en-US/p/alan-wake"
+      "epic_url": "https://store.epicgames.com/en-US/p/alan-wake",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 498,
@@ -3911,7 +5121,18 @@
       ],
       "steam_app_id": "8980",
       "steam_url": "https://store.steampowered.com/app/8980",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1905,
@@ -3947,7 +5168,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": "https://store.epicgames.com/en-US/p/fortnite"
+      "epic_url": "https://store.epicgames.com/en-US/p/fortnite",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 327,
@@ -3975,7 +5207,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 98,
@@ -4006,7 +5249,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 115,
@@ -4037,7 +5291,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": "https://store.epicgames.com/en-US/p/league-of-legends"
+      "epic_url": "https://store.epicgames.com/en-US/p/league-of-legends",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 305152,
@@ -4074,7 +5339,18 @@
       ],
       "steam_app_id": "1903340",
       "steam_url": "https://store.steampowered.com/app/1903340",
-      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d"
+      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/39a470b18702cf10380d193ec217f1aba722566e/header_tchinese.jpg?t=1797521634",
+      "summary_zh": "率領33號遠征隊踏上征途，擊敗繪母，阻止她再次揮動死亡的筆刷。這款回合制RPG遊戲融合即時機制，法國「美好年代」風格的奇幻異境待你探索，各具特色的獨特敵人等你迎戰。",
+      "name_zh": "光與影：33號遠征隊",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955351
     },
     {
       "id": 11233,
@@ -4109,7 +5385,18 @@
       ],
       "steam_app_id": "501300",
       "steam_url": "https://store.steampowered.com/app/501300",
-      "epic_url": "https://www.epicgames.com/store/p/what-remains-of-edith-finch"
+      "epic_url": "https://www.epicgames.com/store/p/what-remains-of-edith-finch",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 673,
@@ -4141,7 +5428,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": "https://store.epicgames.com/en-US/p/doom-1993"
+      "epic_url": "https://store.epicgames.com/en-US/p/doom-1993",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 103054,
@@ -4175,7 +5473,18 @@
       ],
       "steam_app_id": "812140",
       "steam_url": "https://store.steampowered.com/app/812140",
-      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-odyssey"
+      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-odyssey",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 5606,
@@ -4210,7 +5519,18 @@
       ],
       "steam_app_id": "289650",
       "steam_url": "https://store.steampowered.com/app/289650",
-      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-unity"
+      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-unity",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 625,
@@ -4246,7 +5566,18 @@
       ],
       "steam_app_id": "10090",
       "steam_url": "https://store.steampowered.com/app/10090",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 103329,
@@ -4280,7 +5611,18 @@
       ],
       "steam_app_id": "870780",
       "steam_url": "https://store.steampowered.com/app/870780",
-      "epic_url": "https://store.epicgames.com/en-US/p/control"
+      "epic_url": "https://store.epicgames.com/en-US/p/control",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1051,
@@ -4313,7 +5655,18 @@
       ],
       "steam_app_id": "17410",
       "steam_url": "https://store.steampowered.com/app/17410",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 120,
@@ -4346,7 +5699,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9061,
@@ -4383,7 +5747,18 @@
       ],
       "steam_app_id": "268910",
       "steam_url": "https://store.steampowered.com/app/268910",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1122,
@@ -4418,7 +5793,18 @@
       ],
       "steam_app_id": "202990",
       "steam_url": "https://store.steampowered.com/app/202990",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 740,
@@ -4453,7 +5839,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19564,
@@ -4489,7 +5886,18 @@
       ],
       "steam_app_id": "1190460",
       "steam_url": "https://store.steampowered.com/app/1190460",
-      "epic_url": "https://store.epicgames.com/en-US/p/death-stranding"
+      "epic_url": "https://store.epicgames.com/en-US/p/death-stranding",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1377,
@@ -4527,7 +5935,18 @@
       ],
       "steam_app_id": "50300",
       "steam_url": "https://store.steampowered.com/app/50300",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 18320,
@@ -4560,7 +5979,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1979,
@@ -4597,7 +6027,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 123,
@@ -4627,7 +6068,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 14,
@@ -4664,7 +6116,18 @@
       ],
       "steam_app_id": "38410",
       "steam_url": "https://store.steampowered.com/app/38410",
-      "epic_url": "https://www.epicgames.com/store/p/fallout-2"
+      "epic_url": "https://www.epicgames.com/store/p/fallout-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11737,
@@ -4686,7 +6149,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 912,
+      "total_rating_count": 911,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -4695,7 +6158,18 @@
       "similar_ids": [],
       "steam_app_id": "753640",
       "steam_url": "https://store.steampowered.com/app/753640",
-      "epic_url": "https://store.epicgames.com/en-US/p/outerwilds"
+      "epic_url": "https://store.epicgames.com/en-US/p/outerwilds",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 891,
@@ -4730,7 +6204,18 @@
       ],
       "steam_app_id": "440",
       "steam_url": "https://store.steampowered.com/app/440",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 495,
@@ -4766,7 +6251,18 @@
       ],
       "steam_app_id": "43110",
       "steam_url": "https://store.steampowered.com/app/43110",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 338,
@@ -4787,7 +6283,7 @@
       "rating": 84.1,
       "critic_rating": 86.5,
       "total_rating": 85.3,
-      "total_rating_count": 901,
+      "total_rating_count": 902,
       "time_to_beat_hours": {
         "hastily": 2.6,
         "normally": 5.1,
@@ -4803,7 +6299,18 @@
       ],
       "steam_app_id": "380",
       "steam_url": "https://store.steampowered.com/app/380",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 28552,
@@ -4832,7 +6339,18 @@
       "similar_ids": [],
       "steam_app_id": "552520",
       "steam_url": "https://store.steampowered.com/app/552520",
-      "epic_url": "https://www.epicgames.com/store/p/far-cry-5"
+      "epic_url": "https://www.epicgames.com/store/p/far-cry-5",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 97,
@@ -4861,7 +6379,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 17447,
@@ -4895,7 +6424,18 @@
       ],
       "steam_app_id": "1237970",
       "steam_url": "https://store.steampowered.com/app/1237970",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2368,
@@ -4929,7 +6469,18 @@
       ],
       "steam_app_id": "236430",
       "steam_url": "https://store.steampowered.com/app/236430",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 56,
@@ -4963,7 +6514,18 @@
       ],
       "steam_app_id": "22320",
       "steam_url": "https://store.steampowered.com/app/22320",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 8263,
@@ -4997,7 +6559,18 @@
       ],
       "steam_app_id": "368500",
       "steam_url": "https://store.steampowered.com/app/368500",
-      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-syndicate"
+      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-syndicate",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 987,
@@ -5027,7 +6600,18 @@
       ],
       "steam_app_id": "1064271",
       "steam_url": "https://store.steampowered.com/app/1064271",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 621,
@@ -5062,7 +6646,18 @@
       ],
       "steam_app_id": "2620",
       "steam_url": "https://store.steampowered.com/app/2620",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 3097,
@@ -5100,7 +6695,18 @@
       ],
       "steam_app_id": "261030",
       "steam_url": "https://store.steampowered.com/app/261030",
-      "epic_url": "https://www.epicgames.com/store/p/walking-dead-season-two"
+      "epic_url": "https://www.epicgames.com/store/p/walking-dead-season-two",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 885,
@@ -5133,7 +6739,18 @@
       ],
       "steam_app_id": "40800",
       "steam_url": "https://store.steampowered.com/app/40800",
-      "epic_url": "https://www.epicgames.com/store/p/super-meat-boy"
+      "epic_url": "https://www.epicgames.com/store/p/super-meat-boy",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 96,
@@ -5162,7 +6779,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 80,
@@ -5199,7 +6827,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2003,
@@ -5235,7 +6874,18 @@
       ],
       "steam_app_id": "209000",
       "steam_url": "https://store.steampowered.com/app/209000",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 41,
@@ -5273,7 +6923,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 204350,
@@ -5302,7 +6963,18 @@
       "similar_ids": [],
       "steam_app_id": "1888930",
       "steam_url": "https://store.steampowered.com/app/1888930",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-1"
+      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-1",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 847,
@@ -5337,7 +7009,18 @@
       ],
       "steam_app_id": "21690",
       "steam_url": "https://store.steampowered.com/app/21690",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 27316,
@@ -5365,7 +7048,18 @@
       "similar_ids": [],
       "steam_app_id": "752590",
       "steam_url": "https://store.steampowered.com/app/752590",
-      "epic_url": "https://store.epicgames.com/en-US/p/a-plague-tale-innocence"
+      "epic_url": "https://store.epicgames.com/en-US/p/a-plague-tale-innocence",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 118,
@@ -5403,7 +7097,18 @@
       ],
       "steam_app_id": "208580",
       "steam_url": "https://store.steampowered.com/app/208580",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 11118,
@@ -5440,7 +7145,18 @@
       ],
       "steam_app_id": "403640",
       "steam_url": "https://store.steampowered.com/app/403640",
-      "epic_url": "https://store.epicgames.com/en-US/p/dishonored-2"
+      "epic_url": "https://store.epicgames.com/en-US/p/dishonored-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1334,
@@ -5476,7 +7192,18 @@
       ],
       "steam_app_id": "225080",
       "steam_url": "https://store.steampowered.com/app/225080",
-      "epic_url": "https://store.epicgames.com/en-US/p/brothers-a-tale-of-two-sons"
+      "epic_url": "https://store.epicgames.com/en-US/p/brothers-a-tale-of-two-sons",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 296,
@@ -5512,7 +7239,18 @@
       ],
       "steam_app_id": "17300",
       "steam_url": "https://store.steampowered.com/app/17300",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1342,
@@ -5546,7 +7284,18 @@
       ],
       "steam_app_id": "960990",
       "steam_url": "https://store.steampowered.com/app/960990",
-      "epic_url": "https://store.epicgames.com/en-US/p/beyond-two-souls"
+      "epic_url": "https://store.epicgames.com/en-US/p/beyond-two-souls",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 103298,
@@ -5577,7 +7326,18 @@
       ],
       "steam_app_id": "782330",
       "steam_url": "https://store.steampowered.com/app/782330",
-      "epic_url": "https://store.epicgames.com/en-US/p/doom-eternal"
+      "epic_url": "https://store.epicgames.com/en-US/p/doom-eternal",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 836,
@@ -5609,7 +7369,18 @@
       ],
       "steam_app_id": "13600",
       "steam_url": "https://store.steampowered.com/app/13600",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2963,
@@ -5645,7 +7416,18 @@
       ],
       "steam_app_id": "570",
       "steam_url": "https://store.steampowered.com/app/570",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 122,
@@ -5677,7 +7459,18 @@
       ],
       "steam_app_id": "500",
       "steam_url": "https://store.steampowered.com/app/500",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 241,
@@ -5712,7 +7505,18 @@
       ],
       "steam_app_id": "10",
       "steam_url": "https://store.steampowered.com/app/10",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 110248,
@@ -5743,7 +7547,18 @@
       "similar_ids": [],
       "steam_app_id": "1332010",
       "steam_url": "https://store.steampowered.com/app/1332010",
-      "epic_url": "https://store.epicgames.com/en-US/p/stray-42d658"
+      "epic_url": "https://store.epicgames.com/en-US/p/stray-42d658",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19441,
@@ -5778,7 +7593,18 @@
       ],
       "steam_app_id": "447040",
       "steam_url": "https://store.steampowered.com/app/447040",
-      "epic_url": "https://www.epicgames.com/store/p/watch-dogs-2"
+      "epic_url": "https://www.epicgames.com/store/p/watch-dogs-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9174,
@@ -5809,7 +7635,18 @@
       "similar_ids": [],
       "steam_app_id": "424840",
       "steam_url": "https://store.steampowered.com/app/424840",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1983,
@@ -5845,7 +7682,18 @@
       ],
       "steam_app_id": "107100",
       "steam_url": "https://store.steampowered.com/app/107100",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2033,
@@ -5880,7 +7728,18 @@
       ],
       "steam_app_id": "209170",
       "steam_url": "https://store.steampowered.com/app/209170",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 873,
@@ -5918,7 +7777,18 @@
       ],
       "steam_app_id": "55230",
       "steam_url": "https://store.steampowered.com/app/55230",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 539,
@@ -5954,7 +7824,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 4754,
@@ -5988,7 +7869,18 @@
       ],
       "steam_app_id": "214490",
       "steam_url": "https://store.steampowered.com/app/214490",
-      "epic_url": "https://www.epicgames.com/store/p/alien-isolation"
+      "epic_url": "https://www.epicgames.com/store/p/alien-isolation",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 142,
@@ -6018,7 +7910,18 @@
       ],
       "steam_app_id": "6060",
       "steam_url": "https://store.steampowered.com/app/6060",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 2935,
@@ -6053,7 +7956,18 @@
       ],
       "steam_app_id": "239030",
       "steam_url": "https://store.steampowered.com/app/239030",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1279,
@@ -6080,7 +7994,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 364,
@@ -6110,7 +8035,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1910,
@@ -6148,7 +8084,18 @@
       ],
       "steam_app_id": "238320",
       "steam_url": "https://store.steampowered.com/app/238320",
-      "epic_url": "https://www.epicgames.com/store/p/outlast"
+      "epic_url": "https://www.epicgames.com/store/p/outlast",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9066,
@@ -6179,7 +8126,18 @@
       "similar_ids": [],
       "steam_app_id": "255710",
       "steam_url": "https://store.steampowered.com/app/255710",
-      "epic_url": "https://store.epicgames.com/en-US/p/cities-skylines"
+      "epic_url": "https://store.epicgames.com/en-US/p/cities-skylines",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 136625,
@@ -6211,7 +8169,18 @@
       ],
       "steam_app_id": "990080",
       "steam_url": "https://store.steampowered.com/app/990080",
-      "epic_url": "https://store.epicgames.com/en-US/p/hogwarts-legacy"
+      "epic_url": "https://store.epicgames.com/en-US/p/hogwarts-legacy",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 37777,
@@ -6245,7 +8214,18 @@
       ],
       "steam_app_id": "750920",
       "steam_url": "https://store.steampowered.com/app/750920",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 19531,
@@ -6282,7 +8262,18 @@
       ],
       "steam_app_id": "480490",
       "steam_url": "https://store.steampowered.com/app/480490",
-      "epic_url": "https://store.epicgames.com/en-US/p/prey"
+      "epic_url": "https://store.epicgames.com/en-US/p/prey",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 132181,
@@ -6315,7 +8306,18 @@
       ],
       "steam_app_id": "2050650",
       "steam_url": "https://store.steampowered.com/app/2050650",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 78,
@@ -6350,7 +8352,18 @@
       ],
       "steam_app_id": "1238040",
       "steam_url": "https://store.steampowered.com/app/1238040",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 37016,
@@ -6383,7 +8396,18 @@
       ],
       "steam_app_id": "412020",
       "steam_url": "https://store.steampowered.com/app/412020",
-      "epic_url": "https://store.epicgames.com/en-US/p/metro-exodus"
+      "epic_url": "https://store.epicgames.com/en-US/p/metro-exodus",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 986,
@@ -6416,7 +8440,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 530,
@@ -6450,7 +8485,18 @@
       ],
       "steam_app_id": "203140",
       "steam_url": "https://store.steampowered.com/app/203140",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 119277,
@@ -6482,7 +8528,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": "https://store.epicgames.com/en-US/p/genshin-impact"
+      "epic_url": "https://store.epicgames.com/en-US/p/genshin-impact",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 36897,
@@ -6510,7 +8567,18 @@
       "similar_ids": [],
       "steam_app_id": "1222700",
       "steam_url": "https://store.steampowered.com/app/1222700",
-      "epic_url": "https://store.epicgames.com/en-US/p/a-way-out-635680"
+      "epic_url": "https://store.epicgames.com/en-US/p/a-way-out-635680",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1267,
@@ -6547,7 +8615,18 @@
       ],
       "steam_app_id": "202170",
       "steam_url": "https://store.steampowered.com/app/202170",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 9727,
@@ -6584,7 +8663,18 @@
       ],
       "steam_app_id": "282140",
       "steam_url": "https://store.steampowered.com/app/282140",
-      "epic_url": "https://www.epicgames.com/store/p/soma"
+      "epic_url": "https://www.epicgames.com/store/p/soma",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 1277,
@@ -6615,7 +8705,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 990,
@@ -6646,7 +8747,18 @@
       ],
       "steam_app_id": "1064220",
       "steam_url": "https://store.steampowered.com/app/1064220",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 289,
@@ -6676,7 +8788,18 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 114795,
@@ -6710,7 +8833,18 @@
       ],
       "steam_app_id": "1172470",
       "steam_url": "https://store.steampowered.com/app/1172470",
-      "epic_url": "https://store.epicgames.com/en-US/p/apex-legends-006cde"
+      "epic_url": "https://store.epicgames.com/en-US/p/apex-legends-006cde",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 3225,
@@ -6746,7 +8880,18 @@
       ],
       "steam_app_id": "275850",
       "steam_url": "https://store.steampowered.com/app/275850",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 3212,
@@ -6772,7 +8917,18 @@
       "similar_ids": [],
       "steam_app_id": "1222670",
       "steam_url": "https://store.steampowered.com/app/1222670",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-sims-4"
+      "epic_url": "https://store.epicgames.com/en-US/p/the-sims-4",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 13,
@@ -6809,7 +8965,18 @@
       ],
       "steam_app_id": "38400",
       "steam_url": "https://store.steampowered.com/app/38400",
-      "epic_url": "https://store.epicgames.com/en-US/p/fallout"
+      "epic_url": "https://store.epicgames.com/en-US/p/fallout",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 36952,
@@ -6843,7 +9010,18 @@
       ],
       "steam_app_id": "612880",
       "steam_url": "https://store.steampowered.com/app/612880",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 25657,
@@ -6875,7 +9053,18 @@
       ],
       "steam_app_id": "1085660",
       "steam_url": "https://store.steampowered.com/app/1085660",
-      "epic_url": "https://www.epicgames.com/store/p/destiny-2"
+      "epic_url": "https://www.epicgames.com/store/p/destiny-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 352,
@@ -6906,7 +9095,18 @@
       ],
       "steam_app_id": "24960",
       "steam_url": "https://store.steampowered.com/app/24960",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 115289,
@@ -6943,7 +9143,18 @@
       ],
       "steam_app_id": "1030300",
       "steam_url": "https://store.steampowered.com/app/1030300",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "summary_zh": "前往《空洞騎士：絲之歌》中被詛咒籠罩的廣袤王國！在這個由靈絲與歌謠統治的土地上，探索、戰鬥、生存，朝著王國頂端攀登。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955355
     },
     {
       "id": 251833,
@@ -6975,7 +9186,18 @@
       "similar_ids": [],
       "steam_app_id": "2379780",
       "steam_url": "https://store.steampowered.com/app/2379780",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638",
+      "summary_zh": "撲克牌版的極致Roguelike遊戲！Balatro是一場循環不息的撲克之旅。在這款令人陶醉的卡牌策略遊戲中，你將參與非法牌局，發掘能夠改變局勢的小丑牌，引爆一系列令人血脈噴張、驚嘆連連的連鎖效應。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955360
     },
     {
       "id": 347668,
@@ -7005,7 +9227,18 @@
       "similar_ids": [],
       "steam_app_id": "3764200",
       "steam_url": "https://store.steampowered.com/app/3764200",
-      "epic_url": "https://store.epicgames.com/en-US/p/resident-evil-requiem-4ead6d"
+      "epic_url": "https://store.epicgames.com/en-US/p/resident-evil-requiem-4ead6d",
+      "has_demo": true,
+      "demo_appid": "4459100",
+      "demo_url": "https://store.steampowered.com/app/4459100/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+      "summary_zh": "予生者恐懼。給屍者安魂。 《Resident Evil Requiem》標誌著「Resident Evil」系列和生存恐怖遊戲的新紀元即將開始。「Requiem」（安魂曲）將會撼動玩家的精神深處。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955364
     },
     {
       "id": 294041,
@@ -7040,7 +9273,18 @@
       ],
       "steam_app_id": "2767030",
       "steam_url": "https://store.steampowered.com/app/2767030",
-      "epic_url": "https://store.epicgames.com/en-US/p/marvel-rivals-182004"
+      "epic_url": "https://store.epicgames.com/en-US/p/marvel-rivals-182004",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "summary_zh": "《漫威爭鋒》是一款超級英雄PvP團隊射擊遊戲。你可以從豐富多樣的超級英雄和反派陣容中，挑選心儀的角色，組成全明星隊伍，在漫威多元宇宙各種充滿特色的地圖上，利用獨特的超能力來一場精彩的激戰。",
+      "name_zh": "漫威爭鋒",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955369
     },
     {
       "id": 104967,
@@ -7075,7 +9319,18 @@
       ],
       "steam_app_id": "892970",
       "steam_url": "https://store.steampowered.com/app/892970",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831",
+      "summary_zh": "一款支援 1 至 10 人合作探索的生存遊戲。踏入受維京文化啟發、隨機生成的死後世界，戰鬥、建造、征服，創造你的傳奇，贏得奧丁的青睞！",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955374
     },
     {
       "id": 250616,
@@ -7105,7 +9360,18 @@
       ],
       "steam_app_id": "553850",
       "steam_url": "https://store.steampowered.com/app/553850",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/c2102489a7e31f0334ce00ddb9a27241d9f5fa88/header_tchinese.jpg?t=1796723888",
+      "summary_zh": "銀河最後一道進攻線。加入絕地戰兵的行列，在狂暴的快節奏第三人稱射擊遊戲中，穿梭戰火瀰漫的銀河系，為自由而戰。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955380
     },
     {
       "id": 325609,
@@ -7136,7 +9402,18 @@
       "similar_ids": [],
       "steam_app_id": "2592160",
       "steam_url": "https://store.steampowered.com/app/2592160",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "3674060",
+      "demo_url": "https://store.steampowered.com/app/3674060/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+      "summary_zh": "你要在這部超級英雄喜劇中，管理一群怪咖，做出重要決定。",
+      "name_zh": "Dispatch 超英派遣中心",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955385
     },
     {
       "id": 151665,
@@ -7173,7 +9450,18 @@
       ],
       "steam_app_id": "1623730",
       "steam_url": "https://store.steampowered.com/app/1623730",
-      "epic_url": "https://store.epicgames.com/en-US/p/palworld-e691bb"
+      "epic_url": "https://store.epicgames.com/en-US/p/palworld-e691bb",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/9d8ae48ecad6babbd4176d58e5e197d4b807b5d7/header_alt_assets_4_tchinese.jpg?t=1797307552",
+      "summary_zh": "在廣大的世界裡闖蕩並蒐集不可思議的生物『帕魯』，享受戰鬥、建造、農業和工業的樂趣。這是一款能對應多人同樂的全新開放世界生存工藝遊戲。",
+      "name_zh": "Palworld / 幻獸帕魯",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955389
     },
     {
       "id": 222341,
@@ -7202,14 +9490,25 @@
       "similar_ids": [],
       "steam_app_id": "2124490",
       "steam_url": "https://store.steampowered.com/app/2124490",
-      "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-2-4542c7"
+      "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-2-4542c7",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
+      "summary_zh": "收到已過世的妻子瑪莉寄來的信，詹姆斯藉機來到充滿回憶的城鎮「沉默之丘」。 但是市街卻深鎖於濃霧之中，變成詭異生物徘徊的鬼城。 和怪物戰鬥並解謎的同時，在城鎮中探索妻子蛛絲馬跡的『SILENT HILL 2』重製版作品。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955393
     },
     {
       "id": 202956,
       "name": "Wuthering Waves",
       "slug": "wuthering-waves",
       "summary": "Wuthering Waves is a story-rich open-world action RPG. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and surmount the Lament.\n\nThe game features fast-paced combat with a variety of mechanics such as Extreme Evasion and Dodge Counter. You can also absorb the remaining of the monsters you've defeated and use their power in battles.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddqy.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0y7.jpg",
       "genres": [
         "Role-playing (RPG)",
         "Hack and slash/Beat 'em up",
@@ -7232,7 +9531,18 @@
       ],
       "steam_app_id": "3513350",
       "steam_url": "https://store.steampowered.com/app/3513350",
-      "epic_url": "https://store.epicgames.com/en-US/p/wuthering-waves-76ebc5"
+      "epic_url": "https://store.epicgames.com/en-US/p/wuthering-waves-76ebc5",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 15536,
@@ -7265,7 +9575,18 @@
       ],
       "steam_app_id": "3932890",
       "steam_url": "https://store.steampowered.com/app/3932890",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 298526,
@@ -7297,7 +9618,18 @@
       ],
       "steam_app_id": "1771300",
       "steam_url": "https://store.steampowered.com/app/1771300",
-      "epic_url": "https://store.epicgames.com/en-US/p/kingdom-come-deliverance-2-664783"
+      "epic_url": "https://store.epicgames.com/en-US/p/kingdom-come-deliverance-2-664783",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 185258,
@@ -7328,7 +9660,18 @@
       ],
       "steam_app_id": "1808500",
       "steam_url": "https://store.steampowered.com/app/1808500",
-      "epic_url": "https://store.epicgames.com/en-US/p/arc-raiders"
+      "epic_url": "https://store.epicgames.com/en-US/p/arc-raiders",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 136879,
@@ -7360,7 +9703,18 @@
       ],
       "steam_app_id": "2358720",
       "steam_url": "https://store.steampowered.com/app/2358720",
-      "epic_url": "https://store.epicgames.com/en-US/p/black-myth-wukong-87a72b"
+      "epic_url": "https://store.epicgames.com/en-US/p/black-myth-wukong-87a72b",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 325594,
@@ -7393,7 +9747,18 @@
       ],
       "steam_app_id": "2001120",
       "steam_url": "https://store.steampowered.com/app/2001120",
-      "epic_url": "https://store.epicgames.com/en-US/p/split-fiction"
+      "epic_url": "https://store.epicgames.com/en-US/p/split-fiction",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 142415,
@@ -7414,7 +9779,7 @@
       "rating": 87.4,
       "critic_rating": 89.3,
       "total_rating": 88.4,
-      "total_rating_count": 247,
+      "total_rating_count": 248,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 29.4,
@@ -7423,7 +9788,18 @@
       "similar_ids": [],
       "steam_app_id": "2677660",
       "steam_url": "https://store.steampowered.com/app/2677660",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 125642,
@@ -7445,7 +9821,7 @@
       "rating": 88.8,
       "critic_rating": null,
       "total_rating": 88.8,
-      "total_rating_count": 240,
+      "total_rating_count": 241,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -7456,7 +9832,18 @@
       ],
       "steam_app_id": "2694490",
       "steam_url": "https://store.steampowered.com/app/2694490",
-      "epic_url": "https://store.epicgames.com/en-US/p/path-of-exile-2"
+      "epic_url": "https://store.epicgames.com/en-US/p/path-of-exile-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 5574,
@@ -7494,7 +9881,18 @@
       ],
       "steam_app_id": "251570",
       "steam_url": "https://store.steampowered.com/app/251570",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 277143,
@@ -7525,7 +9923,18 @@
       ],
       "steam_app_id": "2531310",
       "steam_url": "https://store.steampowered.com/app/2531310",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-ii-remastered"
+      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-ii-remastered",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 141114,
@@ -7545,7 +9954,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 219,
+      "total_rating_count": 220,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -7557,7 +9966,18 @@
       ],
       "steam_app_id": "3768760",
       "steam_url": "https://store.steampowered.com/app/3768760",
-      "epic_url": "https://store.epicgames.com/en-US/p/007-first-light-182cea"
+      "epic_url": "https://store.epicgames.com/en-US/p/007-first-light-182cea",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 90558,
@@ -7587,7 +10007,18 @@
       "similar_ids": [],
       "steam_app_id": "526870",
       "steam_url": "https://store.steampowered.com/app/526870",
-      "epic_url": "https://store.epicgames.com/en-US/p/satisfactory"
+      "epic_url": "https://store.epicgames.com/en-US/p/satisfactory",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 302156,
@@ -7615,7 +10046,18 @@
       "similar_ids": [],
       "steam_app_id": "2933620",
       "steam_url": "https://store.steampowered.com/app/2933620",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 127342,
@@ -7643,7 +10085,18 @@
       "similar_ids": [],
       "steam_app_id": "2461850",
       "steam_url": "https://store.steampowered.com/app/2461850",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 317407,
@@ -7671,7 +10124,63 @@
       "similar_ids": [],
       "steam_app_id": "2807960",
       "steam_url": "https://store.steampowered.com/app/2807960",
-      "epic_url": "https://store.epicgames.com/en-US/p/battlefield-6"
+      "epic_url": "https://store.epicgames.com/en-US/p/battlefield-6",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 228525,
+      "name": "Hades II",
+      "slug": "hades-ii",
+      "summary": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2025-09-25",
+      "release_ts": 1758758400,
+      "rating": 88.6,
+      "critic_rating": 93.0,
+      "total_rating": 90.8,
+      "total_rating_count": 190,
+      "time_to_beat_hours": {
+        "normally": 39.5,
+        "completely": 87.3
+      },
+      "similar_ids": [
+        113112,
+        136879
+      ],
+      "steam_app_id": "1145350",
+      "steam_url": "https://store.steampowered.com/app/1145350",
+      "epic_url": "https://store.epicgames.com/en-US/p/hades-ii",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 185252,
@@ -7704,41 +10213,18 @@
       ],
       "steam_app_id": "2183900",
       "steam_url": "https://store.steampowered.com/app/2183900",
-      "epic_url": "https://store.epicgames.com/en-US/p/warhammer-40000-space-marine-2"
-    },
-    {
-      "id": 228525,
-      "name": "Hades II",
-      "slug": "hades-ii",
-      "summary": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Hack and slash/Beat 'em up",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2025-09-25",
-      "release_ts": 1758758400,
-      "rating": 88.6,
-      "critic_rating": 93.0,
-      "total_rating": 90.8,
-      "total_rating_count": 189,
-      "time_to_beat_hours": {
-        "normally": 39.5,
-        "completely": 87.3
-      },
-      "similar_ids": [
-        113112,
-        136879
-      ],
-      "steam_app_id": "1145350",
-      "steam_url": "https://store.steampowered.com/app/1145350",
-      "epic_url": "https://store.epicgames.com/en-US/p/hades-ii"
+      "epic_url": "https://store.epicgames.com/en-US/p/warhammer-40000-space-marine-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 200551,
@@ -7766,7 +10252,18 @@
       ],
       "steam_app_id": "4162040",
       "steam_url": "https://store.steampowered.com/app/4162040",
-      "epic_url": "https://store.epicgames.com/en-US/p/zenless-zone-zero-c7c151"
+      "epic_url": "https://store.epicgames.com/en-US/p/zenless-zone-zero-c7c151",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 117170,
@@ -7798,7 +10295,18 @@
       ],
       "steam_app_id": "3489700",
       "steam_url": "https://store.steampowered.com/app/3489700",
-      "epic_url": "https://store.epicgames.com/en-US/p/stellar-blade-fa21c3"
+      "epic_url": "https://store.epicgames.com/en-US/p/stellar-blade-fa21c3",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 302704,
@@ -7828,7 +10336,18 @@
       ],
       "steam_app_id": "3017860",
       "steam_url": "https://store.steampowered.com/app/3017860",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 332780,
@@ -7855,7 +10374,18 @@
       "similar_ids": [],
       "steam_app_id": "3241660",
       "steam_url": "https://store.steampowered.com/app/3241660",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 133236,
@@ -7889,7 +10419,18 @@
       ],
       "steam_app_id": "2909400",
       "steam_url": "https://store.steampowered.com/app/2909400",
-      "epic_url": "https://store.epicgames.com/en-US/p/final-fantasy-vii-rebirth"
+      "epic_url": "https://store.epicgames.com/en-US/p/final-fantasy-vii-rebirth",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 349524,
@@ -7922,7 +10463,18 @@
       ],
       "steam_app_id": "3527290",
       "steam_url": "https://store.steampowered.com/app/3527290",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 281275,
@@ -7953,7 +10505,18 @@
       "similar_ids": [],
       "steam_app_id": "2835570",
       "steam_url": "https://store.steampowered.com/app/2835570",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 300976,
@@ -7986,7 +10549,18 @@
       ],
       "steam_app_id": "3159330",
       "steam_url": "https://store.steampowered.com/app/3159330",
-      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-shadows"
+      "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-shadows",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 134612,
@@ -8018,7 +10592,18 @@
       ],
       "steam_app_id": "3357650",
       "steam_url": "https://store.steampowered.com/app/3357650",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 101440,
@@ -8051,7 +10636,18 @@
       ],
       "steam_app_id": "1643320",
       "steam_url": "https://store.steampowered.com/app/1643320",
-      "epic_url": "https://store.epicgames.com/en-US/p/stalker-2-heart-of-chornobyl"
+      "epic_url": "https://store.epicgames.com/en-US/p/stalker-2-heart-of-chornobyl",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 30208,
@@ -8081,7 +10677,18 @@
       "similar_ids": [],
       "steam_app_id": "1845910",
       "steam_url": "https://store.steampowered.com/app/1845910",
-      "epic_url": "https://store.epicgames.com/en-US/p/dragon-age-dreadwolf"
+      "epic_url": "https://store.epicgames.com/en-US/p/dragon-age-dreadwolf",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 298915,
@@ -8114,7 +10721,60 @@
       ],
       "steam_app_id": "2073620",
       "steam_url": "https://store.steampowered.com/app/2073620",
-      "epic_url": "https://store.epicgames.com/en-US/p/arena-breakout-infinite-cc318b"
+      "epic_url": "https://store.epicgames.com/en-US/p/arena-breakout-infinite-cc318b",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 252647,
+      "name": "Persona 3 Reload",
+      "slug": "persona-3-reload",
+      "summary": "Step into the shoes of a transfer student thrust into an unexpected fate when entering the hour \"hidden\" between one day and the next. Awaken an incredible power and chase the mysteries of the Dark Hour, fight for your friends, and leave a mark on their memories forever.\n\nPersona 3 Reload is a captivating reimagining of the genre-defining RPG, reborn for the modern era.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4jz.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-02-02",
+      "release_ts": 1706832000,
+      "rating": 89.7,
+      "critic_rating": 88.6,
+      "total_rating": 89.2,
+      "total_rating_count": 149,
+      "time_to_beat_hours": {
+        "hastily": 63.5,
+        "normally": 84.2,
+        "completely": 130.0
+      },
+      "similar_ids": [
+        217623
+      ],
+      "steam_app_id": "2161700",
+      "steam_url": "https://store.steampowered.com/app/2161700",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 255777,
@@ -8143,38 +10803,18 @@
       "similar_ids": [],
       "steam_app_id": "2527500",
       "steam_url": "https://store.steampowered.com/app/2527500",
-      "epic_url": null
-    },
-    {
-      "id": 252647,
-      "name": "Persona 3 Reload",
-      "slug": "persona-3-reload",
-      "summary": "Step into the shoes of a transfer student thrust into an unexpected fate when entering the hour \"hidden\" between one day and the next. Awaken an incredible power and chase the mysteries of the Dark Hour, fight for your friends, and leave a mark on their memories forever.\n\nPersona 3 Reload is a captivating reimagining of the genre-defining RPG, reborn for the modern era.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4jz.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-02-02",
-      "release_ts": 1706832000,
-      "rating": 89.7,
-      "critic_rating": 88.6,
-      "total_rating": 89.2,
-      "total_rating_count": 148,
-      "time_to_beat_hours": {
-        "hastily": 63.5,
-        "normally": 84.2,
-        "completely": 130.0
-      },
-      "similar_ids": [
-        217623
-      ],
-      "steam_app_id": "2161700",
-      "steam_url": "https://store.steampowered.com/app/2161700",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 252476,
@@ -8204,7 +10844,18 @@
       "similar_ids": [],
       "steam_app_id": "2751000",
       "steam_url": "https://store.steampowered.com/app/2751000",
-      "epic_url": "https://store.epicgames.com/en-US/p/prince-of-persia-the-lost-crown"
+      "epic_url": "https://store.epicgames.com/en-US/p/prince-of-persia-the-lost-crown",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 314276,
@@ -8235,7 +10886,18 @@
       ],
       "steam_app_id": "1941540",
       "steam_url": "https://store.steampowered.com/app/1941540",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 222343,
@@ -8252,10 +10914,10 @@
       ],
       "release_date": "2025-09-25",
       "release_ts": 1758758400,
-      "rating": 71.1,
+      "rating": 71.2,
       "critic_rating": 86.4,
       "total_rating": 78.8,
-      "total_rating_count": 139,
+      "total_rating_count": 140,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 13.3,
@@ -8270,7 +10932,18 @@
       ],
       "steam_app_id": "2947440",
       "steam_url": "https://store.steampowered.com/app/2947440",
-      "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-f-714aed"
+      "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-f-714aed",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 217590,
@@ -8297,7 +10970,18 @@
       "similar_ids": [],
       "steam_app_id": "1778820",
       "steam_url": "https://store.steampowered.com/app/1778820",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 149657,
@@ -8329,7 +11013,18 @@
       "similar_ids": [],
       "steam_app_id": "1569580",
       "steam_url": "https://store.steampowered.com/app/1569580",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 125633,
@@ -8361,7 +11056,18 @@
       ],
       "steam_app_id": "3321460",
       "steam_url": "https://store.steampowered.com/app/3321460",
-      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135"
+      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 127346,
@@ -8391,7 +11097,18 @@
       "similar_ids": [],
       "steam_app_id": "1326470",
       "steam_url": "https://store.steampowered.com/app/1326470",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 191435,
@@ -8422,7 +11139,18 @@
       "similar_ids": [],
       "steam_app_id": "813230",
       "steam_url": "https://store.steampowered.com/app/813230",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 264410,
@@ -8451,7 +11179,18 @@
       "similar_ids": [],
       "steam_app_id": "2475490",
       "steam_url": "https://store.steampowered.com/app/2475490",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 228530,
@@ -8479,13 +11218,24 @@
       },
       "similar_ids": [
         19564,
-        11156,
         103329,
+        11156,
         112875
       ],
       "steam_app_id": "3280350",
       "steam_url": "https://store.steampowered.com/app/3280350",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 262186,
@@ -8516,7 +11266,18 @@
       ],
       "steam_app_id": "2507950",
       "steam_url": "https://store.steampowered.com/app/2507950",
-      "epic_url": "https://store.epicgames.com/en-US/p/delta-force-acea48"
+      "epic_url": "https://store.epicgames.com/en-US/p/delta-force-acea48",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 214414,
@@ -8547,7 +11308,18 @@
       ],
       "steam_app_id": "3564740",
       "steam_url": "https://store.steampowered.com/app/3564740",
-      "epic_url": "https://store.epicgames.com/en-US/p/where-winds-meet-58a176"
+      "epic_url": "https://store.epicgames.com/en-US/p/where-winds-meet-58a176",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 26602,
@@ -8580,7 +11352,18 @@
       ],
       "steam_app_id": "2679460",
       "steam_url": "https://store.steampowered.com/app/2679460",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 328373,
@@ -8612,7 +11395,18 @@
       ],
       "steam_app_id": "3164500",
       "steam_url": "https://store.steampowered.com/app/3164500",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 252837,
@@ -8639,7 +11433,18 @@
       "similar_ids": [],
       "steam_app_id": "1622910",
       "steam_url": "https://store.steampowered.com/app/1622910",
-      "epic_url": "https://store.epicgames.com/en-US/p/still-wakes-the-deep-698c81"
+      "epic_url": "https://store.epicgames.com/en-US/p/still-wakes-the-deep-698c81",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 348330,
@@ -8672,7 +11477,18 @@
       ],
       "steam_app_id": "2483190",
       "steam_url": "https://store.steampowered.com/app/2483190",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 208476,
@@ -8703,7 +11519,18 @@
       ],
       "steam_app_id": "2074920",
       "steam_url": "https://store.steampowered.com/app/2074920",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 325591,
@@ -8735,7 +11562,18 @@
       ],
       "steam_app_id": "2622380",
       "steam_url": "https://store.steampowered.com/app/2622380",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 252827,
@@ -8766,7 +11604,18 @@
       ],
       "steam_app_id": "2842040",
       "steam_url": "https://store.steampowered.com/app/2842040",
-      "epic_url": "https://store.epicgames.com/en-US/p/star-wars-outlaws"
+      "epic_url": "https://store.epicgames.com/en-US/p/star-wars-outlaws",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 135994,
@@ -8795,7 +11644,18 @@
       "similar_ids": [],
       "steam_app_id": "2457220",
       "steam_url": "https://store.steampowered.com/app/2457220",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 267306,
@@ -8827,7 +11687,18 @@
       ],
       "steam_app_id": "2623190",
       "steam_url": "https://store.steampowered.com/app/2623190",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 182278,
@@ -8851,7 +11722,18 @@
       "similar_ids": [],
       "steam_app_id": "1818750",
       "steam_url": "https://store.steampowered.com/app/1818750",
-      "epic_url": "https://www.epicgames.com/store/p/multiversus"
+      "epic_url": "https://www.epicgames.com/store/p/multiversus",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 194821,
@@ -8885,7 +11767,18 @@
       ],
       "steam_app_id": "1809540",
       "steam_url": "https://store.steampowered.com/app/1809540",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 171233,
@@ -8922,7 +11815,18 @@
       ],
       "steam_app_id": "1671210",
       "steam_url": "https://store.steampowered.com/app/1671210",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 314265,
@@ -8953,14 +11857,25 @@
       ],
       "steam_app_id": "2129530",
       "steam_url": "https://store.steampowered.com/app/2129530",
-      "epic_url": "https://store.epicgames.com/en-US/p/reanimal"
+      "epic_url": "https://store.epicgames.com/en-US/p/reanimal",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 204538,
       "name": "Once Human",
       "slug": "once-human",
       "summary": "Once Human is a multiplayer open-world survival game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human. Now, you have the power to remake the world.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpck.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0y2.jpg",
       "genres": [
         "Shooter",
         "Role-playing (RPG)",
@@ -8985,7 +11900,18 @@
       ],
       "steam_app_id": "2139460",
       "steam_url": "https://store.steampowered.com/app/2139460",
-      "epic_url": "https://store.epicgames.com/en-US/p/once-human-b5c576"
+      "epic_url": "https://store.epicgames.com/en-US/p/once-human-b5c576",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 308698,
@@ -9014,7 +11940,18 @@
       "similar_ids": [],
       "steam_app_id": "2669320",
       "steam_url": "https://store.steampowered.com/app/2669320",
-      "epic_url": "https://store.epicgames.com/en-US/p/ea-sports-fc-25"
+      "epic_url": "https://store.epicgames.com/en-US/p/ea-sports-fc-25",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 115060,
@@ -9045,7 +11982,18 @@
       ],
       "steam_app_id": "2054970",
       "steam_url": "https://store.steampowered.com/app/2054970",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 113360,
@@ -9079,7 +12027,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 166824,
@@ -9108,7 +12067,18 @@
       "similar_ids": [],
       "steam_app_id": "1373960",
       "steam_url": "https://store.steampowered.com/app/1373960",
-      "epic_url": "https://store.epicgames.com/en-US/p/indika-296db0"
+      "epic_url": "https://store.epicgames.com/en-US/p/indika-296db0",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 159029,
@@ -9132,7 +12102,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 405028,
@@ -9161,7 +12142,18 @@
       "similar_ids": [],
       "steam_app_id": "4704690",
       "steam_url": "https://store.steampowered.com/app/4704690",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 204634,
@@ -9193,7 +12185,18 @@
       ],
       "steam_app_id": "1601570",
       "steam_url": "https://store.steampowered.com/app/1601570",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-alters-5df5b6"
+      "epic_url": "https://store.epicgames.com/en-US/p/the-alters-5df5b6",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 148228,
@@ -9220,7 +12223,18 @@
       ],
       "steam_app_id": "1604030",
       "steam_url": "https://store.steampowered.com/app/1604030",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 308535,
@@ -9250,7 +12264,18 @@
       ],
       "steam_app_id": "4508340",
       "steam_url": "https://store.steampowered.com/app/4508340",
-      "epic_url": "https://store.epicgames.com/en-US/p/nte-neverness-to-everness-965a32"
+      "epic_url": "https://store.epicgames.com/en-US/p/nte-neverness-to-everness-965a32",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 95118,
@@ -9283,7 +12308,18 @@
       "similar_ids": [],
       "steam_app_id": "899770",
       "steam_url": "https://store.steampowered.com/app/899770",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 279634,
@@ -9311,7 +12347,18 @@
       "similar_ids": [],
       "steam_app_id": "1790600",
       "steam_url": "https://store.steampowered.com/app/1790600",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 274920,
@@ -9340,7 +12387,59 @@
       "similar_ids": [],
       "steam_app_id": "2670630",
       "steam_url": "https://store.steampowered.com/app/2670630",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 248643,
+      "name": "Enshrouded",
+      "slug": "enshrouded",
+      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-15",
+      "release_ts": 1792022400,
+      "rating": 74.6,
+      "critic_rating": 90.0,
+      "total_rating": 82.3,
+      "total_rating_count": 86,
+      "time_to_beat_hours": {
+        "normally": 200.0
+      },
+      "similar_ids": [
+        214394,
+        208476
+      ],
+      "steam_app_id": "1203620",
+      "steam_url": "https://store.steampowered.com/app/1203620",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 228539,
@@ -9369,37 +12468,18 @@
       "similar_ids": [],
       "steam_app_id": "1493640",
       "steam_url": "https://store.steampowered.com/app/1493640",
-      "epic_url": "https://store.epicgames.com/en-US/p/banishers-ghosts-of-new-eden-f9e3f2"
-    },
-    {
-      "id": 248643,
-      "name": "Enshrouded",
-      "slug": "enshrouded",
-      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-15",
-      "release_ts": 1792022400,
-      "rating": 74.6,
-      "critic_rating": 90.0,
-      "total_rating": 82.3,
-      "total_rating_count": 85,
-      "time_to_beat_hours": {
-        "normally": 200.0
-      },
-      "similar_ids": [
-        214394,
-        208476
-      ],
-      "steam_app_id": "1203620",
-      "steam_url": "https://store.steampowered.com/app/1203620",
-      "epic_url": null
+      "epic_url": "https://store.epicgames.com/en-US/p/banishers-ghosts-of-new-eden-f9e3f2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 217592,
@@ -9431,7 +12511,18 @@
       ],
       "steam_app_id": "1458140",
       "steam_url": "https://store.steampowered.com/app/1458140",
-      "epic_url": "https://store.epicgames.com/en-US/p/pacific-drive"
+      "epic_url": "https://store.epicgames.com/en-US/p/pacific-drive",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 279661,
@@ -9461,7 +12552,18 @@
       "similar_ids": [],
       "steam_app_id": "2246340",
       "steam_url": "https://store.steampowered.com/app/2246340",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 294661,
@@ -9490,7 +12592,18 @@
       "similar_ids": [],
       "steam_app_id": "2881650",
       "steam_url": "https://store.steampowered.com/app/2881650",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 290911,
@@ -9519,7 +12632,18 @@
       "similar_ids": [],
       "steam_app_id": "1939970",
       "steam_url": "https://store.steampowered.com/app/1939970",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 252826,
@@ -9549,7 +12673,18 @@
       ],
       "steam_app_id": "1934570",
       "steam_url": "https://store.steampowered.com/app/1934570",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 348220,
@@ -9578,7 +12713,18 @@
       ],
       "steam_app_id": "3606480",
       "steam_url": "https://store.steampowered.com/app/3606480",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 294643,
@@ -9603,7 +12749,18 @@
       "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 217623,
@@ -9635,7 +12792,18 @@
       ],
       "steam_app_id": "3302050",
       "steam_url": "https://store.steampowered.com/app/3302050/",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 320137,
@@ -9673,7 +12841,18 @@
       ],
       "steam_app_id": "2101960",
       "steam_url": "https://store.steampowered.com/app/2101960",
-      "epic_url": "https://store.epicgames.com/en-US/p/cronos-the-new-dawn-85b409"
+      "epic_url": "https://store.epicgames.com/en-US/p/cronos-the-new-dawn-85b409",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 284721,
@@ -9699,7 +12878,18 @@
       "similar_ids": [],
       "steam_app_id": "2172010",
       "steam_url": "https://store.steampowered.com/app/2172010",
-      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn"
+      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 265111,
@@ -9726,7 +12916,18 @@
       "similar_ids": [],
       "steam_app_id": "2567870",
       "steam_url": "https://store.steampowered.com/app/2567870",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 262538,
@@ -9757,7 +12958,18 @@
       "similar_ids": [],
       "steam_app_id": "2366980",
       "steam_url": "https://store.steampowered.com/app/2366980",
-      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813"
+      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 262529,
@@ -9791,7 +13003,18 @@
       ],
       "steam_app_id": "1392860",
       "steam_url": "https://store.steampowered.com/app/1392860",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 214394,
@@ -9824,7 +13047,18 @@
       ],
       "steam_app_id": "1172710",
       "steam_url": "https://store.steampowered.com/app/1172710",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 194558,
@@ -9858,7 +13092,18 @@
       ],
       "steam_app_id": "4732690",
       "steam_url": "https://store.steampowered.com/app/4732690",
-      "epic_url": "https://store.epicgames.com/en-US/p/arknightsendfield-f0f167"
+      "epic_url": "https://store.epicgames.com/en-US/p/arknightsendfield-f0f167",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 250621,
@@ -9890,7 +13135,18 @@
       "similar_ids": [],
       "steam_app_id": "2420660",
       "steam_url": "https://store.steampowered.com/app/2420660",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 250634,
@@ -9920,7 +13176,18 @@
       "similar_ids": [],
       "steam_app_id": "2417610",
       "steam_url": "https://store.steampowered.com/app/2417610",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 305157,
@@ -9954,7 +13221,18 @@
       ],
       "steam_app_id": "2582320",
       "steam_url": "https://store.steampowered.com/app/2582320",
-      "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26"
+      "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     },
     {
       "id": 403310,
@@ -9981,7 +13259,18 @@
       "similar_ids": [],
       "steam_app_id": "4435490",
       "steam_url": "https://store.steampowered.com/app/4435490",
-      "epic_url": null
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     }
   ]
 }
