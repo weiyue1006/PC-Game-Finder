@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:23:34.590088+00:00",
+  "updated_at": "2026-12-22T19:48:35.061229+00:00",
   "count": 299,
   "games": [
     {
@@ -112,8 +112,8 @@
         "windows",
         "mac"
       ],
-      "release_date": "2011-04-18",
-      "release_ts": 1303084800,
+      "release_date": "2011-04-19",
+      "release_ts": 1303171200,
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
@@ -152,8 +152,8 @@
       "platforms": [
         "windows"
       ],
-      "release_date": "2011-11-10",
-      "release_ts": 1320883200,
+      "release_date": "2011-11-11",
+      "release_ts": 1320969600,
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
@@ -1850,8 +1850,8 @@
         "windows",
         "mac"
       ],
-      "release_date": "2001-07-23",
-      "release_ts": 995846400,
+      "release_date": "2001-07-25",
+      "release_ts": 996019200,
       "rating": 85.6,
       "critic_rating": 73.8,
       "total_rating": 79.7,
@@ -2486,7 +2486,7 @@
     },
     {
       "id": 11208,
-      "name": "NieR:Automata",
+      "name": "Nier: Automata",
       "slug": "nier-automata",
       "summary": "NieR: Automata tells the story of androids 2B, 9S and A2 and their battle to reclaim the machine-driven dystopia overrun by powerful machines.",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg",
@@ -2960,7 +2960,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1473,
+      "total_rating_count": 1474,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -4792,7 +4792,7 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1089,
+      "total_rating_count": 1090,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 67.5,
@@ -5408,7 +5408,8 @@
         "Shooter"
       ],
       "platforms": [
-        "linux"
+        "linux",
+        "windows"
       ],
       "release_date": "1993-12-10",
       "release_ts": 755481600,
@@ -9218,7 +9219,7 @@
       "rating": 88.6,
       "critic_rating": 90.5,
       "total_rating": 89.6,
-      "total_rating_count": 380,
+      "total_rating_count": 381,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9821,7 +9822,7 @@
       "rating": 88.8,
       "critic_rating": null,
       "total_rating": 88.8,
-      "total_rating_count": 241,
+      "total_rating_count": 242,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -10804,17 +10805,17 @@
       "steam_app_id": "2527500",
       "steam_url": "https://store.steampowered.com/app/2527500",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
+      "has_demo": true,
+      "demo_appid": "2527520",
+      "demo_url": "https://store.steampowered.com/app/2527520/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg?t=1796701425",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968868
     },
     {
       "id": 252476,
@@ -10845,17 +10846,17 @@
       "steam_app_id": "2751000",
       "steam_url": "https://store.steampowered.com/app/2751000",
       "epic_url": "https://store.epicgames.com/en-US/p/prince-of-persia-the-lost-crown",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
+      "summary_zh": "進入風格獨具又驚險的動作冒險平台遊戲，故事背景為波斯的神話世界。在這裡，時間和空間盡在你的掌控之中。扮演薩爾貢，掌握靈活戰鬥風格並解鎖新的時間能力和獨特技巧，從手持雙劍的勇猛青年一步步成為非凡的傳奇人物！",
+      "name_zh": "《波斯王子：失落王冠》",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968872
     },
     {
       "id": 314276,
@@ -10887,17 +10888,17 @@
       "steam_app_id": "1941540",
       "steam_url": "https://store.steampowered.com/app/1941540",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865",
+      "summary_zh": "《四海兄弟：故鄉》講述的是以1900年代西西里殘酷地下世界為背景的寫實粗獷黑幫故事，為大家揭開組織犯罪的起源。在這令人沉醉的第三人稱動作冒險遊戲中，化身為恩佐·法瓦拉奮力求生，證明自己是夠格的家族成員。",
+      "name_zh": "四海兄弟：故鄉",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968877
     },
     {
       "id": 222343,
@@ -10933,17 +10934,17 @@
       "steam_app_id": "2947440",
       "steam_url": "https://store.steampowered.com/app/2947440",
       "epic_url": "https://store.epicgames.com/en-US/p/silent-hill-f-714aed",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+      "summary_zh": "在日本的一個山間小鎮──戎之丘，住著一位平凡的女高中生──深水雛子。某天，雛子的日常生活突然遭謎樣的白色「怪物」狠狠摧毀…… 置身於面目全非的家鄉，雛子必須四處探索、挺身戰鬥、解開謎團，並迎來等待著她的「結局」。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968882
     },
     {
       "id": 217590,
@@ -10971,17 +10972,17 @@
       "steam_app_id": "1778820",
       "steam_url": "https://store.steampowered.com/app/1778820",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "has_demo": true,
+      "demo_appid": "2524440",
+      "demo_url": "https://store.steampowered.com/app/2524440/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/bb40124a525d6146a7c1ee4848bf3a14aa716224/header.jpg?t=1794438159",
+      "summary_zh": "3D對戰格鬥遊戲的最高峰「鐵拳」系列最新作「鐵拳8」 總共32名角色激戰。「鐵拳」傳奇揭開新幕。 系列作史上最強爽快感的戰鬥。",
+      "name_zh": "鐵拳8",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968887
     },
     {
       "id": 149657,
@@ -11014,17 +11015,17 @@
       "steam_app_id": "1569580",
       "steam_url": "https://store.steampowered.com/app/1569580",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg?t=1794319403",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968892
     },
     {
       "id": 125633,
@@ -11057,17 +11058,17 @@
       "steam_app_id": "3321460",
       "steam_url": "https://store.steampowered.com/app/3321460",
       "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
+      "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
+      "name_zh": "赤血沙漠：強化版",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968897
     },
     {
       "id": 127346,
@@ -11098,17 +11099,17 @@
       "steam_app_id": "1326470",
       "steam_url": "https://store.steampowered.com/app/1326470",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+      "summary_zh": "你被派到了一座孤島上尋找走失的富翁，卻發現那是座由食人生物佔領的煉獄之島。你需要鍛造武器、建築棲身之所，努力生存下去。無論有沒有朋友相伴，都得想方設法在這款開放式恐怖生存模擬遊戲中活下去。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968902
     },
     {
       "id": 191435,
@@ -11140,17 +11141,17 @@
       "steam_app_id": "813230",
       "steam_url": "https://store.steampowered.com/app/813230",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg?t=1788379439",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968907
     },
     {
       "id": 264410,
@@ -11180,17 +11181,17 @@
       "steam_app_id": "2475490",
       "steam_url": "https://store.steampowered.com/app/2475490",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg?t=1794832023",
+      "summary_zh": "拓帕號的五名船員受困於茫茫宇宙中。永恆日落壟罩，老天卻別過目光。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1797968912
     },
     {
       "id": 228530,
@@ -12361,6 +12362,47 @@
       "steam_checked_at": null
     },
     {
+      "id": 248643,
+      "name": "Enshrouded",
+      "slug": "enshrouded",
+      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-15",
+      "release_ts": 1792022400,
+      "rating": 74.6,
+      "critic_rating": 90.0,
+      "total_rating": 82.3,
+      "total_rating_count": 87,
+      "time_to_beat_hours": {
+        "normally": 200.0
+      },
+      "similar_ids": [
+        214394,
+        208476
+      ],
+      "steam_app_id": "1203620",
+      "steam_url": "https://store.steampowered.com/app/1203620",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 274920,
       "name": "Supermarket Simulator",
       "slug": "supermarket-simulator--3",
@@ -12387,47 +12429,6 @@
       "similar_ids": [],
       "steam_app_id": "2670630",
       "steam_url": "https://store.steampowered.com/app/2670630",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 248643,
-      "name": "Enshrouded",
-      "slug": "enshrouded",
-      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-15",
-      "release_ts": 1792022400,
-      "rating": 74.6,
-      "critic_rating": 90.0,
-      "total_rating": 82.3,
-      "total_rating_count": 86,
-      "time_to_beat_hours": {
-        "normally": 200.0
-      },
-      "similar_ids": [
-        214394,
-        208476
-      ],
-      "steam_app_id": "1203620",
-      "steam_url": "https://store.steampowered.com/app/1203620",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -12855,43 +12856,6 @@
       "steam_checked_at": null
     },
     {
-      "id": 284721,
-      "name": "Until Dawn",
-      "slug": "until-dawn--1",
-      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-10-04",
-      "release_ts": 1728000000,
-      "rating": 80.8,
-      "critic_rating": 78.0,
-      "total_rating": 79.4,
-      "total_rating_count": 75,
-      "time_to_beat_hours": {
-        "completely": 11.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2172010",
-      "steam_url": "https://store.steampowered.com/app/2172010",
-      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 265111,
       "name": "Chained Together",
       "slug": "chained-together",
@@ -13004,6 +12968,43 @@
       "steam_app_id": "1392860",
       "steam_url": "https://store.steampowered.com/app/1392860",
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 284721,
+      "name": "Until Dawn",
+      "slug": "until-dawn--1",
+      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-10-04",
+      "release_ts": 1728000000,
+      "rating": 80.8,
+      "critic_rating": 78.0,
+      "total_rating": 79.4,
+      "total_rating_count": 74,
+      "time_to_beat_hours": {
+        "completely": 11.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2172010",
+      "steam_url": "https://store.steampowered.com/app/2172010",
+      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
