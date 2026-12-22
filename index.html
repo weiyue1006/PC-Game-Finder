@@ -27,14 +27,21 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <div>
-        <h2>不知道下一款 PC 遊戲玩什麼、哪裡買最便宜？</h2>
-        <p>整合 IGDB 遊戲資料庫（類型、支援系統、破關時間、相似作品）與 CheapShark 即時 Steam / Epic 比價。</p>
+    <section id="featuredSection" class="featured-section">
+      <div class="featured-header">
+        <h2>🔥 當期熱門與精選推薦</h2>
+        <div class="hero-buttons">
+          <button class="btn btn-primary btn-sm" id="heroQuizBtn">✨ 3 題幫我推薦</button>
+          <button class="btn btn-sm" id="heroDealsBtn">看 Steam / Epic 特價</button>
+        </div>
       </div>
-      <div class="hero-buttons">
-        <button class="btn btn-primary" onclick="document.getElementById('openQuizBtn').click()">3 題幫我推薦</button>
-        <button class="btn" onclick="document.querySelector('[data-tab=deals]').click()">看 Steam / Epic 特價</button>
+      <div id="featuredCarousel" class="featured-carousel">
+        <div class="empty-state">正在載入當期熱門推薦...</div>
+      </div>
+      <div id="featuredDots" class="featured-dots"></div>
+      <div id="featuredStripWrap" class="featured-strip-wrap hidden">
+        <h3 class="featured-strip-title">當期熱門特價速覽（Steam / Epic 即時）</h3>
+        <div id="featuredStrip" class="featured-strip"></div>
       </div>
     </section>
 
