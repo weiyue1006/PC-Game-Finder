@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:48:35.061229+00:00",
+  "updated_at": "2026-12-23T19:45:10.905485+00:00",
   "count": 299,
   "games": [
     {
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5611,
+      "total_rating_count": 5612,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4582,
+      "total_rating_count": 4583,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.4,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4012,
+      "total_rating_count": 4013,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -824,7 +824,7 @@
       "rating": 89.1,
       "critic_rating": 91.8,
       "total_rating": 90.4,
-      "total_rating_count": 2618,
+      "total_rating_count": 2619,
       "time_to_beat_hours": {
         "normally": 25.4,
         "completely": 45.8
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2398,
+      "total_rating_count": 2400,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1111,7 +1111,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2312,
+      "total_rating_count": 2314,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -2135,7 +2135,7 @@
       "rating": 86.6,
       "critic_rating": 90.6,
       "total_rating": 88.6,
-      "total_rating_count": 1766,
+      "total_rating_count": 1767,
       "time_to_beat_hours": {
         "hastily": 37.3,
         "normally": 49.6,
@@ -2230,7 +2230,7 @@
       "rating": 95.4,
       "critic_rating": 94.5,
       "total_rating": 95.0,
-      "total_rating_count": 1711,
+      "total_rating_count": 1713,
       "time_to_beat_hours": {
         "hastily": 128.2,
         "normally": 132.1,
@@ -2960,7 +2960,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1474,
+      "total_rating_count": 1475,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -4354,10 +4354,10 @@
       ],
       "release_date": "2010-02-18",
       "release_ts": 1266451200,
-      "rating": 81.5,
+      "rating": 81.4,
       "critic_rating": 80.2,
-      "total_rating": 80.9,
-      "total_rating_count": 1155,
+      "total_rating": 80.8,
+      "total_rating_count": 1156,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 11.1,
@@ -9130,7 +9130,7 @@
       "rating": 92.5,
       "critic_rating": 89.5,
       "total_rating": 91.0,
-      "total_rating_count": 545,
+      "total_rating_count": 547,
       "time_to_beat_hours": {
         "hastily": 17.1,
         "normally": 51.5,
@@ -9524,7 +9524,7 @@
       "rating": 70.3,
       "critic_rating": null,
       "total_rating": 70.3,
-      "total_rating_count": 305,
+      "total_rating_count": 306,
       "time_to_beat_hours": null,
       "similar_ids": [
         200551,
@@ -9740,7 +9740,7 @@
       "time_to_beat_hours": {
         "hastily": 14.2,
         "normally": 15.5,
-        "completely": 20.7
+        "completely": 21.2
       },
       "similar_ids": [
         252826,
@@ -9955,7 +9955,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 220,
+      "total_rating_count": 221,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -10038,7 +10038,7 @@
       "rating": 73.9,
       "critic_rating": 82.6,
       "total_rating": 78.2,
-      "total_rating_count": 201,
+      "total_rating_count": 202,
       "time_to_beat_hours": {
         "hastily": 3468.7,
         "normally": 1758.3,
@@ -10310,6 +10310,44 @@
       "steam_checked_at": 1797955823
     },
     {
+      "id": 332780,
+      "name": "R.E.P.O.",
+      "slug": "repo",
+      "summary": "R.E.P.O. (Retrieve, Extract and Profit Operation) is an online cooperative survival horror game for up to six players, developed by Swedish studio Semiwork using the Unity engine. Players are tasked with locating valuable physics-based objects within procedurally generated environments and carefully transporting them to extraction points without damaging them, all while avoiding hostile creatures. Between levels, players spend earned currency on permanent upgrades, weapons, and tools at a service station. The game emphasizes verbal coordination and strategic planning among teammates.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lxz.jpg",
+      "genres": [
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-02-26",
+      "release_ts": 1740528000,
+      "rating": 71.4,
+      "critic_rating": null,
+      "total_rating": 71.4,
+      "total_rating_count": 172,
+      "time_to_beat_hours": {
+        "hastily": 350.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "3241660",
+      "steam_url": "https://store.steampowered.com/app/3241660",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956579
+    },
+    {
       "id": 302704,
       "name": "Doom: The Dark Ages",
       "slug": "doom-the-dark-ages",
@@ -10349,44 +10387,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797955828
-    },
-    {
-      "id": 332780,
-      "name": "R.E.P.O.",
-      "slug": "repo",
-      "summary": "R.E.P.O. (Retrieve, Extract and Profit Operation) is an online cooperative survival horror game for up to six players, developed by Swedish studio Semiwork using the Unity engine. Players are tasked with locating valuable physics-based objects within procedurally generated environments and carefully transporting them to extraction points without damaging them, all while avoiding hostile creatures. Between levels, players spend earned currency on permanent upgrades, weapons, and tools at a service station. The game emphasizes verbal coordination and strategic planning among teammates.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lxz.jpg",
-      "genres": [
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-02-26",
-      "release_ts": 1740528000,
-      "rating": 71.5,
-      "critic_rating": null,
-      "total_rating": 71.5,
-      "total_rating_count": 171,
-      "time_to_beat_hours": {
-        "hastily": 350.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "3241660",
-      "steam_url": "https://store.steampowered.com/app/3241660",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956579
     },
     {
       "id": 133236,
@@ -10434,6 +10434,48 @@
       "steam_checked_at": 1797956584
     },
     {
+      "id": 281275,
+      "name": "Buckshot Roulette",
+      "slug": "buckshot-roulette",
+      "summary": "Buckshot Roulette is an indie tabletop horror game that reimagines Russian roulette using a pump-action shotgun instead of a revolver. The player faces off against a computer-controlled opponent called \"The Dealer\" across three rounds, with consumable items introduced in later rounds that add strategic depth. The game features a single-player campaign and a multiplayer mode for up to four players.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85h5.jpg",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "release_date": "2023-12-28",
+      "release_ts": 1703721600,
+      "rating": 77.4,
+      "critic_rating": 80.0,
+      "total_rating": 78.7,
+      "total_rating_count": 164,
+      "time_to_beat_hours": {
+        "hastily": 0.8,
+        "normally": 1.1,
+        "completely": 3.4
+      },
+      "similar_ids": [],
+      "steam_app_id": "2835570",
+      "steam_url": "https://store.steampowered.com/app/2835570",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1797423320",
+      "summary_zh": "用 12 號口徑霰彈槍玩俄羅斯輪盤。四人進入。一人離開。用你的性命賭一把運氣。祝你好運。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956592
+    },
+    {
       "id": 349524,
       "name": "Peak",
       "slug": "peak--1",
@@ -10476,48 +10518,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797956588
-    },
-    {
-      "id": 281275,
-      "name": "Buckshot Roulette",
-      "slug": "buckshot-roulette",
-      "summary": "Buckshot Roulette is an indie tabletop horror game that reimagines Russian roulette using a pump-action shotgun instead of a revolver. The player faces off against a computer-controlled opponent called \"The Dealer\" across three rounds, with consumable items introduced in later rounds that add strategic depth. The game features a single-player campaign and a multiplayer mode for up to four players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85h5.jpg",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows"
-      ],
-      "release_date": "2023-12-28",
-      "release_ts": 1703721600,
-      "rating": 77.4,
-      "critic_rating": 80.0,
-      "total_rating": 78.7,
-      "total_rating_count": 163,
-      "time_to_beat_hours": {
-        "hastily": 0.8,
-        "normally": 1.1,
-        "completely": 3.4
-      },
-      "similar_ids": [],
-      "steam_app_id": "2835570",
-      "steam_url": "https://store.steampowered.com/app/2835570",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1797423320",
-      "summary_zh": "用 12 號口徑霰彈槍玩俄羅斯輪盤。四人進入。一人離開。用你的性命賭一把運氣。祝你好運。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956592
     },
     {
       "id": 300976,
@@ -10625,7 +10625,7 @@
       "rating": 82.9,
       "critic_rating": 86.5,
       "total_rating": 84.7,
-      "total_rating_count": 155,
+      "total_rating_count": 156,
       "time_to_beat_hours": {
         "hastily": 36.7,
         "normally": 72.2,
@@ -10736,6 +10736,46 @@
       "steam_checked_at": 1797956609
     },
     {
+      "id": 255777,
+      "name": "MiSide",
+      "slug": "miside",
+      "summary": "MiSide is an adventure game with horror elements, telling the story of a simple guy who, for mystical reasons, finds himself in a mobile simulation. Appearing in the house he has just observed on his smartphone screen, the hero becomes confused. The stunned guy follows the instructions of a certain device he discovered in the bedroom. A few moments later, he is greeted by a pretty girl, whose image is also familiar to the young man from this mobile game.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7e6i.jpg",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-12-10",
+      "release_ts": 1733788800,
+      "rating": 81.1,
+      "critic_rating": null,
+      "total_rating": 81.1,
+      "total_rating_count": 149,
+      "time_to_beat_hours": {
+        "hastily": 87.2,
+        "normally": 608.7,
+        "completely": 71.4
+      },
+      "similar_ids": [],
+      "steam_app_id": "2527500",
+      "steam_url": "https://store.steampowered.com/app/2527500",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "2527520",
+      "demo_url": "https://store.steampowered.com/app/2527520/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg?t=1796701425",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968868
+    },
+    {
       "id": 252647,
       "name": "Persona 3 Reload",
       "slug": "persona-3-reload",
@@ -10753,7 +10793,7 @@
       "rating": 89.7,
       "critic_rating": 88.6,
       "total_rating": 89.2,
-      "total_rating_count": 149,
+      "total_rating_count": 148,
       "time_to_beat_hours": {
         "hastily": 63.5,
         "normally": 84.2,
@@ -10776,46 +10816,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797956612
-    },
-    {
-      "id": 255777,
-      "name": "MiSide",
-      "slug": "miside",
-      "summary": "MiSide is an adventure game with horror elements, telling the story of a simple guy who, for mystical reasons, finds himself in a mobile simulation. Appearing in the house he has just observed on his smartphone screen, the hero becomes confused. The stunned guy follows the instructions of a certain device he discovered in the bedroom. A few moments later, he is greeted by a pretty girl, whose image is also familiar to the young man from this mobile game.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7e6i.jpg",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-12-10",
-      "release_ts": 1733788800,
-      "rating": 81.1,
-      "critic_rating": null,
-      "total_rating": 81.1,
-      "total_rating_count": 148,
-      "time_to_beat_hours": {
-        "hastily": 87.2,
-        "normally": 608.7,
-        "completely": 71.4
-      },
-      "similar_ids": [],
-      "steam_app_id": "2527500",
-      "steam_url": "https://store.steampowered.com/app/2527500",
-      "epic_url": null,
-      "has_demo": true,
-      "demo_appid": "2527520",
-      "demo_url": "https://store.steampowered.com/app/2527520/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg?t=1796701425",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968868
     },
     {
       "id": 252476,
@@ -11226,17 +11226,17 @@
       "steam_app_id": "3280350",
       "steam_url": "https://store.steampowered.com/app/3280350",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/1266abeab73d1b42910c7eca5a77538c8dbe0a0c/header.jpg?t=1797959695",
+      "summary_zh": "山姆和同伴們一起展開新旅程，拯救人類免於滅絕。 加入他們的行列，穿越超自然敵人橫行、障礙重重的世界，並探究縈繞已久的問題：我們真的應該建立聯繫嗎？",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055065
     },
     {
       "id": 262186,
@@ -11268,17 +11268,17 @@
       "steam_app_id": "2507950",
       "steam_url": "https://store.steampowered.com/app/2507950",
       "epic_url": "https://store.epicgames.com/en-US/p/delta-force-acea48",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+      "summary_zh": "終極撤離 × 全面戰場 FPS。化身精英特戰探員，定製專屬軍械，在戰術撤離的極限博弈與全面戰爭的宏大史詩中，投身於多種模式下的驚險任務。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055069
     },
     {
       "id": 214414,
@@ -11310,17 +11310,17 @@
       "steam_app_id": "3564740",
       "steam_url": "https://store.steampowered.com/app/3564740",
       "epic_url": "https://store.epicgames.com/en-US/p/where-winds-meet-58a176",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/101039ba8440047ac26d41c68cb5005fe985da73/header_alt_assets_11_tchinese.jpg?t=1794552485",
+      "summary_zh": "《燕雲十六聲》是一款以武俠文化為核心的史詩級開放世界動作冒險角色扮演遊戲。 故事背景設定在中國歷史動盪的五代十國，你將化身為年輕的俠客，揭開被遺忘的真相與自身身世的謎團。 當清風拂過山河之際，你的傳奇之旅也將隨之展開。",
+      "name_zh": "燕雲十六聲",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055074
     },
     {
       "id": 26602,
@@ -11354,17 +11354,17 @@
       "steam_app_id": "2679460",
       "steam_url": "https://store.steampowered.com/app/2679460",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "has_demo": true,
+      "demo_appid": "3130330",
+      "demo_url": "https://store.steampowered.com/app/3130330/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg?t=1764776325",
+      "summary_zh": "《暗喻幻想：ReFantazio》是一款奇幻RPG，描述在國王遇刺後，少年被捲入突然展開的選舉中，成為新國王候選人，其命運就此轉動。在環遊世界的每一天之中，玩家可自由選擇如何度過，並可使用各種職階與隊伍來對抗強敵們。現在，就讓我們開始「只有在幻想中才能實現的現實之旅」吧。",
+      "name_zh": "暗喻幻想：ReFantazio",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055079
     },
     {
       "id": 328373,
@@ -11397,17 +11397,61 @@
       "steam_app_id": "3164500",
       "steam_url": "https://store.steampowered.com/app/3164500",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
+      "has_demo": true,
+      "demo_appid": "3205720",
+      "demo_url": "https://store.steampowered.com/app/3205720/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1785744977",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055084
+    },
+    {
+      "id": 348330,
+      "name": "Forza Horizon 6",
+      "slug": "forza-horizon-6",
+      "summary": "Discover the breathtaking landscapes of Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Start your journey as a tourist and explore a world full of hit music and Japanese culture. Build a Valley Estate, acquire awe-inspiring homes, and display your prized car collection in fully Customizable Garages. Cruise the roads with your friends and join Car Meets around Japan, unleash your imagination with EventLab and build together in Horizon CoLab.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.jpg",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport",
+        "Arcade"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-05-19",
+      "release_ts": 1779148800,
+      "rating": 81.8,
+      "critic_rating": 90.0,
+      "total_rating": 85.9,
+      "total_rating_count": 120,
+      "time_to_beat_hours": {
+        "hastily": 18.5,
+        "normally": 22.3,
+        "completely": 55.0
+      },
+      "similar_ids": [
+        135994
+      ],
+      "steam_app_id": "2483190",
+      "steam_url": "https://store.steampowered.com/app/2483190",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "summary_zh": "駕駛超過 550 款現實世界的車輛，發掘令人屏息的日本絕景，並成為《極限競速 地平線》史上最大開放世界競速冒險中的賽車界傳奇。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798055089
     },
     {
       "id": 252837,
@@ -11435,61 +11479,17 @@
       "steam_app_id": "1622910",
       "steam_url": "https://store.steampowered.com/app/1622910",
       "epic_url": "https://store.epicgames.com/en-US/p/still-wakes-the-deep-698c81",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1622910/4922a49a07bf4f8eb23c33571e723d69de5dc5fb/header.jpg?t=1786719937",
+      "summary_zh": "1975年，蘇格蘭外海的Beira D石油井發生災難。玩家必須在一切都不合邏輯又偏離現實的情況下，到即將坍塌的油井內四處搜尋同仁，拯救大家，一同從極度驚恐之中脫身。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 348330,
-      "name": "Forza Horizon 6",
-      "slug": "forza-horizon-6",
-      "summary": "Discover the breathtaking landscapes of Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Start your journey as a tourist and explore a world full of hit music and Japanese culture. Build a Valley Estate, acquire awe-inspiring homes, and display your prized car collection in fully Customizable Garages. Cruise the roads with your friends and join Car Meets around Japan, unleash your imagination with EventLab and build together in Horizon CoLab.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.jpg",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Arcade"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-05-19",
-      "release_ts": 1779148800,
-      "rating": 82.1,
-      "critic_rating": 90.0,
-      "total_rating": 86.1,
-      "total_rating_count": 119,
-      "time_to_beat_hours": {
-        "hastily": 18.5,
-        "normally": 22.3,
-        "completely": 55.0
-      },
-      "similar_ids": [
-        135994
-      ],
-      "steam_app_id": "2483190",
-      "steam_url": "https://store.steampowered.com/app/2483190",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055094
     },
     {
       "id": 208476,
@@ -11521,17 +11521,17 @@
       "steam_app_id": "2074920",
       "steam_url": "https://store.steampowered.com/app/2074920",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
+      "summary_zh": "《The First Descendant》是以虛幻引擎5為基礎，支援跨平台遊玩的新一代第3人稱打寶射擊遊戲。玩家將化身為繼承者，為了人類的生存與侵略者正面交鋒。以各式各樣的角色、刺激的槍戰、多樣的育成要素、壯烈的劇情，以及透過4人合作遊戲，策略性地攻略超級首領。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055098
     },
     {
       "id": 325591,
@@ -11564,17 +11564,17 @@
       "steam_app_id": "2622380",
       "steam_url": "https://store.steampowered.com/app/2622380",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+      "summary_zh": "《艾爾登法環 黑夜君臨》（ELDEN RING NIGHTREIGN）為基於《艾爾登法環》（ELDEN RING）的世界觀， 重新構思遊戲的核心設計，帶給玩家全新體驗的衍生作品。",
+      "name_zh": "艾爾登法環 黑夜君臨",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055103
     },
     {
       "id": 252827,
@@ -11606,17 +11606,17 @@
       "steam_app_id": "2842040",
       "steam_url": "https://store.steampowered.com/app/2842040",
       "epic_url": "https://store.epicgames.com/en-US/p/star-wars-outlaws",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "has_demo": true,
+      "demo_appid": "3515950",
+      "demo_url": "https://store.steampowered.com/app/3515950/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg?t=1773407100",
+      "summary_zh": "體驗《星際大戰》史上第一款開放世界遊戲，探索銀河系中的經典場景與全新地點。扮演無賴痞子「凱伊．維斯」，賭上一切尋求自由以及展開新生的方法。加入銀河系頭號通緝犯的行列，透過戰鬥、偷竊與智取在銀河系犯罪集團中闖蕩。 只要你願意承擔風險，銀河系處處充滿了良機。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798055108
     },
     {
       "id": 135994,
@@ -12242,7 +12242,7 @@
       "name": "NTE: Neverness to Everness",
       "slug": "nte-neverness-to-everness",
       "summary": "NTE: Neverness to Everness is a supernatural open-world RPG developed by Hotta Studio. The story begins in the city of Hethereau, where you play as its first \"unlicensed\" Anomaly Hunter. You'll join the crew at Eibon, a rundown antique shop that keeps the lights on by taking Anomaly commissions from anyone willing to pay. Alongside a diverse cast of extraordinary companions, you'll unravel urban mysteries, ride out adventures full of laughs and heartbreak, and write your own stories in the neon-lit streets.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcmk.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cs.jpg",
       "genres": [
         "Role-playing (RPG)",
         "Adventure"
@@ -12647,6 +12647,46 @@
       "steam_checked_at": null
     },
     {
+      "id": 348220,
+      "name": "Call of Duty: Black Ops 7",
+      "slug": "call-of-duty-black-ops-7",
+      "summary": "Call of Duty: Black Ops 7 is a first-person shooter set in 2035, co-developed by Treyarch and Raven Software. The game features three main modes: a cooperative campaign playable with up to four players or solo, multiplayer with 6v6 and 20v20 modes, and the round-based Zombies mode. Multiplayer features a perk system split into combat specialties, weapon prestige progression, and scorestreak rewards.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwv.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-11-14",
+      "release_ts": 1763078400,
+      "rating": 40.3,
+      "critic_rating": 65.5,
+      "total_rating": 52.9,
+      "total_rating_count": 80,
+      "time_to_beat_hours": {
+        "hastily": 9.0,
+        "normally": 9.0
+      },
+      "similar_ids": [
+        250616
+      ],
+      "steam_app_id": "3606480",
+      "steam_url": "https://store.steampowered.com/app/3606480",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 252826,
       "name": "South of Midnight",
       "slug": "south-of-midnight",
@@ -12674,46 +12714,6 @@
       ],
       "steam_app_id": "1934570",
       "steam_url": "https://store.steampowered.com/app/1934570",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 348220,
-      "name": "Call of Duty: Black Ops 7",
-      "slug": "call-of-duty-black-ops-7",
-      "summary": "Call of Duty: Black Ops 7 is a first-person shooter set in 2035, co-developed by Treyarch and Raven Software. The game features three main modes: a cooperative campaign playable with up to four players or solo, multiplayer with 6v6 and 20v20 modes, and the round-based Zombies mode. Multiplayer features a perk system split into combat specialties, weapon prestige progression, and scorestreak rewards.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwv.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-11-14",
-      "release_ts": 1763078400,
-      "rating": 40.3,
-      "critic_rating": 65.5,
-      "total_rating": 52.9,
-      "total_rating_count": 79,
-      "time_to_beat_hours": {
-        "hastily": 9.0,
-        "normally": 9.0
-      },
-      "similar_ids": [
-        250616
-      ],
-      "steam_app_id": "3606480",
-      "steam_url": "https://store.steampowered.com/app/3606480",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
