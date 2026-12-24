@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:45:10.905485+00:00",
+  "updated_at": "2026-12-24T19:43:04.276904+00:00",
   "count": 299,
   "games": [
     {
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5612,
+      "total_rating_count": 5614,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4583,
+      "total_rating_count": 4584,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4178,
+      "total_rating_count": 4180,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4013,
+      "total_rating_count": 4015,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -346,7 +346,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.1,
-      "total_rating_count": 3715,
+      "total_rating_count": 3718,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -489,7 +489,7 @@
       "rating": 86.7,
       "critic_rating": 92.6,
       "total_rating": 89.7,
-      "total_rating_count": 3272,
+      "total_rating_count": 3273,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.8,
@@ -635,7 +635,7 @@
       "rating": 91.2,
       "critic_rating": 95.6,
       "total_rating": 93.4,
-      "total_rating_count": 2819,
+      "total_rating_count": 2820,
       "time_to_beat_hours": {
         "hastily": 17.5,
         "normally": 38.7,
@@ -682,7 +682,7 @@
       "rating": 87.6,
       "critic_rating": 91.2,
       "total_rating": 89.4,
-      "total_rating_count": 2752,
+      "total_rating_count": 2753,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 24.5,
@@ -777,7 +777,7 @@
       "rating": 85.6,
       "critic_rating": 89.4,
       "total_rating": 87.5,
-      "total_rating_count": 2625,
+      "total_rating_count": 2626,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 14.6,
@@ -824,7 +824,7 @@
       "rating": 89.1,
       "critic_rating": 91.8,
       "total_rating": 90.4,
-      "total_rating_count": 2619,
+      "total_rating_count": 2620,
       "time_to_beat_hours": {
         "normally": 25.4,
         "completely": 45.8
@@ -870,7 +870,7 @@
       "rating": 86.2,
       "critic_rating": 88.5,
       "total_rating": 87.3,
-      "total_rating_count": 2577,
+      "total_rating_count": 2578,
       "time_to_beat_hours": {
         "hastily": 16.1,
         "normally": 31.1,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2400,
+      "total_rating_count": 2404,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1958,
+      "total_rating_count": 1959,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1574,7 +1574,7 @@
       "rating": 85.2,
       "critic_rating": 90.8,
       "total_rating": 88.0,
-      "total_rating_count": 1878,
+      "total_rating_count": 1879,
       "time_to_beat_hours": {
         "hastily": 18.2,
         "normally": 37.3,
@@ -2230,11 +2230,11 @@
       "rating": 95.4,
       "critic_rating": 94.5,
       "total_rating": 95.0,
-      "total_rating_count": 1713,
+      "total_rating_count": 1714,
       "time_to_beat_hours": {
-        "hastily": 128.2,
-        "normally": 132.1,
-        "completely": 5649.6
+        "hastily": 125.8,
+        "normally": 131.7,
+        "completely": 5225.1
       },
       "similar_ids": [
         1887,
@@ -2244,6 +2244,54 @@
       "steam_app_id": "1086940",
       "steam_url": "https://store.steampowered.com/app/1086940",
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 7342,
+      "name": "Inside",
+      "slug": "inside",
+      "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2016-06-29",
+      "release_ts": 1467158400,
+      "rating": 85.7,
+      "critic_rating": 92.5,
+      "total_rating": 89.1,
+      "total_rating_count": 1699,
+      "time_to_beat_hours": {
+        "hastily": 2.2,
+        "normally": 3.5,
+        "completely": 4.9
+      },
+      "similar_ids": [
+        1331,
+        1910,
+        110248,
+        1334
+      ],
+      "steam_app_id": "304430",
+      "steam_url": "https://store.steampowered.com/app/304430",
+      "epic_url": "https://www.epicgames.com/store/p/inside",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2285,54 +2333,6 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 7342,
-      "name": "Inside",
-      "slug": "inside",
-      "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2016-06-29",
-      "release_ts": 1467158400,
-      "rating": 85.7,
-      "critic_rating": 92.5,
-      "total_rating": 89.1,
-      "total_rating_count": 1697,
-      "time_to_beat_hours": {
-        "hastily": 2.2,
-        "normally": 3.5,
-        "completely": 4.9
-      },
-      "similar_ids": [
-        1331,
-        1910,
-        110248,
-        1334
-      ],
-      "steam_app_id": "304430",
-      "steam_url": "https://store.steampowered.com/app/304430",
-      "epic_url": "https://www.epicgames.com/store/p/inside",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2415,7 +2415,7 @@
       "rating": 80.9,
       "critic_rating": 84.0,
       "total_rating": 82.5,
-      "total_rating_count": 1647,
+      "total_rating_count": 1648,
       "time_to_beat_hours": {
         "hastily": 2.6,
         "normally": 3.9,
@@ -2502,7 +2502,7 @@
       "rating": 89.8,
       "critic_rating": 85.7,
       "total_rating": 87.7,
-      "total_rating_count": 1623,
+      "total_rating_count": 1624,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 33.3,
@@ -2641,7 +2641,7 @@
       "total_rating_count": 1572,
       "time_to_beat_hours": {
         "hastily": 16.7,
-        "normally": 20.4,
+        "normally": 20.3,
         "completely": 30.0
       },
       "similar_ids": [
@@ -2725,7 +2725,7 @@
       "rating": 84.8,
       "critic_rating": 91.8,
       "total_rating": 88.3,
-      "total_rating_count": 1563,
+      "total_rating_count": 1564,
       "time_to_beat_hours": {
         "hastily": 20.2,
         "normally": 39.4,
@@ -2817,7 +2817,7 @@
       "rating": 90.2,
       "critic_rating": 93.7,
       "total_rating": 91.9,
-      "total_rating_count": 1513,
+      "total_rating_count": 1514,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 38.8,
@@ -3143,7 +3143,7 @@
       "rating": 81.2,
       "critic_rating": 87.0,
       "total_rating": 84.1,
-      "total_rating_count": 1388,
+      "total_rating_count": 1389,
       "time_to_beat_hours": {
         "hastily": 11.5,
         "normally": 21.3,
@@ -3327,7 +3327,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1339,
+      "total_rating_count": 1340,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3416,7 +3416,7 @@
       "total_rating": 77.0,
       "total_rating_count": 1288,
       "time_to_beat_hours": {
-        "normally": 16.1,
+        "normally": 15.7,
         "completely": 33.1
       },
       "similar_ids": [
@@ -4272,7 +4272,7 @@
       "total_rating": 85.7,
       "total_rating_count": 1184,
       "time_to_beat_hours": {
-        "hastily": 10.7,
+        "hastily": 10.6,
         "normally": 12.0,
         "completely": 22.0
       },
@@ -4360,7 +4360,7 @@
       "total_rating_count": 1156,
       "time_to_beat_hours": {
         "hastily": 8.0,
-        "normally": 11.1,
+        "normally": 11.0,
         "completely": 18.5
       },
       "similar_ids": [
@@ -4406,7 +4406,7 @@
       "rating": 84.0,
       "critic_rating": 85.2,
       "total_rating": 84.6,
-      "total_rating_count": 1151,
+      "total_rating_count": 1152,
       "time_to_beat_hours": {
         "hastily": 6.9,
         "normally": 10.9,
@@ -4453,7 +4453,7 @@
       "rating": 81.4,
       "critic_rating": 85.9,
       "total_rating": 83.6,
-      "total_rating_count": 1141,
+      "total_rating_count": 1142,
       "time_to_beat_hours": {
         "hastily": 35.5,
         "normally": 51.0,
@@ -4501,7 +4501,7 @@
       "rating": 80.9,
       "critic_rating": 87.0,
       "total_rating": 83.9,
-      "total_rating_count": 1131,
+      "total_rating_count": 1132,
       "time_to_beat_hours": {
         "hastily": 24.0,
         "normally": 14.3,
@@ -4923,7 +4923,7 @@
       "rating": 80.9,
       "critic_rating": 82.8,
       "total_rating": 81.9,
-      "total_rating_count": 1072,
+      "total_rating_count": 1073,
       "time_to_beat_hours": {
         "hastily": 11.3,
         "normally": 21.0,
@@ -5237,7 +5237,7 @@
       "rating": 84.5,
       "critic_rating": 84.7,
       "total_rating": 84.6,
-      "total_rating_count": 1039,
+      "total_rating_count": 1040,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 24.0,
@@ -5460,7 +5460,7 @@
       "rating": 81.0,
       "critic_rating": 88.4,
       "total_rating": 84.7,
-      "total_rating_count": 1008,
+      "total_rating_count": 1009,
       "time_to_beat_hours": {
         "hastily": 75.0,
         "normally": 74.9,
@@ -6314,6 +6314,46 @@
       "steam_checked_at": null
     },
     {
+      "id": 97,
+      "name": "Need for Speed: Underground 2",
+      "slug": "need-for-speed-underground-2",
+      "summary": "Need for Speed: Underground 2 is a street racing game and the first entry in the series to feature an open world environment. Set in the fictional city of Bayview, players drive freely between events while building their reputation through circuit, sprint, drift, drag, and Street X races, as well as outrun challenges and Underground Racing League tournaments. The game expands on its predecessor with broader vehicle customization options, a sponsorship system, and new race types. SUVs appear alongside the returning roster of tuner cars.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co209h.jpg",
+      "genres": [
+        "Racing"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2004-11-09",
+      "release_ts": 1099958400,
+      "rating": 83.2,
+      "critic_rating": 78.5,
+      "total_rating": 80.8,
+      "total_rating_count": 898,
+      "time_to_beat_hours": {
+        "normally": 16.0
+      },
+      "similar_ids": [
+        96,
+        98
+      ],
+      "steam_app_id": null,
+      "steam_url": null,
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 28552,
       "name": "Far Cry 5",
       "slug": "far-cry-5",
@@ -6341,46 +6381,6 @@
       "steam_app_id": "552520",
       "steam_url": "https://store.steampowered.com/app/552520",
       "epic_url": "https://www.epicgames.com/store/p/far-cry-5",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 97,
-      "name": "Need for Speed: Underground 2",
-      "slug": "need-for-speed-underground-2",
-      "summary": "Need for Speed: Underground 2 is a street racing game and the first entry in the series to feature an open world environment. Set in the fictional city of Bayview, players drive freely between events while building their reputation through circuit, sprint, drift, drag, and Street X races, as well as outrun challenges and Underground Racing League tournaments. The game expands on its predecessor with broader vehicle customization options, a sponsorship system, and new race types. SUVs appear alongside the returning roster of tuner cars.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co209h.jpg",
-      "genres": [
-        "Racing"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2004-11-09",
-      "release_ts": 1099958400,
-      "rating": 83.2,
-      "critic_rating": 78.5,
-      "total_rating": 80.8,
-      "total_rating_count": 897,
-      "time_to_beat_hours": {
-        "normally": 16.0
-      },
-      "similar_ids": [
-        96,
-        98
-      ],
-      "steam_app_id": null,
-      "steam_url": null,
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -6545,7 +6545,7 @@
       "rating": 74.4,
       "critic_rating": 72.2,
       "total_rating": 73.3,
-      "total_rating_count": 866,
+      "total_rating_count": 867,
       "time_to_beat_hours": {
         "normally": 18.5,
         "completely": 53.5
@@ -6770,13 +6770,12 @@
       "rating": 83.0,
       "critic_rating": 76.5,
       "total_rating": 79.7,
-      "total_rating_count": 851,
+      "total_rating_count": 852,
       "time_to_beat_hours": {
         "normally": 13.0
       },
       "similar_ids": [
-        97,
-        98
+        97
       ],
       "steam_app_id": null,
       "steam_url": null,
@@ -6859,7 +6858,7 @@
       "rating": 75.2,
       "critic_rating": 71.1,
       "total_rating": 73.1,
-      "total_rating_count": 849,
+      "total_rating_count": 850,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 21.2,
@@ -7040,7 +7039,7 @@
       "rating": 80.3,
       "critic_rating": 80.9,
       "total_rating": 80.6,
-      "total_rating_count": 839,
+      "total_rating_count": 840,
       "time_to_beat_hours": {
         "hastily": 8.9,
         "normally": 12.7,
@@ -7084,7 +7083,7 @@
       "rating": 86.6,
       "critic_rating": 85.8,
       "total_rating": 86.2,
-      "total_rating_count": 835,
+      "total_rating_count": 836,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 35.7,
@@ -8204,7 +8203,7 @@
       "rating": 77.5,
       "critic_rating": 80.0,
       "total_rating": 78.8,
-      "total_rating_count": 720,
+      "total_rating_count": 721,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 23.3,
@@ -8248,7 +8247,7 @@
       "rating": 80.5,
       "critic_rating": 75.8,
       "total_rating": 78.2,
-      "total_rating_count": 720,
+      "total_rating_count": 721,
       "time_to_beat_hours": {
         "hastily": 15.5,
         "normally": 28.8,
@@ -9693,7 +9692,7 @@
       "rating": 88.5,
       "critic_rating": 88.0,
       "total_rating": 88.3,
-      "total_rating_count": 265,
+      "total_rating_count": 266,
       "time_to_beat_hours": {
         "hastily": 26.0,
         "normally": 43.8,
@@ -9822,7 +9821,7 @@
       "rating": 88.8,
       "critic_rating": null,
       "total_rating": 88.8,
-      "total_rating_count": 242,
+      "total_rating_count": 244,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -10776,6 +10775,47 @@
       "steam_checked_at": 1797968868
     },
     {
+      "id": 252476,
+      "name": "Prince of Persia: The Lost Crown",
+      "slug": "prince-of-persia-the-lost-crown",
+      "summary": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate. Play as Sargon and evolve from sword-wielding prodigy to extraordinary legend as you master acrobatic combat and unlock new Time Powers and unique super abilities.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2024-01-18",
+      "release_ts": 1705536000,
+      "rating": 83.9,
+      "critic_rating": 87.4,
+      "total_rating": 85.7,
+      "total_rating_count": 149,
+      "time_to_beat_hours": {
+        "hastily": 10.0,
+        "normally": 29.4,
+        "completely": 23.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2751000",
+      "steam_url": "https://store.steampowered.com/app/2751000",
+      "epic_url": "https://store.epicgames.com/en-US/p/prince-of-persia-the-lost-crown",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
+      "summary_zh": "進入風格獨具又驚險的動作冒險平台遊戲，故事背景為波斯的神話世界。在這裡，時間和空間盡在你的掌控之中。扮演薩爾貢，掌握靈活戰鬥風格並解鎖新的時間能力和獨特技巧，從手持雙劍的勇猛青年一步步成為非凡的傳奇人物！",
+      "name_zh": "《波斯王子：失落王冠》",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968872
+    },
+    {
       "id": 252647,
       "name": "Persona 3 Reload",
       "slug": "persona-3-reload",
@@ -10818,47 +10858,6 @@
       "steam_checked_at": 1797956612
     },
     {
-      "id": 252476,
-      "name": "Prince of Persia: The Lost Crown",
-      "slug": "prince-of-persia-the-lost-crown",
-      "summary": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate. Play as Sargon and evolve from sword-wielding prodigy to extraordinary legend as you master acrobatic combat and unlock new Time Powers and unique super abilities.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
-      "genres": [
-        "Platform",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2024-01-18",
-      "release_ts": 1705536000,
-      "rating": 83.9,
-      "critic_rating": 87.4,
-      "total_rating": 85.7,
-      "total_rating_count": 148,
-      "time_to_beat_hours": {
-        "hastily": 10.0,
-        "normally": 29.4,
-        "completely": 23.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2751000",
-      "steam_url": "https://store.steampowered.com/app/2751000",
-      "epic_url": "https://store.epicgames.com/en-US/p/prince-of-persia-the-lost-crown",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
-      "summary_zh": "進入風格獨具又驚險的動作冒險平台遊戲，故事背景為波斯的神話世界。在這裡，時間和空間盡在你的掌控之中。扮演薩爾貢，掌握靈活戰鬥風格並解鎖新的時間能力和獨特技巧，從手持雙劍的勇猛青年一步步成為非凡的傳奇人物！",
-      "name_zh": "《波斯王子：失落王冠》",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968872
-    },
-    {
       "id": 314276,
       "name": "Mafia: The Old Country",
       "slug": "mafia-the-old-country",
@@ -10876,7 +10875,7 @@
       "rating": 76.4,
       "critic_rating": 77.8,
       "total_rating": 77.1,
-      "total_rating_count": 143,
+      "total_rating_count": 144,
       "time_to_beat_hours": {
         "hastily": 11.6,
         "normally": 12.8,
@@ -11646,17 +11645,17 @@
       "steam_app_id": "2457220",
       "steam_url": "https://store.steampowered.com/app/2457220",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/header.jpg?t=1771352530",
+      "summary_zh": "Avowed 是一款由 Obsidian Entertainment 推出的第一人稱奇幻 RPG。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141347
     },
     {
       "id": 267306,
@@ -11689,17 +11688,17 @@
       "steam_app_id": "2623190",
       "steam_url": "https://store.steampowered.com/app/2623190",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/a7cee9165bb1bfc092c390c5cff215ce0e381dfc/header.jpg?t=1786648304",
+      "summary_zh": "在《The Elder Scrolls IV: Oblivion™》重製版中，透過令人驚豔的全新視覺效果和改良過後的遊戲玩法，以前所未見的方式探索賽瑞迪爾。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141351
     },
     {
       "id": 182278,
@@ -11724,17 +11723,17 @@
       "steam_app_id": "1818750",
       "steam_url": "https://store.steampowered.com/app/1818750",
       "epic_url": "https://www.epicgames.com/store/p/multiversus",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818750/header.jpg?t=1748620122",
+      "summary_zh": "《MultiVersus》是一款基於平台對戰的免費遊戲，透過近乎無限的可能性，將 WB 的經典明星聚在一起。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141355
     },
     {
       "id": 194821,
@@ -11769,17 +11768,17 @@
       "steam_app_id": "1809540",
       "steam_url": "https://store.steampowered.com/app/1809540",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830",
+      "summary_zh": "《九日》是一款結合道教科幻與上古神話的 2D 平台動作冒險遊戲。強調格擋機制和節奏明快的戰鬥、配合獨特的道龐克背景，刻畫出別具特色的手繪世界。面對統御新崑崙的九位太陽，玩家扮演羿，隻身踏上一條復仇血路。",
+      "name_zh": "九日",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141359
     },
     {
       "id": 171233,
@@ -11817,17 +11816,17 @@
       "steam_app_id": "1671210",
       "steam_url": "https://store.steampowered.com/app/1671210",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
+      "has_demo": true,
+      "demo_appid": "1690940",
+      "demo_url": "https://store.steampowered.com/app/1690940/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/7ccda5b1631d2e60cc756a3271e845dbb9168821/header.jpg?t=1782314340",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141363
     },
     {
       "id": 314265,
@@ -11859,17 +11858,17 @@
       "steam_app_id": "2129530",
       "steam_url": "https://store.steampowered.com/app/2129530",
       "epic_url": "https://store.epicgames.com/en-US/p/reanimal",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "has_demo": true,
+      "demo_appid": "4019420",
+      "demo_url": "https://store.steampowered.com/app/4019420/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1797617935",
+      "summary_zh": "《Little Nightmares™ I & II》原班創作人馬回來了，這次要帶你踏上更黑暗、更恐怖的旅程。在這款恐怖探險遊戲中，一對兄妹為了解救失蹤的好友而穿越地獄，逃離他們過去稱之為家園的島嶼。",
+      "name_zh": "生灵重塑",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141367
     },
     {
       "id": 204538,
@@ -11902,17 +11901,17 @@
       "steam_app_id": "2139460",
       "steam_url": "https://store.steampowered.com/app/2139460",
       "epic_url": "https://store.epicgames.com/en-US/p/once-human-b5c576",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/93033ad793fb6edf344a947d01cc886201fb3b15/header.jpg?t=1797820936",
+      "summary_zh": "《Once Human》是一款怪奇世界生存遊戲，遊戲發生在一個怪誕的末日世界中，你需要和好友並肩為了生存資源而戰，建造你們的家園領地，並一起戰勝恐怖的未知，揭露世界淪陷的真相。曾經，你是人類中的一份子。現在，你仍是嗎？",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141371
     },
     {
       "id": 308698,
@@ -11942,17 +11941,17 @@
       "steam_app_id": "2669320",
       "steam_url": "https://store.steampowered.com/app/2669320",
       "epic_url": "https://store.epicgames.com/en-US/p/ea-sports-fc-25",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669320/ec3fb7747fd8080ef53d7686e0d98c5abe1f51f1/header.jpg?t=1788548615",
+      "summary_zh": "《EA SPORTS FC™ 25》為球會提供更多贏球方式。使用全新 5v5 Rush 在您最愛的模式中與好友組隊，並透過 FC IQ 提供比以往更多的戰術控制，帶領您的球會取得勝利。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141374
     },
     {
       "id": 115060,
@@ -11984,17 +11983,17 @@
       "steam_app_id": "2054970",
       "steam_url": "https://store.steampowered.com/app/2054970",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "has_demo": true,
+      "demo_appid": "2674810",
+      "demo_url": "https://store.steampowered.com/app/2674810/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
+      "summary_zh": "能夠響應玩家想像且豐富多彩的動作，以及即使是單人遊玩也能享受「與他人一起冒險的樂趣」的遊戲體驗。 借助最新的畫面、物理計算及AI人工智能，精心編織而成的王道幻想世界。這個世界充滿着驚喜和現實感。 與旅伴隨從一起，讓我們踏入一場獨一無二的冒險吧。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141378
     },
     {
       "id": 113360,
@@ -12069,17 +12068,17 @@
       "steam_app_id": "1373960",
       "steam_url": "https://store.steampowered.com/app/1373960",
       "epic_url": "https://store.epicgames.com/en-US/p/indika-296db0",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400",
+      "summary_zh": "《印蒂卡》是一款第三人稱劇情驅動遊戲，故事的舞台設定在十九世紀末，宗教願景與殘酷現實相互衝突的異次元俄羅斯。遊戲講述了一位年輕修女與她不尋常的旅伴——撒旦，一同踏上自我發現之旅的故事。",
+      "name_zh": "印蒂卡",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798141382
     },
     {
       "id": 159029,
@@ -12379,7 +12378,7 @@
       "rating": 74.6,
       "critic_rating": 90.0,
       "total_rating": 82.3,
-      "total_rating_count": 87,
+      "total_rating_count": 88,
       "time_to_beat_hours": {
         "normally": 200.0
       },
@@ -13080,7 +13079,7 @@
       "rating": 72.6,
       "critic_rating": null,
       "total_rating": 72.6,
-      "total_rating_count": 72,
+      "total_rating_count": 73,
       "time_to_beat_hours": {
         "hastily": 1018.5,
         "normally": 33.3,
