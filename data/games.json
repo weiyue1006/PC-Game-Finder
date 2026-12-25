@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:43:04.276904+00:00",
+  "updated_at": "2026-12-25T19:41:18.450164+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6131,
+      "total_rating_count": 6133,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4419,
+      "total_rating_count": 4421,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4096,
+      "total_rating_count": 4097,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 4.0,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4015,
+      "total_rating_count": 4017,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -345,8 +345,8 @@
       "release_ts": 1524182400,
       "rating": 91.9,
       "critic_rating": 96.2,
-      "total_rating": 94.1,
-      "total_rating_count": 3718,
+      "total_rating": 94.0,
+      "total_rating_count": 3720,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -439,7 +439,7 @@
       "rating": 86.7,
       "critic_rating": 90.2,
       "total_rating": 88.5,
-      "total_rating_count": 3277,
+      "total_rating_count": 3278,
       "time_to_beat_hours": {
         "hastily": 20.4,
         "normally": 24.6,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2404,
+      "total_rating_count": 2405,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1387,7 +1387,7 @@
       "rating": 84.9,
       "critic_rating": 84.8,
       "total_rating": 84.8,
-      "total_rating_count": 1948,
+      "total_rating_count": 1949,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 16.1,
@@ -1484,7 +1484,7 @@
       "rating": 83.0,
       "critic_rating": 78.8,
       "total_rating": 80.9,
-      "total_rating_count": 1924,
+      "total_rating_count": 1925,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 15.6,
@@ -1622,7 +1622,7 @@
       "rating": 84.3,
       "critic_rating": 87.9,
       "total_rating": 86.1,
-      "total_rating_count": 1877,
+      "total_rating_count": 1878,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1715,7 +1715,7 @@
       "rating": 83.3,
       "critic_rating": 84.6,
       "total_rating": 83.9,
-      "total_rating_count": 1846,
+      "total_rating_count": 1847,
       "time_to_beat_hours": {
         "hastily": 24.1,
         "normally": 36.0,
@@ -1765,7 +1765,7 @@
       "rating": 89.3,
       "critic_rating": 93.5,
       "total_rating": 91.4,
-      "total_rating_count": 1826,
+      "total_rating_count": 1827,
       "time_to_beat_hours": {
         "hastily": 38.7,
         "normally": 68.6,
@@ -1947,7 +1947,7 @@
       "rating": 79.5,
       "critic_rating": 84.7,
       "total_rating": 82.1,
-      "total_rating_count": 1784,
+      "total_rating_count": 1785,
       "time_to_beat_hours": {
         "hastily": 16.6,
         "normally": 75.3,
@@ -2042,7 +2042,7 @@
       "rating": 86.3,
       "critic_rating": 90.2,
       "total_rating": 88.2,
-      "total_rating_count": 1777,
+      "total_rating_count": 1778,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 59.4,
@@ -2092,7 +2092,7 @@
       "rating": 85.9,
       "critic_rating": 84.4,
       "total_rating": 85.1,
-      "total_rating_count": 1770,
+      "total_rating_count": 1771,
       "time_to_beat_hours": {
         "hastily": 10.3,
         "normally": 13.3,
@@ -2180,10 +2180,10 @@
       ],
       "release_date": "2020-12-10",
       "release_ts": 1607558400,
-      "rating": 83.5,
+      "rating": 83.4,
       "critic_rating": 75.2,
-      "total_rating": 79.4,
-      "total_rating_count": 1715,
+      "total_rating": 79.3,
+      "total_rating_count": 1718,
       "time_to_beat_hours": {
         "hastily": 32.8,
         "normally": 72.7,
@@ -2230,7 +2230,7 @@
       "rating": 95.4,
       "critic_rating": 94.5,
       "total_rating": 95.0,
-      "total_rating_count": 1714,
+      "total_rating_count": 1716,
       "time_to_beat_hours": {
         "hastily": 125.8,
         "normally": 131.7,
@@ -2277,7 +2277,7 @@
       "rating": 85.7,
       "critic_rating": 92.5,
       "total_rating": 89.1,
-      "total_rating_count": 1699,
+      "total_rating_count": 1700,
       "time_to_beat_hours": {
         "hastily": 2.2,
         "normally": 3.5,
@@ -2502,7 +2502,7 @@
       "rating": 89.8,
       "critic_rating": 85.7,
       "total_rating": 87.7,
-      "total_rating_count": 1624,
+      "total_rating_count": 1625,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 33.3,
@@ -2638,7 +2638,7 @@
       "rating": 86.2,
       "critic_rating": 62.7,
       "total_rating": 74.4,
-      "total_rating_count": 1572,
+      "total_rating_count": 1573,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 20.3,
@@ -2893,6 +2893,49 @@
       "steam_checked_at": null
     },
     {
+      "id": 19686,
+      "name": "Resident Evil 2",
+      "slug": "resident-evil-2--1",
+      "summary": "Resident Evil 2 is a remake of 1998's Resident Evil 2. The game was not developed with the intent of improving the original, but rather a reimagining of the original story with redesigned maps, characters and story elements. Gameplay mechanics are more similar to Resident Evil 7: Biohazard though with the use of an over-the-shoulder camera.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ir3.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2019-01-25",
+      "release_ts": 1548374400,
+      "rating": 87.3,
+      "critic_rating": 92.8,
+      "total_rating": 90.1,
+      "total_rating_count": 1476,
+      "time_to_beat_hours": {
+        "hastily": 6.5,
+        "normally": 12.9,
+        "completely": 30.0
+      },
+      "similar_ids": [
+        37016
+      ],
+      "steam_app_id": "883710",
+      "steam_url": "https://store.steampowered.com/app/883710",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 247,
       "name": "Half-Life 2: Episode Two",
       "slug": "half-life-2-episode-two",
@@ -2928,49 +2971,6 @@
       ],
       "steam_app_id": "420",
       "steam_url": "https://store.steampowered.com/app/420",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 19686,
-      "name": "Resident Evil 2",
-      "slug": "resident-evil-2--1",
-      "summary": "Resident Evil 2 is a remake of 1998's Resident Evil 2. The game was not developed with the intent of improving the original, but rather a reimagining of the original story with redesigned maps, characters and story elements. Gameplay mechanics are more similar to Resident Evil 7: Biohazard though with the use of an over-the-shoulder camera.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ir3.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2019-01-25",
-      "release_ts": 1548374400,
-      "rating": 87.3,
-      "critic_rating": 92.8,
-      "total_rating": 90.1,
-      "total_rating_count": 1475,
-      "time_to_beat_hours": {
-        "hastily": 6.5,
-        "normally": 12.9,
-        "completely": 30.0
-      },
-      "similar_ids": [
-        37016
-      ],
-      "steam_app_id": "883710",
-      "steam_url": "https://store.steampowered.com/app/883710",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -3143,7 +3143,7 @@
       "rating": 81.2,
       "critic_rating": 87.0,
       "total_rating": 84.1,
-      "total_rating_count": 1389,
+      "total_rating_count": 1390,
       "time_to_beat_hours": {
         "hastily": 11.5,
         "normally": 21.3,
@@ -3685,7 +3685,7 @@
       "rating": 92.6,
       "critic_rating": 89.1,
       "total_rating": 90.9,
-      "total_rating_count": 1246,
+      "total_rating_count": 1247,
       "time_to_beat_hours": {
         "hastily": 19.0,
         "normally": 33.1,
@@ -3907,7 +3907,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1221,
+      "total_rating_count": 1222,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -4406,7 +4406,7 @@
       "rating": 84.0,
       "critic_rating": 85.2,
       "total_rating": 84.6,
-      "total_rating_count": 1152,
+      "total_rating_count": 1153,
       "time_to_beat_hours": {
         "hastily": 6.9,
         "normally": 10.9,
@@ -4550,7 +4550,7 @@
       "rating": 84.0,
       "critic_rating": 84.3,
       "total_rating": 84.1,
-      "total_rating_count": 1122,
+      "total_rating_count": 1125,
       "time_to_beat_hours": {
         "hastily": 6.7,
         "normally": 7.9,
@@ -5598,7 +5598,7 @@
       "rating": 83.2,
       "critic_rating": 83.4,
       "total_rating": 83.3,
-      "total_rating_count": 998,
+      "total_rating_count": 999,
       "time_to_beat_hours": {
         "hastily": 13.5,
         "normally": 21.3,
@@ -5644,7 +5644,7 @@
       "rating": 77.1,
       "critic_rating": 72.5,
       "total_rating": 74.8,
-      "total_rating_count": 985,
+      "total_rating_count": 986,
       "time_to_beat_hours": {
         "hastily": 3.3,
         "normally": 5.9,
@@ -5872,7 +5872,7 @@
       "rating": 85.9,
       "critic_rating": 84.4,
       "total_rating": 85.2,
-      "total_rating_count": 936,
+      "total_rating_count": 938,
       "time_to_beat_hours": {
         "hastily": 36.4,
         "normally": 62.1,
@@ -6101,7 +6101,7 @@
       "rating": 89.2,
       "critic_rating": null,
       "total_rating": 89.2,
-      "total_rating_count": 916,
+      "total_rating_count": 917,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 46.7,
@@ -6680,7 +6680,7 @@
       "rating": 79.7,
       "critic_rating": 81.1,
       "total_rating": 80.4,
-      "total_rating_count": 861,
+      "total_rating_count": 862,
       "time_to_beat_hours": {
         "hastily": 8.5,
         "normally": 10.1,
@@ -7402,7 +7402,7 @@
       "rating": 78.9,
       "critic_rating": 90.5,
       "total_rating": 84.7,
-      "total_rating_count": 788,
+      "total_rating_count": 790,
       "time_to_beat_hours": {
         "hastily": 357.0,
         "normally": 1506.6,
@@ -7945,7 +7945,7 @@
       "rating": 81.8,
       "critic_rating": 82.4,
       "total_rating": 82.1,
-      "total_rating_count": 743,
+      "total_rating_count": 744,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 6.2,
@@ -8295,7 +8295,7 @@
       "rating": 90.1,
       "critic_rating": 94.5,
       "total_rating": 92.3,
-      "total_rating_count": 719,
+      "total_rating_count": 720,
       "time_to_beat_hours": {
         "hastily": 13.0,
         "normally": 20.2,
@@ -8366,6 +8366,50 @@
       "steam_checked_at": null
     },
     {
+      "id": 986,
+      "name": "Halo 2",
+      "slug": "halo-2",
+      "summary": "Halo 2 is a first-person shooter developed by Bungie and the sequel to Halo: Combat Evolved. The campaign alternates between two playable characters: the human supersoldier Master Chief and the Covenant warrior known as the Arbiter. The game introduced online multiplayer via Xbox Live with an automated matchmaking system, dual-wielding of certain weapons, and vehicle hijacking. It supports both cooperative campaign and competitive multiplayer modes, and was the best-selling game on the original Xbox.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x77.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2004-11-09",
+      "release_ts": 1099958400,
+      "rating": 83.9,
+      "critic_rating": 80.7,
+      "total_rating": 82.3,
+      "total_rating_count": 706,
+      "time_to_beat_hours": {
+        "hastily": 9.4,
+        "normally": 10.8,
+        "completely": 17.5
+      },
+      "similar_ids": [
+        987,
+        990,
+        559,
+        740
+      ],
+      "steam_app_id": null,
+      "steam_url": null,
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 37016,
       "name": "Metro Exodus",
       "slug": "metro-exodus",
@@ -8397,50 +8441,6 @@
       "steam_app_id": "412020",
       "steam_url": "https://store.steampowered.com/app/412020",
       "epic_url": "https://store.epicgames.com/en-US/p/metro-exodus",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 986,
-      "name": "Halo 2",
-      "slug": "halo-2",
-      "summary": "Halo 2 is a first-person shooter developed by Bungie and the sequel to Halo: Combat Evolved. The campaign alternates between two playable characters: the human supersoldier Master Chief and the Covenant warrior known as the Arbiter. The game introduced online multiplayer via Xbox Live with an automated matchmaking system, dual-wielding of certain weapons, and vehicle hijacking. It supports both cooperative campaign and competitive multiplayer modes, and was the best-selling game on the original Xbox.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x77.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2004-11-09",
-      "release_ts": 1099958400,
-      "rating": 83.9,
-      "critic_rating": 80.7,
-      "total_rating": 82.3,
-      "total_rating_count": 705,
-      "time_to_beat_hours": {
-        "hastily": 9.4,
-        "normally": 10.8,
-        "completely": 17.5
-      },
-      "similar_ids": [
-        987,
-        990,
-        559,
-        740
-      ],
-      "steam_app_id": null,
-      "steam_url": null,
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8869,7 +8869,7 @@
       "rating": 71.7,
       "critic_rating": 73.8,
       "total_rating": 72.8,
-      "total_rating_count": 683,
+      "total_rating_count": 684,
       "time_to_beat_hours": {
         "hastily": 31.0,
         "normally": 77.0,
@@ -9481,7 +9481,7 @@
       "rating": 90.5,
       "critic_rating": 86.6,
       "total_rating": 88.6,
-      "total_rating_count": 309,
+      "total_rating_count": 310,
       "time_to_beat_hours": {
         "hastily": 10.7,
         "normally": 18.4,
@@ -9607,7 +9607,7 @@
       "rating": 93.3,
       "critic_rating": 93.0,
       "total_rating": 93.2,
-      "total_rating_count": 299,
+      "total_rating_count": 300,
       "time_to_beat_hours": {
         "hastily": 41.7,
         "normally": 90.9,
@@ -9645,10 +9645,10 @@
       ],
       "release_date": "2025-10-30",
       "release_ts": 1761782400,
-      "rating": 81.8,
+      "rating": 81.7,
       "critic_rating": 89.2,
       "total_rating": 85.5,
-      "total_rating_count": 282,
+      "total_rating_count": 283,
       "time_to_beat_hours": {
         "normally": 100.0,
         "completely": 100.0
@@ -9735,7 +9735,7 @@
       "rating": 88.5,
       "critic_rating": 91.0,
       "total_rating": 89.8,
-      "total_rating_count": 258,
+      "total_rating_count": 259,
       "time_to_beat_hours": {
         "hastily": 14.2,
         "normally": 15.5,
@@ -9819,9 +9819,9 @@
       "release_date": "2026-12-11",
       "release_ts": 1796947200,
       "rating": 88.8,
-      "critic_rating": null,
-      "total_rating": 88.8,
-      "total_rating_count": 244,
+      "critic_rating": 95.0,
+      "total_rating": 91.9,
+      "total_rating_count": 246,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -10580,10 +10580,10 @@
       "rating": 87.1,
       "critic_rating": 87.5,
       "total_rating": 87.3,
-      "total_rating_count": 159,
+      "total_rating_count": 160,
       "time_to_beat_hours": {
         "hastily": 9.8,
-        "normally": 14.0,
+        "normally": 13.9,
         "completely": 24.0
       },
       "similar_ids": [
@@ -11111,6 +11111,46 @@
       "steam_checked_at": 1797968902
     },
     {
+      "id": 264410,
+      "name": "Mouthwashing",
+      "slug": "mouthwashing",
+      "summary": "The five crew members of The Tulpar are stranded in the empty reaches of space, shrouded in perpetual sunset. God is not watching.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co70oi.jpg",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-09-26",
+      "release_ts": 1727308800,
+      "rating": 81.8,
+      "critic_rating": 88.5,
+      "total_rating": 85.2,
+      "total_rating_count": 130,
+      "time_to_beat_hours": {
+        "hastily": 2.0,
+        "normally": 3.5,
+        "completely": 4.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2475490",
+      "steam_url": "https://store.steampowered.com/app/2475490",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg?t=1794832023",
+      "summary_zh": "拓帕號的五名船員受困於茫茫宇宙中。永恆日落壟罩，老天卻別過目光。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968912
+    },
+    {
       "id": 191435,
       "name": "Animal Well",
       "slug": "animal-well",
@@ -11153,46 +11193,6 @@
       "steam_checked_at": 1797968907
     },
     {
-      "id": 264410,
-      "name": "Mouthwashing",
-      "slug": "mouthwashing",
-      "summary": "The five crew members of The Tulpar are stranded in the empty reaches of space, shrouded in perpetual sunset. God is not watching.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co70oi.jpg",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-09-26",
-      "release_ts": 1727308800,
-      "rating": 81.8,
-      "critic_rating": 88.5,
-      "total_rating": 85.2,
-      "total_rating_count": 129,
-      "time_to_beat_hours": {
-        "hastily": 2.0,
-        "normally": 3.5,
-        "completely": 4.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2475490",
-      "steam_url": "https://store.steampowered.com/app/2475490",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg?t=1794832023",
-      "summary_zh": "拓帕號的五名船員受困於茫茫宇宙中。永恆日落壟罩，老天卻別過目光。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968912
-    },
-    {
       "id": 228530,
       "name": "Death Stranding 2: On the Beach",
       "slug": "death-stranding-2-on-the-beach",
@@ -11210,7 +11210,7 @@
       "rating": 89.5,
       "critic_rating": 92.2,
       "total_rating": 90.8,
-      "total_rating_count": 126,
+      "total_rating_count": 127,
       "time_to_beat_hours": {
         "hastily": 35.0,
         "normally": 67.8,
@@ -12143,17 +12143,17 @@
       "steam_app_id": "4704690",
       "steam_url": "https://store.steampowered.com/app/4704690",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227641
     },
     {
       "id": 204634,
@@ -12186,17 +12186,17 @@
       "steam_app_id": "1601570",
       "steam_url": "https://store.steampowered.com/app/1601570",
       "epic_url": "https://store.epicgames.com/en-US/p/the-alters-5df5b6",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1797521986",
+      "summary_zh": "體驗這款斬獲殊榮的劇情向科幻生存遊戲，幫助遇難太空探險隊的倖存者揚·道爾斯基創造不同的分身，帶領一支非比尋常的團隊，逃離這顆危機四伏的星球，擺脫內心的掙扎。",
+      "name_zh": "多重人生",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227645
     },
     {
       "id": 148228,
@@ -12224,17 +12224,17 @@
       "steam_app_id": "1604030",
       "steam_url": "https://store.steampowered.com/app/1604030",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/be49834ab147ad22ba17005fb847c93917d18b97/header.jpg?t=1793181016",
+      "summary_zh": "作為一隻吸血鬼醒來，在附近的定居點狩獵鮮血以此恢復力量。避開致命陽光的炙烤。建設您的城堡，在這個充滿謎團、不斷變化的開放世界裡蓬勃發展。線上尋覓友軍，征服生者的土地。",
+      "name_zh": "夜族崛起",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227649
     },
     {
       "id": 308535,
@@ -12265,17 +12265,17 @@
       "steam_app_id": "4508340",
       "steam_url": "https://store.steampowered.com/app/4508340",
       "epic_url": "https://store.epicgames.com/en-US/p/nte-neverness-to-everness-965a32",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/92b1b9af4c5ba33780e233f48884db2461901725/header_tchinese.jpg?t=1797979779",
+      "summary_zh": "《異環》是 Hotta Studio 自主研發的跨端超自然都市開放世界 RPG。故事將從海特洛市啟篇，身為首位「無證上崗」的「異象獵人」，你將與個性迥異、能力非凡的夥伴們一同探索各座城市的大小謎團。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227653
     },
     {
       "id": 95118,
@@ -12309,17 +12309,17 @@
       "steam_app_id": "899770",
       "steam_url": "https://store.steampowered.com/app/899770",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/899770/3640a35d7cb9775cde6d9bfe23f1b1d8bab6fe17/header_alt_assets_2.jpg?t=1792426633",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227657
     },
     {
       "id": 279634,
@@ -12348,17 +12348,17 @@
       "steam_app_id": "1790600",
       "steam_url": "https://store.steampowered.com/app/1790600",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg?t=1785726916",
+      "summary_zh": "「七龍珠 電光炸裂！ZERO」堂堂登場！本作超越「七龍珠Z 電光炸裂！」（即過去「七龍珠Z Sparking!」）到達新的境界。讓你擁有毀滅性的力量，成為七龍珠史上最強的戰士！",
+      "name_zh": "七龍珠 電光炸裂！ZERO",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227661
     },
     {
       "id": 248643,
@@ -12389,17 +12389,17 @@
       "steam_app_id": "1203620",
       "steam_url": "https://store.steampowered.com/app/1203620",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "summary_zh": "《霧鎖王國》是一款單人及合作生存動作 RPG，你的自由與創意永遠是第一優先。征服吞噬餘火之谷的腐化迷霧「霧幕」：探索一個手工打造、充滿秘密的世界，隨心所欲塑造你的英雄，並在完全可改造的大地上，隨處建造任何東西。",
+      "name_zh": "霧鎖王國 (Enshrouded)",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227665
     },
     {
       "id": 274920,
@@ -12429,17 +12429,17 @@
       "steam_app_id": "2670630",
       "steam_url": "https://store.steampowered.com/app/2670630",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2670630/267eef055b0e5d45cb1c874f816a31dded4bb88e/header.jpg?t=1787758631",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227669
     },
     {
       "id": 228539,
@@ -12469,17 +12469,17 @@
       "steam_app_id": "1493640",
       "steam_url": "https://store.steampowered.com/app/1493640",
       "epic_url": "https://store.epicgames.com/en-US/p/banishers-ghosts-of-new-eden-f9e3f2",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "has_demo": true,
+      "demo_appid": "2856140",
+      "demo_url": "https://store.steampowered.com/app/2856140/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+      "summary_zh": "在此以劇情主導的動作 RPG 遊戲，您可扮演兩位精彩的人物，執行獵鬼任務，過程中所作的決定會引發戲劇性的後果。在實現對生者許下的諾言，以及救回逝去的夥伴這兩者之間，為了愛，您願意付出多少？",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227672
     },
     {
       "id": 217592,
@@ -12512,17 +12512,17 @@
       "steam_app_id": "1458140",
       "steam_url": "https://store.steampowered.com/app/1458140",
       "epic_url": "https://store.epicgames.com/en-US/p/pacific-drive",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/3a5fa1e845c13b48f9e2ed042f4538ac62bd16ed/header.jpg?t=1792430302",
+      "summary_zh": "在這個迴圈式的駕駛生存冒險中，你的愛車就是你的唯一希望，和它一起勇敢面對奧林匹克禁區的超自然危險吧！搜刮資源並安裝到你的愛車上，拚命狂飆地活下去吧。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798227676
     },
     {
       "id": 279661,
@@ -12646,6 +12646,47 @@
       "steam_checked_at": null
     },
     {
+      "id": 252826,
+      "name": "South of Midnight",
+      "slug": "south-of-midnight",
+      "summary": "South of Midnight is a new action-adventure from Compulsion Games. Explore the mythos and confront mysterious creatures of the Deep South in this modern folktale while learning to weave an ancient power to surmount obstacles and face the pain haunting your hometown.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bot.jpg",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-04-08",
+      "release_ts": 1744070400,
+      "rating": 76.6,
+      "critic_rating": 85.8,
+      "total_rating": 81.2,
+      "total_rating_count": 81,
+      "time_to_beat_hours": {
+        "normally": 11.2,
+        "completely": 19.0
+      },
+      "similar_ids": [
+        135994
+      ],
+      "steam_app_id": "1934570",
+      "steam_url": "https://store.steampowered.com/app/1934570",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 348220,
       "name": "Call of Duty: Black Ops 7",
       "slug": "call-of-duty-black-ops-7",
@@ -12672,47 +12713,6 @@
       ],
       "steam_app_id": "3606480",
       "steam_url": "https://store.steampowered.com/app/3606480",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 252826,
-      "name": "South of Midnight",
-      "slug": "south-of-midnight",
-      "summary": "South of Midnight is a new action-adventure from Compulsion Games. Explore the mythos and confront mysterious creatures of the Deep South in this modern folktale while learning to weave an ancient power to surmount obstacles and face the pain haunting your hometown.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bot.jpg",
-      "genres": [
-        "Platform",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-04-08",
-      "release_ts": 1744070400,
-      "rating": 76.6,
-      "critic_rating": 85.8,
-      "total_rating": 81.2,
-      "total_rating_count": 80,
-      "time_to_beat_hours": {
-        "normally": 11.2,
-        "completely": 19.0
-      },
-      "similar_ids": [
-        135994
-      ],
-      "steam_app_id": "1934570",
-      "steam_url": "https://store.steampowered.com/app/1934570",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -12855,6 +12855,43 @@
       "steam_checked_at": null
     },
     {
+      "id": 284721,
+      "name": "Until Dawn",
+      "slug": "until-dawn--1",
+      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-10-04",
+      "release_ts": 1728000000,
+      "rating": 80.8,
+      "critic_rating": 78.0,
+      "total_rating": 79.4,
+      "total_rating_count": 75,
+      "time_to_beat_hours": {
+        "completely": 11.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2172010",
+      "steam_url": "https://store.steampowered.com/app/2172010",
+      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 265111,
       "name": "Chained Together",
       "slug": "chained-together",
@@ -12967,43 +13004,6 @@
       "steam_app_id": "1392860",
       "steam_url": "https://store.steampowered.com/app/1392860",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 284721,
-      "name": "Until Dawn",
-      "slug": "until-dawn--1",
-      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-10-04",
-      "release_ts": 1728000000,
-      "rating": 80.8,
-      "critic_rating": 78.0,
-      "total_rating": 79.4,
-      "total_rating_count": 74,
-      "time_to_beat_hours": {
-        "completely": 11.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2172010",
-      "steam_url": "https://store.steampowered.com/app/2172010",
-      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
