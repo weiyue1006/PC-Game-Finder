@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:41:18.450164+00:00",
+  "updated_at": "2026-12-26T19:34:23.179516+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6133,
+      "total_rating_count": 6135,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5614,
+      "total_rating_count": 5615,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4584,
+      "total_rating_count": 4586,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.4,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4421,
+      "total_rating_count": 4422,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4180,
+      "total_rating_count": 4181,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4097,
+      "total_rating_count": 4099,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 4.0,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4017,
+      "total_rating_count": 4020,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -346,7 +346,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.0,
-      "total_rating_count": 3720,
+      "total_rating_count": 3721,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -439,7 +439,7 @@
       "rating": 86.7,
       "critic_rating": 90.2,
       "total_rating": 88.5,
-      "total_rating_count": 3278,
+      "total_rating_count": 3279,
       "time_to_beat_hours": {
         "hastily": 20.4,
         "normally": 24.6,
@@ -539,7 +539,7 @@
       "rating": 87.3,
       "critic_rating": 93.8,
       "total_rating": 90.6,
-      "total_rating_count": 3235,
+      "total_rating_count": 3236,
       "time_to_beat_hours": {
         "hastily": 454.5,
         "normally": 124.4,
@@ -682,7 +682,7 @@
       "rating": 87.6,
       "critic_rating": 91.2,
       "total_rating": 89.4,
-      "total_rating_count": 2753,
+      "total_rating_count": 2754,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 24.5,
@@ -729,7 +729,7 @@
       "rating": 85.6,
       "critic_rating": 93.2,
       "total_rating": 89.4,
-      "total_rating_count": 2729,
+      "total_rating_count": 2730,
       "time_to_beat_hours": {
         "hastily": 12.9,
         "normally": 16.4,
@@ -824,7 +824,7 @@
       "rating": 89.1,
       "critic_rating": 91.8,
       "total_rating": 90.4,
-      "total_rating_count": 2620,
+      "total_rating_count": 2622,
       "time_to_beat_hours": {
         "normally": 25.4,
         "completely": 45.8
@@ -870,7 +870,7 @@
       "rating": 86.2,
       "critic_rating": 88.5,
       "total_rating": 87.3,
-      "total_rating_count": 2578,
+      "total_rating_count": 2579,
       "time_to_beat_hours": {
         "hastily": 16.1,
         "normally": 31.1,
@@ -918,7 +918,7 @@
       "rating": 87.3,
       "critic_rating": 88.8,
       "total_rating": 88.1,
-      "total_rating_count": 2529,
+      "total_rating_count": 2531,
       "time_to_beat_hours": {
         "hastily": 23.0,
         "normally": 59.0,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2405,
+      "total_rating_count": 2406,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1152,10 +1152,10 @@
       ],
       "release_date": "2012-11-28",
       "release_ts": 1354060800,
-      "rating": 83.4,
+      "rating": 83.5,
       "critic_rating": 89.5,
       "total_rating": 86.5,
-      "total_rating_count": 2272,
+      "total_rating_count": 2273,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 21.6,
@@ -1250,7 +1250,7 @@
       "rating": 87.1,
       "critic_rating": 86.1,
       "total_rating": 86.6,
-      "total_rating_count": 2040,
+      "total_rating_count": 2041,
       "time_to_beat_hours": {
         "hastily": 28.4,
         "normally": 50.9,
@@ -1293,7 +1293,7 @@
       "rating": 85.2,
       "critic_rating": 87.0,
       "total_rating": 86.1,
-      "total_rating_count": 1970,
+      "total_rating_count": 1971,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 17.2,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1959,
+      "total_rating_count": 1960,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1529,7 +1529,7 @@
       "rating": 83.6,
       "critic_rating": 80.7,
       "total_rating": 82.2,
-      "total_rating_count": 1898,
+      "total_rating_count": 1900,
       "time_to_beat_hours": {
         "hastily": 30.5,
         "normally": 62.7,
@@ -1574,7 +1574,7 @@
       "rating": 85.2,
       "critic_rating": 90.8,
       "total_rating": 88.0,
-      "total_rating_count": 1879,
+      "total_rating_count": 1880,
       "time_to_beat_hours": {
         "hastily": 18.2,
         "normally": 37.3,
@@ -1622,7 +1622,7 @@
       "rating": 84.3,
       "critic_rating": 87.9,
       "total_rating": 86.1,
-      "total_rating_count": 1878,
+      "total_rating_count": 1879,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1715,7 +1715,7 @@
       "rating": 83.3,
       "critic_rating": 84.6,
       "total_rating": 83.9,
-      "total_rating_count": 1847,
+      "total_rating_count": 1848,
       "time_to_beat_hours": {
         "hastily": 24.1,
         "normally": 36.0,
@@ -1947,7 +1947,7 @@
       "rating": 79.5,
       "critic_rating": 84.7,
       "total_rating": 82.1,
-      "total_rating_count": 1785,
+      "total_rating_count": 1787,
       "time_to_beat_hours": {
         "hastily": 16.6,
         "normally": 75.3,
@@ -2135,7 +2135,7 @@
       "rating": 86.6,
       "critic_rating": 90.6,
       "total_rating": 88.6,
-      "total_rating_count": 1767,
+      "total_rating_count": 1768,
       "time_to_beat_hours": {
         "hastily": 37.3,
         "normally": 49.6,
@@ -2183,7 +2183,7 @@
       "rating": 83.4,
       "critic_rating": 75.2,
       "total_rating": 79.3,
-      "total_rating_count": 1718,
+      "total_rating_count": 1720,
       "time_to_beat_hours": {
         "hastily": 32.8,
         "normally": 72.7,
@@ -2227,10 +2227,10 @@
       ],
       "release_date": "2023-08-03",
       "release_ts": 1691020800,
-      "rating": 95.4,
+      "rating": 95.3,
       "critic_rating": 94.5,
-      "total_rating": 95.0,
-      "total_rating_count": 1716,
+      "total_rating": 94.9,
+      "total_rating_count": 1718,
       "time_to_beat_hours": {
         "hastily": 125.8,
         "normally": 131.7,
@@ -2277,7 +2277,7 @@
       "rating": 85.7,
       "critic_rating": 92.5,
       "total_rating": 89.1,
-      "total_rating_count": 1700,
+      "total_rating_count": 1703,
       "time_to_beat_hours": {
         "hastily": 2.2,
         "normally": 3.5,
@@ -2323,7 +2323,7 @@
       "rating": 88.3,
       "critic_rating": 93.0,
       "total_rating": 90.7,
-      "total_rating_count": 1698,
+      "total_rating_count": 1699,
       "time_to_beat_hours": {
         "normally": 27.9
       },
@@ -2332,54 +2332,6 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 730,
-      "name": "Grand Theft Auto III",
-      "slug": "grand-theft-auto-iii",
-      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
-      "genres": [
-        "Shooter",
-        "Racing",
-        "Simulator",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2001-10-22",
-      "release_ts": 1003708800,
-      "rating": 84.3,
-      "critic_rating": 95.0,
-      "total_rating": 89.7,
-      "total_rating_count": 1649,
-      "time_to_beat_hours": {
-        "normally": 18.7,
-        "completely": 38.6
-      },
-      "similar_ids": [
-        731,
-        1267,
-        733,
-        732,
-        5503
-      ],
-      "steam_app_id": "12100",
-      "steam_url": "https://store.steampowered.com/app/12100",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -2415,7 +2367,7 @@
       "rating": 80.9,
       "critic_rating": 84.0,
       "total_rating": 82.5,
-      "total_rating_count": 1648,
+      "total_rating_count": 1650,
       "time_to_beat_hours": {
         "hastily": 2.6,
         "normally": 3.9,
@@ -2428,6 +2380,54 @@
       "steam_app_id": "48000",
       "steam_url": "https://store.steampowered.com/app/48000",
       "epic_url": "https://www.epicgames.com/store/p/limbo",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 730,
+      "name": "Grand Theft Auto III",
+      "slug": "grand-theft-auto-iii",
+      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
+      "genres": [
+        "Shooter",
+        "Racing",
+        "Simulator",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2001-10-22",
+      "release_ts": 1003708800,
+      "rating": 84.3,
+      "critic_rating": 95.0,
+      "total_rating": 89.7,
+      "total_rating_count": 1650,
+      "time_to_beat_hours": {
+        "normally": 18.7,
+        "completely": 38.6
+      },
+      "similar_ids": [
+        731,
+        1267,
+        733,
+        732,
+        5503
+      ],
+      "steam_app_id": "12100",
+      "steam_url": "https://store.steampowered.com/app/12100",
+      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2456,10 +2456,10 @@
       ],
       "release_date": "2000-06-29",
       "release_ts": 962236800,
-      "rating": 88.6,
+      "rating": 88.5,
       "critic_rating": 90.0,
       "total_rating": 89.3,
-      "total_rating_count": 1628,
+      "total_rating_count": 1629,
       "time_to_beat_hours": {
         "hastily": 21.5,
         "normally": 49.3,
@@ -2593,7 +2593,7 @@
       "rating": 81.2,
       "critic_rating": 85.3,
       "total_rating": 83.3,
-      "total_rating_count": 1597,
+      "total_rating_count": 1599,
       "time_to_beat_hours": {
         "hastily": 10.5,
         "normally": 9.0,
@@ -2665,6 +2665,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 5503,
+      "name": "Batman: Arkham Knight",
+      "slug": "batman-arkham-knight",
+      "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagib.jpg",
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2015-06-23",
+      "release_ts": 1435017600,
+      "rating": 84.8,
+      "critic_rating": 91.8,
+      "total_rating": 88.3,
+      "total_rating_count": 1566,
+      "time_to_beat_hours": {
+        "hastily": 20.2,
+        "normally": 39.4,
+        "completely": 57.7
+      },
+      "similar_ids": [
+        501,
+        500,
+        2003,
+        3025
+      ],
+      "steam_app_id": "208650",
+      "steam_url": "https://store.steampowered.com/app/208650",
+      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 7344,
       "name": "Ori and the Blind Forest",
       "slug": "ori-and-the-blind-forest",
@@ -2695,51 +2740,6 @@
       "steam_app_id": "261570",
       "steam_url": "https://store.steampowered.com/app/261570",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 5503,
-      "name": "Batman: Arkham Knight",
-      "slug": "batman-arkham-knight",
-      "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagib.jpg",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2015-06-23",
-      "release_ts": 1435017600,
-      "rating": 84.8,
-      "critic_rating": 91.8,
-      "total_rating": 88.3,
-      "total_rating_count": 1564,
-      "time_to_beat_hours": {
-        "hastily": 20.2,
-        "normally": 39.4,
-        "completely": 57.7
-      },
-      "similar_ids": [
-        501,
-        500,
-        2003,
-        3025
-      ],
-      "steam_app_id": "208650",
-      "steam_url": "https://store.steampowered.com/app/208650",
-      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2911,7 +2911,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1476,
+      "total_rating_count": 1478,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -3045,10 +3045,10 @@
       ],
       "release_date": "2014-09-30",
       "release_ts": 1412035200,
-      "rating": 79.5,
+      "rating": 79.6,
       "critic_rating": 83.9,
       "total_rating": 81.7,
-      "total_rating_count": 1425,
+      "total_rating_count": 1426,
       "time_to_beat_hours": {
         "normally": 17.9,
         "completely": 56.7
@@ -3188,7 +3188,7 @@
       "rating": 79.3,
       "critic_rating": 81.4,
       "total_rating": 80.3,
-      "total_rating_count": 1373,
+      "total_rating_count": 1374,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 13.8,
@@ -3282,7 +3282,7 @@
       "rating": 81.6,
       "critic_rating": 77.3,
       "total_rating": 79.4,
-      "total_rating_count": 1357,
+      "total_rating_count": 1358,
       "time_to_beat_hours": {
         "hastily": 12.8,
         "normally": 12.2,
@@ -3327,7 +3327,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1340,
+      "total_rating_count": 1342,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3373,7 +3373,7 @@
       "rating": 83.0,
       "critic_rating": 86.2,
       "total_rating": 84.6,
-      "total_rating_count": 1289,
+      "total_rating_count": 1290,
       "time_to_beat_hours": {
         "hastily": 2.9,
         "normally": 5.6,
@@ -3595,7 +3595,7 @@
       "rating": 81.5,
       "critic_rating": 88.7,
       "total_rating": 85.1,
-      "total_rating_count": 1256,
+      "total_rating_count": 1257,
       "time_to_beat_hours": {
         "hastily": 117.0,
         "normally": 115.8,
@@ -3682,10 +3682,10 @@
       ],
       "release_date": "2019-10-15",
       "release_ts": 1571097600,
-      "rating": 92.6,
+      "rating": 92.7,
       "critic_rating": 89.1,
       "total_rating": 90.9,
-      "total_rating_count": 1247,
+      "total_rating_count": 1249,
       "time_to_beat_hours": {
         "hastily": 19.0,
         "normally": 33.1,
@@ -3907,7 +3907,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1222,
+      "total_rating_count": 1223,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -3997,7 +3997,7 @@
       "rating": 85.4,
       "critic_rating": 93.9,
       "total_rating": 89.6,
-      "total_rating_count": 1207,
+      "total_rating_count": 1208,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 2.8,
@@ -4081,10 +4081,10 @@
       ],
       "release_date": "2014-11-18",
       "release_ts": 1416268800,
-      "rating": 75.7,
+      "rating": 75.8,
       "critic_rating": 86.4,
       "total_rating": 81.1,
-      "total_rating_count": 1201,
+      "total_rating_count": 1202,
       "time_to_beat_hours": {
         "hastily": 16.2,
         "normally": 26.3,
@@ -4406,7 +4406,7 @@
       "rating": 84.0,
       "critic_rating": 85.2,
       "total_rating": 84.6,
-      "total_rating_count": 1153,
+      "total_rating_count": 1155,
       "time_to_beat_hours": {
         "hastily": 6.9,
         "normally": 10.9,
@@ -4501,7 +4501,7 @@
       "rating": 80.9,
       "critic_rating": 87.0,
       "total_rating": 83.9,
-      "total_rating_count": 1132,
+      "total_rating_count": 1133,
       "time_to_beat_hours": {
         "hastily": 24.0,
         "normally": 14.3,
@@ -4642,10 +4642,10 @@
       ],
       "release_date": "2014-11-18",
       "release_ts": 1416268800,
-      "rating": 82.5,
+      "rating": 82.6,
       "critic_rating": 87.9,
-      "total_rating": 85.2,
-      "total_rating_count": 1106,
+      "total_rating": 85.3,
+      "total_rating_count": 1107,
       "time_to_beat_hours": {
         "hastily": 39.6,
         "normally": 71.6,
@@ -4739,7 +4739,7 @@
       "rating": 79.5,
       "critic_rating": 72.1,
       "total_rating": 75.8,
-      "total_rating_count": 1093,
+      "total_rating_count": 1094,
       "time_to_beat_hours": {
         "hastily": 12.5,
         "normally": 28.6,
@@ -5044,6 +5044,50 @@
       "steam_checked_at": null
     },
     {
+      "id": 498,
+      "name": "Borderlands",
+      "slug": "borderlands",
+      "summary": "Borderlands is an action role-playing first-person shooter set on the distant planet of Pandora. Players choose from four characters, each with distinct combat abilities, and explore an open world rendered in a distinctive cartoon-style visual approach. Gameplay revolves around completing missions, defeating enemies, and collecting procedurally generated weapons with varying statistics and elemental effects. The game supports cooperative play for up to four players, with enemy difficulty scaling based on the number of participants.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tx.jpg",
+      "genres": [
+        "Shooter",
+        "Role-playing (RPG)"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2009-10-20",
+      "release_ts": 1255996800,
+      "rating": 78.9,
+      "critic_rating": 80.0,
+      "total_rating": 79.4,
+      "total_rating_count": 1048,
+      "time_to_beat_hours": {
+        "hastily": 26.3,
+        "normally": 40.9,
+        "completely": 57.7
+      },
+      "similar_ids": [
+        1011,
+        250616
+      ],
+      "steam_app_id": "8980",
+      "steam_url": "https://store.steampowered.com/app/8980",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1062,
       "name": "Alan Wake",
       "slug": "alan-wake",
@@ -5078,50 +5122,6 @@
       "steam_app_id": "108710",
       "steam_url": "https://store.steampowered.com/app/108710",
       "epic_url": "https://store.epicgames.com/en-US/p/alan-wake",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 498,
-      "name": "Borderlands",
-      "slug": "borderlands",
-      "summary": "Borderlands is an action role-playing first-person shooter set on the distant planet of Pandora. Players choose from four characters, each with distinct combat abilities, and explore an open world rendered in a distinctive cartoon-style visual approach. Gameplay revolves around completing missions, defeating enemies, and collecting procedurally generated weapons with varying statistics and elemental effects. The game supports cooperative play for up to four players, with enemy difficulty scaling based on the number of participants.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tx.jpg",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2009-10-20",
-      "release_ts": 1255996800,
-      "rating": 78.8,
-      "critic_rating": 80.0,
-      "total_rating": 79.4,
-      "total_rating_count": 1045,
-      "time_to_beat_hours": {
-        "hastily": 26.3,
-        "normally": 40.9,
-        "completely": 57.7
-      },
-      "similar_ids": [
-        1011,
-        250616
-      ],
-      "steam_app_id": "8980",
-      "steam_url": "https://store.steampowered.com/app/8980",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -5263,6 +5263,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 305152,
+      "name": "Clair Obscur: Expedition 33",
+      "slug": "clair-obscur-expedition-33",
+      "summary": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-04-24",
+      "release_ts": 1745452800,
+      "rating": 92.0,
+      "critic_rating": 87.0,
+      "total_rating": 89.5,
+      "total_rating_count": 1037,
+      "time_to_beat_hours": {
+        "hastily": 28.5,
+        "normally": 41.7,
+        "completely": 78.9
+      },
+      "similar_ids": [
+        119133,
+        103329,
+        11156,
+        136625,
+        135994
+      ],
+      "steam_app_id": "1903340",
+      "steam_url": "https://store.steampowered.com/app/1903340",
+      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/39a470b18702cf10380d193ec217f1aba722566e/header_tchinese.jpg?t=1797521634",
+      "summary_zh": "率領33號遠征隊踏上征途，擊敗繪母，阻止她再次揮動死亡的筆刷。這款回合制RPG遊戲融合即時機制，法國「美好年代」風格的奇幻異境待你探索，各具特色的獨特敵人等你迎戰。",
+      "name_zh": "光與影：33號遠征隊",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797955351
+    },
+    {
       "id": 115,
       "name": "League of Legends",
       "slug": "league-of-legends",
@@ -5303,54 +5351,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": null
-    },
-    {
-      "id": 305152,
-      "name": "Clair Obscur: Expedition 33",
-      "slug": "clair-obscur-expedition-33",
-      "summary": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Turn-based strategy (TBS)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-04-24",
-      "release_ts": 1745452800,
-      "rating": 92.0,
-      "critic_rating": 87.0,
-      "total_rating": 89.5,
-      "total_rating_count": 1035,
-      "time_to_beat_hours": {
-        "hastily": 28.5,
-        "normally": 41.7,
-        "completely": 78.9
-      },
-      "similar_ids": [
-        119133,
-        103329,
-        11156,
-        136625,
-        135994
-      ],
-      "steam_app_id": "1903340",
-      "steam_url": "https://store.steampowered.com/app/1903340",
-      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/39a470b18702cf10380d193ec217f1aba722566e/header_tchinese.jpg?t=1797521634",
-      "summary_zh": "率領33號遠征隊踏上征途，擊敗繪母，阻止她再次揮動死亡的筆刷。這款回合制RPG遊戲融合即時機制，法國「美好年代」風格的奇幻異境待你探索，各具特色的獨特敵人等你迎戰。",
-      "name_zh": "光與影：33號遠征隊",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797955351
     },
     {
       "id": 11233,
@@ -5457,9 +5457,9 @@
       ],
       "release_date": "2018-10-05",
       "release_ts": 1538697600,
-      "rating": 81.0,
+      "rating": 80.9,
       "critic_rating": 88.4,
-      "total_rating": 84.7,
+      "total_rating": 84.6,
       "total_rating_count": 1009,
       "time_to_beat_hours": {
         "hastily": 75.0,
@@ -5475,6 +5475,98 @@
       "steam_app_id": "812140",
       "steam_url": "https://store.steampowered.com/app/812140",
       "epic_url": "https://www.epicgames.com/store/p/assassins-creed-odyssey",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 103329,
+      "name": "Control",
+      "slug": "control",
+      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2019-08-27",
+      "release_ts": 1566864000,
+      "rating": 83.1,
+      "critic_rating": 83.4,
+      "total_rating": 83.3,
+      "total_rating_count": 1002,
+      "time_to_beat_hours": {
+        "hastily": 13.5,
+        "normally": 21.3,
+        "completely": 31.1
+      },
+      "similar_ids": [
+        11156,
+        119133,
+        9174,
+        115289
+      ],
+      "steam_app_id": "870780",
+      "steam_url": "https://store.steampowered.com/app/870780",
+      "epic_url": "https://store.epicgames.com/en-US/p/control",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 625,
+      "name": "Call of Duty: World at War",
+      "slug": "call-of-duty-world-at-war",
+      "summary": "Call of Duty: World at War is a first-person shooter set during World War II, focusing on the Pacific and Eastern Front theaters. The single-player campaign follows two perspectives: U.S. Marine Private C. Miller fighting against the Imperial Japanese Army across islands in the Pacific, and Soviet Red Army Private Dimitri Petrenko advancing from Stalingrad to Berlin.\n\nThe game features more graphic violence than previous entries in the series, including limb dismemberment and destructible environments. Multiplayer retains the leveling, perk, and killstreak systems from Call of Duty 4: Modern Warfare. The game also introduced the cooperative Nazi Zombies survival mode, in which up to four players fight increasingly difficult waves of undead while purchasing weapons and unlocking new areas.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wl8.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2008-11-11",
+      "release_ts": 1226361600,
+      "rating": 75.3,
+      "critic_rating": 80.0,
+      "total_rating": 77.6,
+      "total_rating_count": 1002,
+      "time_to_beat_hours": {
+        "hastily": 8.3,
+        "normally": 13.0,
+        "completely": 21.7
+      },
+      "similar_ids": [
+        623,
+        622,
+        545,
+        1122,
+        621,
+        979
+      ],
+      "steam_app_id": "10090",
+      "steam_url": "https://store.steampowered.com/app/10090",
+      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -5521,98 +5613,6 @@
       "steam_app_id": "289650",
       "steam_url": "https://store.steampowered.com/app/289650",
       "epic_url": "https://www.epicgames.com/store/p/assassins-creed-unity",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 625,
-      "name": "Call of Duty: World at War",
-      "slug": "call-of-duty-world-at-war",
-      "summary": "Call of Duty: World at War is a first-person shooter set during World War II, focusing on the Pacific and Eastern Front theaters. The single-player campaign follows two perspectives: U.S. Marine Private C. Miller fighting against the Imperial Japanese Army across islands in the Pacific, and Soviet Red Army Private Dimitri Petrenko advancing from Stalingrad to Berlin.\n\nThe game features more graphic violence than previous entries in the series, including limb dismemberment and destructible environments. Multiplayer retains the leveling, perk, and killstreak systems from Call of Duty 4: Modern Warfare. The game also introduced the cooperative Nazi Zombies survival mode, in which up to four players fight increasingly difficult waves of undead while purchasing weapons and unlocking new areas.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wl8.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2008-11-11",
-      "release_ts": 1226361600,
-      "rating": 75.3,
-      "critic_rating": 80.0,
-      "total_rating": 77.6,
-      "total_rating_count": 1001,
-      "time_to_beat_hours": {
-        "hastily": 8.3,
-        "normally": 13.0,
-        "completely": 21.7
-      },
-      "similar_ids": [
-        623,
-        622,
-        545,
-        1122,
-        621,
-        979
-      ],
-      "steam_app_id": "10090",
-      "steam_url": "https://store.steampowered.com/app/10090",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 103329,
-      "name": "Control",
-      "slug": "control",
-      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2019-08-27",
-      "release_ts": 1566864000,
-      "rating": 83.2,
-      "critic_rating": 83.4,
-      "total_rating": 83.3,
-      "total_rating_count": 999,
-      "time_to_beat_hours": {
-        "hastily": 13.5,
-        "normally": 21.3,
-        "completely": 31.1
-      },
-      "similar_ids": [
-        11156,
-        119133,
-        9174,
-        115289
-      ],
-      "steam_app_id": "870780",
-      "steam_url": "https://store.steampowered.com/app/870780",
-      "epic_url": "https://store.epicgames.com/en-US/p/control",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -6150,7 +6150,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 911,
+      "total_rating_count": 912,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -6411,7 +6411,7 @@
       "rating": 83.2,
       "critic_rating": 88.9,
       "total_rating": 86.0,
-      "total_rating_count": 886,
+      "total_rating_count": 887,
       "time_to_beat_hours": {
         "hastily": 4.9,
         "normally": 7.2,
@@ -6456,7 +6456,7 @@
       "rating": 79.4,
       "critic_rating": 90.2,
       "total_rating": 84.8,
-      "total_rating_count": 882,
+      "total_rating_count": 884,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 59.3,
@@ -6471,6 +6471,51 @@
       "steam_app_id": "236430",
       "steam_url": "https://store.steampowered.com/app/236430",
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 8263,
+      "name": "Assassin's Creed Syndicate",
+      "slug": "assassins-creed-syndicate",
+      "summary": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victorian London using parkour, carriages, a rope launcher, and gang warfare mechanics. The city is divided into boroughs that players liberate from enemy control by completing missions and building their own street gang, the Rooks. Weapons include brass knuckles, revolvers, cane-swords, and kukri knives, all of which can be upgraded.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xis.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2015-10-23",
+      "release_ts": 1445558400,
+      "rating": 74.4,
+      "critic_rating": 72.2,
+      "total_rating": 73.3,
+      "total_rating_count": 868,
+      "time_to_beat_hours": {
+        "normally": 18.5,
+        "completely": 53.5
+      },
+      "similar_ids": [
+        1266,
+        128,
+        537,
+        5606,
+        27316,
+        5503
+      ],
+      "steam_app_id": "368500",
+      "steam_url": "https://store.steampowered.com/app/368500",
+      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-syndicate",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -6516,51 +6561,6 @@
       "steam_app_id": "22320",
       "steam_url": "https://store.steampowered.com/app/22320",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 8263,
-      "name": "Assassin's Creed Syndicate",
-      "slug": "assassins-creed-syndicate",
-      "summary": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victorian London using parkour, carriages, a rope launcher, and gang warfare mechanics. The city is divided into boroughs that players liberate from enemy control by completing missions and building their own street gang, the Rooks. Weapons include brass knuckles, revolvers, cane-swords, and kukri knives, all of which can be upgraded.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xis.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2015-10-23",
-      "release_ts": 1445558400,
-      "rating": 74.4,
-      "critic_rating": 72.2,
-      "total_rating": 73.3,
-      "total_rating_count": 867,
-      "time_to_beat_hours": {
-        "normally": 18.5,
-        "completely": 53.5
-      },
-      "similar_ids": [
-        1266,
-        128,
-        537,
-        5606,
-        27316,
-        5503
-      ],
-      "steam_app_id": "368500",
-      "steam_url": "https://store.steampowered.com/app/368500",
-      "epic_url": "https://www.epicgames.com/store/p/assassins-creed-syndicate",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -6954,7 +6954,7 @@
       "rating": 92.8,
       "critic_rating": 77.3,
       "total_rating": 85.1,
-      "total_rating_count": 843,
+      "total_rating_count": 844,
       "time_to_beat_hours": {
         "hastily": 19.5,
         "normally": 18.8,
@@ -6994,7 +6994,7 @@
       "rating": 73.5,
       "critic_rating": 78.4,
       "total_rating": 76.0,
-      "total_rating_count": 842,
+      "total_rating_count": 843,
       "time_to_beat_hours": {
         "hastily": 13.5,
         "normally": 30.4,
@@ -7791,6 +7791,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 4754,
+      "name": "Alien: Isolation",
+      "slug": "alien-isolation",
+      "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vzu.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2014-10-06",
+      "release_ts": 1412553600,
+      "rating": 85.3,
+      "critic_rating": 85.6,
+      "total_rating": 85.5,
+      "total_rating_count": 747,
+      "time_to_beat_hours": {
+        "normally": 21.0,
+        "completely": 32.0
+      },
+      "similar_ids": [
+        9174,
+        1910,
+        19531,
+        9727
+      ],
+      "steam_app_id": "214490",
+      "steam_url": "https://store.steampowered.com/app/214490",
+      "epic_url": "https://www.epicgames.com/store/p/alien-isolation",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 539,
       "name": "Metro: Last Light",
       "slug": "metro-last-light",
@@ -7825,51 +7870,6 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 4754,
-      "name": "Alien: Isolation",
-      "slug": "alien-isolation",
-      "summary": "Alien: Isolation is a survival horror game based on the Alien franchise. As Amanda Ripley, daughter of Ellen Ripley, you will navigate through an increasingly volatile world as you find yourself confronted on all sides by a panicked population and an unpredictable Alien. You must scavenge resources, improvise solutions and use your wits, not just to succeed in your mission but to simply stay alive. In addition to the main story mode there's Survivor mode in which the player needs to escape from a specially designed map fulfilling secondary objectives along the way, while being aggressively hunted by the alien. This mode includes online leaderboards.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vzu.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2014-10-06",
-      "release_ts": 1412553600,
-      "rating": 85.3,
-      "critic_rating": 85.6,
-      "total_rating": 85.5,
-      "total_rating_count": 746,
-      "time_to_beat_hours": {
-        "normally": 21.0,
-        "completely": 32.0
-      },
-      "similar_ids": [
-        9174,
-        1910,
-        19531,
-        9727
-      ],
-      "steam_app_id": "214490",
-      "steam_url": "https://store.steampowered.com/app/214490",
-      "epic_url": "https://www.epicgames.com/store/p/alien-isolation",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -7945,7 +7945,7 @@
       "rating": 81.8,
       "critic_rating": 82.4,
       "total_rating": 82.1,
-      "total_rating_count": 744,
+      "total_rating_count": 745,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 6.2,
@@ -8008,6 +8008,55 @@
       "steam_checked_at": null
     },
     {
+      "id": 1910,
+      "name": "Outlast",
+      "slug": "outlast",
+      "summary": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.jpg",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2013-09-04",
+      "release_ts": 1378252800,
+      "rating": 76.8,
+      "critic_rating": 77.2,
+      "total_rating": 77.0,
+      "total_rating_count": 739,
+      "time_to_beat_hours": {
+        "hastily": 4.6,
+        "normally": 6.0,
+        "completely": 3.5
+      },
+      "similar_ids": [
+        9727,
+        3042,
+        539,
+        3097,
+        1164,
+        4754
+      ],
+      "steam_app_id": "238320",
+      "steam_url": "https://store.steampowered.com/app/238320",
+      "epic_url": "https://www.epicgames.com/store/p/outlast",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 364,
       "name": "Heroes of Might and Magic III: The Restoration of Erathia",
       "slug": "heroes-of-might-and-magic-iii-the-restoration-of-erathia",
@@ -8036,55 +8085,6 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1910,
-      "name": "Outlast",
-      "slug": "outlast",
-      "summary": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.jpg",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2013-09-04",
-      "release_ts": 1378252800,
-      "rating": 76.8,
-      "critic_rating": 77.2,
-      "total_rating": 77.0,
-      "total_rating_count": 738,
-      "time_to_beat_hours": {
-        "hastily": 4.6,
-        "normally": 6.0,
-        "completely": 3.5
-      },
-      "similar_ids": [
-        9727,
-        3042,
-        539,
-        3097,
-        1164,
-        4754
-      ],
-      "steam_app_id": "238320",
-      "steam_url": "https://store.steampowered.com/app/238320",
-      "epic_url": "https://www.epicgames.com/store/p/outlast",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8183,6 +8183,50 @@
       "steam_checked_at": null
     },
     {
+      "id": 132181,
+      "name": "Resident Evil 4",
+      "slug": "resident-evil-4--1",
+      "summary": "Resident Evil 4 is a remake of the 2005 original Resident Evil 4 reimagined for 2023 to bring state-of-the-art survival horror. Resident Evil 4 preserves the essence of the original game, while introducing modernized gameplay, a reimagined storyline,\nand vividly detailed graphics to make this the latest survival horror game where life and death, terror and catharsis intersect.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bo0.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2023-03-24",
+      "release_ts": 1679616000,
+      "rating": 90.1,
+      "critic_rating": 94.5,
+      "total_rating": 92.3,
+      "total_rating_count": 721,
+      "time_to_beat_hours": {
+        "hastily": 13.0,
+        "normally": 20.2,
+        "completely": 43.2
+      },
+      "similar_ids": [
+        252827
+      ],
+      "steam_app_id": "2050650",
+      "steam_url": "https://store.steampowered.com/app/2050650",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 37777,
       "name": "Shadow of the Tomb Raider",
       "slug": "shadow-of-the-tomb-raider",
@@ -8263,50 +8307,6 @@
       "steam_app_id": "480490",
       "steam_url": "https://store.steampowered.com/app/480490",
       "epic_url": "https://store.epicgames.com/en-US/p/prey",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 132181,
-      "name": "Resident Evil 4",
-      "slug": "resident-evil-4--1",
-      "summary": "Resident Evil 4 is a remake of the 2005 original Resident Evil 4 reimagined for 2023 to bring state-of-the-art survival horror. Resident Evil 4 preserves the essence of the original game, while introducing modernized gameplay, a reimagined storyline,\nand vividly detailed graphics to make this the latest survival horror game where life and death, terror and catharsis intersect.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bo0.jpg",
-      "genres": [
-        "Shooter",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2023-03-24",
-      "release_ts": 1679616000,
-      "rating": 90.1,
-      "critic_rating": 94.5,
-      "total_rating": 92.3,
-      "total_rating_count": 720,
-      "time_to_beat_hours": {
-        "hastily": 13.0,
-        "normally": 20.2,
-        "completely": 43.2
-      },
-      "similar_ids": [
-        252827
-      ],
-      "steam_app_id": "2050650",
-      "steam_url": "https://store.steampowered.com/app/2050650",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8581,6 +8581,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 9727,
+      "name": "Soma",
+      "slug": "soma",
+      "summary": "SOMA is a sci-fi horror game from Frictional Games, the creators of Amnesia: The Dark Descent. It is an unsettling story about identity, consciousness, and what it means to be human.\n\nEnter the world of SOMA and face horrors buried deep beneath the ocean waves. Delve through locked terminals and secret documents to uncover the truth behind the chaos. Seek out the last remaining inhabitants and take part in the events that will ultimately shape the fate of the station. But be careful, danger lurks in every corner: corrupted humans, twisted creatures, insane robots, and even an inscrutable omnipresent A.I. You will need to figure out how to deal with each one of them. Just remember there’s no fighting back, either you outsmart your enemies or you get ready to run.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a20.jpg",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2015-09-21",
+      "release_ts": 1442793600,
+      "rating": 82.4,
+      "critic_rating": 81.2,
+      "total_rating": 81.8,
+      "total_rating_count": 695,
+      "time_to_beat_hours": {
+        "hastily": 5.0,
+        "normally": 10.4,
+        "completely": 15.2
+      },
+      "similar_ids": [
+        1910,
+        19531,
+        4754,
+        3042
+      ],
+      "steam_app_id": "282140",
+      "steam_url": "https://store.steampowered.com/app/282140",
+      "epic_url": "https://www.epicgames.com/store/p/soma",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1267,
       "name": "Sleeping Dogs",
       "slug": "sleeping-dogs",
@@ -8616,54 +8664,6 @@
       "steam_app_id": "202170",
       "steam_url": "https://store.steampowered.com/app/202170",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 9727,
-      "name": "Soma",
-      "slug": "soma",
-      "summary": "SOMA is a sci-fi horror game from Frictional Games, the creators of Amnesia: The Dark Descent. It is an unsettling story about identity, consciousness, and what it means to be human.\n\nEnter the world of SOMA and face horrors buried deep beneath the ocean waves. Delve through locked terminals and secret documents to uncover the truth behind the chaos. Seek out the last remaining inhabitants and take part in the events that will ultimately shape the fate of the station. But be careful, danger lurks in every corner: corrupted humans, twisted creatures, insane robots, and even an inscrutable omnipresent A.I. You will need to figure out how to deal with each one of them. Just remember there’s no fighting back, either you outsmart your enemies or you get ready to run.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a20.jpg",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2015-09-21",
-      "release_ts": 1442793600,
-      "rating": 82.4,
-      "critic_rating": 81.2,
-      "total_rating": 81.8,
-      "total_rating_count": 694,
-      "time_to_beat_hours": {
-        "hastily": 5.0,
-        "normally": 10.4,
-        "completely": 15.2
-      },
-      "similar_ids": [
-        1910,
-        19531,
-        4754,
-        3042
-      ],
-      "steam_app_id": "282140",
-      "steam_url": "https://store.steampowered.com/app/282140",
-      "epic_url": "https://www.epicgames.com/store/p/soma",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8819,7 +8819,7 @@
       "rating": 75.4,
       "critic_rating": 88.0,
       "total_rating": 81.7,
-      "total_rating_count": 684,
+      "total_rating_count": 685,
       "time_to_beat_hours": {
         "hastily": 35.3,
         "normally": 292.7,
@@ -9177,7 +9177,7 @@
       "rating": 85.8,
       "critic_rating": 91.2,
       "total_rating": 88.5,
-      "total_rating_count": 431,
+      "total_rating_count": 433,
       "time_to_beat_hours": {
         "hastily": 4.5,
         "normally": 45.9,
@@ -9215,10 +9215,10 @@
       ],
       "release_date": "2026-02-27",
       "release_ts": 1772150400,
-      "rating": 88.6,
+      "rating": 89.0,
       "critic_rating": 90.5,
-      "total_rating": 89.6,
-      "total_rating_count": 381,
+      "total_rating": 89.8,
+      "total_rating_count": 382,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9393,7 +9393,7 @@
       "rating": 86.4,
       "critic_rating": 85.0,
       "total_rating": 85.7,
-      "total_rating_count": 324,
+      "total_rating_count": 325,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9480,8 +9480,8 @@
       "release_ts": 1728345600,
       "rating": 90.5,
       "critic_rating": 86.6,
-      "total_rating": 88.6,
-      "total_rating_count": 310,
+      "total_rating": 88.5,
+      "total_rating_count": 311,
       "time_to_beat_hours": {
         "hastily": 10.7,
         "normally": 18.4,
@@ -9549,7 +9549,7 @@
       "name": "Escape from Tarkov",
       "slug": "escape-from-tarkov",
       "summary": "Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features and story-driven walkthrough.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coco22.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2au.jpg",
       "genres": [
         "Shooter",
         "Role-playing (RPG)",
@@ -9776,10 +9776,10 @@
       ],
       "release_date": "2024-12-09",
       "release_ts": 1733702400,
-      "rating": 87.4,
+      "rating": 87.0,
       "critic_rating": 89.3,
-      "total_rating": 88.4,
-      "total_rating_count": 248,
+      "total_rating": 88.2,
+      "total_rating_count": 249,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 29.4,
@@ -9821,7 +9821,7 @@
       "rating": 88.8,
       "critic_rating": 95.0,
       "total_rating": 91.9,
-      "total_rating_count": 246,
+      "total_rating_count": 247,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -9912,7 +9912,7 @@
       "rating": 92.0,
       "critic_rating": 87.2,
       "total_rating": 89.6,
-      "total_rating_count": 225,
+      "total_rating_count": 226,
       "time_to_beat_hours": {
         "hastily": 19.2,
         "normally": 25.4,
@@ -10406,7 +10406,7 @@
       "rating": 89.7,
       "critic_rating": 88.7,
       "total_rating": 89.2,
-      "total_rating_count": 171,
+      "total_rating_count": 172,
       "time_to_beat_hours": {
         "hastily": 53.6,
         "normally": 97.3,
@@ -11210,7 +11210,7 @@
       "rating": 89.5,
       "critic_rating": 92.2,
       "total_rating": 90.8,
-      "total_rating_count": 127,
+      "total_rating_count": 128,
       "time_to_beat_hours": {
         "hastily": 35.0,
         "normally": 67.8,
@@ -11384,7 +11384,7 @@
       "rating": 75.2,
       "critic_rating": null,
       "total_rating": 75.2,
-      "total_rating_count": 122,
+      "total_rating_count": 123,
       "time_to_beat_hours": {
         "hastily": 7.7,
         "normally": 91.0,
@@ -11509,7 +11509,7 @@
       "rating": 59.4,
       "critic_rating": 30.0,
       "total_rating": 44.7,
-      "total_rating_count": 116,
+      "total_rating_count": 117,
       "time_to_beat_hours": {
         "normally": 43.0
       },
@@ -12058,7 +12058,7 @@
       "rating": 77.0,
       "critic_rating": 84.8,
       "total_rating": 80.9,
-      "total_rating_count": 94,
+      "total_rating_count": 95,
       "time_to_beat_hours": {
         "hastily": 3.7,
         "normally": 5.1,
@@ -12278,6 +12278,47 @@
       "steam_checked_at": 1798227653
     },
     {
+      "id": 248643,
+      "name": "Enshrouded",
+      "slug": "enshrouded",
+      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-15",
+      "release_ts": 1792022400,
+      "rating": 74.6,
+      "critic_rating": 90.0,
+      "total_rating": 82.3,
+      "total_rating_count": 89,
+      "time_to_beat_hours": {
+        "normally": 200.0
+      },
+      "similar_ids": [
+        214394,
+        208476
+      ],
+      "steam_app_id": "1203620",
+      "steam_url": "https://store.steampowered.com/app/1203620",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "summary_zh": "《霧鎖王國》是一款單人及合作生存動作 RPG，你的自由與創意永遠是第一優先。征服吞噬餘火之谷的腐化迷霧「霧幕」：探索一個手工打造、充滿秘密的世界，隨心所欲塑造你的英雄，並在完全可改造的大地上，隨處建造任何東西。",
+      "name_zh": "霧鎖王國 (Enshrouded)",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798227665
+    },
+    {
       "id": 95118,
       "name": "Last Epoch",
       "slug": "last-epoch",
@@ -12361,47 +12402,6 @@
       "steam_checked_at": 1798227661
     },
     {
-      "id": 248643,
-      "name": "Enshrouded",
-      "slug": "enshrouded",
-      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-15",
-      "release_ts": 1792022400,
-      "rating": 74.6,
-      "critic_rating": 90.0,
-      "total_rating": 82.3,
-      "total_rating_count": 88,
-      "time_to_beat_hours": {
-        "normally": 200.0
-      },
-      "similar_ids": [
-        214394,
-        208476
-      ],
-      "steam_app_id": "1203620",
-      "steam_url": "https://store.steampowered.com/app/1203620",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-      "summary_zh": "《霧鎖王國》是一款單人及合作生存動作 RPG，你的自由與創意永遠是第一優先。征服吞噬餘火之谷的腐化迷霧「霧幕」：探索一個手工打造、充滿秘密的世界，隨心所欲塑造你的英雄，並在完全可改造的大地上，隨處建造任何東西。",
-      "name_zh": "霧鎖王國 (Enshrouded)",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798227665
-    },
-    {
       "id": 274920,
       "name": "Supermarket Simulator",
       "slug": "supermarket-simulator--3",
@@ -12482,6 +12482,47 @@
       "steam_checked_at": 1798227672
     },
     {
+      "id": 279661,
+      "name": "Monster Hunter Wilds",
+      "slug": "monster-hunter-wilds",
+      "summary": "The unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to the next. This is a story of monsters and humans and their struggles to live in harmony in a world of duality.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-02-28",
+      "release_ts": 1740700800,
+      "rating": 83.6,
+      "critic_rating": 85.7,
+      "total_rating": 84.7,
+      "total_rating_count": 85,
+      "time_to_beat_hours": {
+        "hastily": 15.0,
+        "normally": 24.8,
+        "completely": 60.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2246340",
+      "steam_url": "https://store.steampowered.com/app/2246340",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "4379380",
+      "demo_url": "https://store.steampowered.com/app/4379380/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+      "summary_zh": "狂野兇猛的大自然，襲來。 一個時刻都在動態變化的原野。 這是個關於生活在具有兩面性的世界裡之魔物和人們的故事。 得以進化的狩獵動作，以及追求不間斷的沉浸感之極致的狩獵體驗正在等待著您。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798313627
+    },
+    {
       "id": 217592,
       "name": "Pacific Drive",
       "slug": "pacific-drive",
@@ -12525,47 +12566,6 @@
       "steam_checked_at": 1798227676
     },
     {
-      "id": 279661,
-      "name": "Monster Hunter Wilds",
-      "slug": "monster-hunter-wilds",
-      "summary": "The unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to the next. This is a story of monsters and humans and their struggles to live in harmony in a world of duality.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-02-28",
-      "release_ts": 1740700800,
-      "rating": 83.6,
-      "critic_rating": 85.7,
-      "total_rating": 84.7,
-      "total_rating_count": 84,
-      "time_to_beat_hours": {
-        "hastily": 15.0,
-        "normally": 24.8,
-        "completely": 60.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2246340",
-      "steam_url": "https://store.steampowered.com/app/2246340",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 294661,
       "name": "Content Warning",
       "slug": "content-warning",
@@ -12593,17 +12593,17 @@
       "steam_app_id": "2881650",
       "steam_url": "https://store.steampowered.com/app/2881650",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg?t=1785137321",
+      "summary_zh": "在你朋友挑戰可怕事情的過程中幫忙錄影，成為SpöökTube!的大紅人！（強烈建議不要孤身前往）",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313631
     },
     {
       "id": 290911,
@@ -12633,17 +12633,17 @@
       "steam_app_id": "1939970",
       "steam_url": "https://store.steampowered.com/app/1939970",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939970/6190f0d2c8d27ccedf921e70b373a8a82c7a4ec8/header.jpg?t=1780926708",
+      "summary_zh": "沉浸在2329年紐約的反烏托邦世界。永生是有代價的，總有人必須支付。在這個互動式黑色電影風故事中，扮演警探詹姆斯·卡拉，利用先進技術率領調查，冒著一切風險追捕一名專門對城市裡菁英階級下手的連環殺手。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313635
     },
     {
       "id": 252826,
@@ -12674,17 +12674,17 @@
       "steam_app_id": "1934570",
       "steam_url": "https://store.steampowered.com/app/1934570",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/56f64e713504dd2558077d038eb7470c8689a559/header.jpg?t=1791208700",
+      "summary_zh": "《South of Midnight》是一款由 Compulsion Games 出品的動作冒險遊戲。玩家將在這款結合民間傳說與現代背景的故事中探索美國深南部的神話並遭遇詭秘的生物，同時學習如何透過織咒運用古代力量來克服重重困境，並解開關於家族歷史的隱藏謎團。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313638
     },
     {
       "id": 348220,
@@ -12714,17 +12714,17 @@
       "steam_app_id": "3606480",
       "steam_url": "https://store.steampowered.com/app/3606480",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606480/4030fc48f20879568dddcd03981d6e57a698a4b3/header_tchinese.jpg?t=1797359944",
+      "summary_zh": "Treyarch和Raven Software聯手打造的最新力作《決勝時刻®：黑色行動 7》將帶領玩家深入史上規模最大的《黑色行動》，內容囊括創新的合作劇情戰役、火爆激烈的多人遊戲以及傳奇的回合制殭屍模式。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313642
     },
     {
       "id": 294643,
@@ -12793,17 +12793,17 @@
       "steam_app_id": "3302050",
       "steam_url": "https://store.steampowered.com/app/3302050/",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header_tchinese.jpg?t=1797348813",
+      "summary_zh": "再次由「谷底」鹹魚翻身的男人──春日一番，以及面對「人生最後階段」之戰的男人──桐生一馬。 採用雙主角推展故事劇情，堪稱系列最高峰戲劇效果的超大作RPG。 戰鬥進化為更具戰略性的「新動態指令RPG戰鬥」。 故事背景則是系列首次的海外舞台「夏威夷」，請盡情遊玩夏威夷特有的各種娛樂場所！",
+      "name_zh": "人中之龍８",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313646
     },
     {
       "id": 320137,
@@ -12842,17 +12842,17 @@
       "steam_app_id": "2101960",
       "steam_url": "https://store.steampowered.com/app/2101960",
       "epic_url": "https://store.epicgames.com/en-US/p/cronos-the-new-dawn-85b409",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header.jpg?t=1796315186",
+      "summary_zh": "全新生存恐怖體驗，盡在《時間旅者：重生曙光》。在殘酷的未來廢土世界求生，對抗夢魘般的融合怪物，穿梭時空收割靈魂，同時探尋那場讓人類毀滅的末日災變起源。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313650
     },
     {
       "id": 284721,
@@ -12879,17 +12879,17 @@
       "steam_app_id": "2172010",
       "steam_url": "https://store.steampowered.com/app/2172010",
       "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172010/header.jpg?t=1750959555",
+      "summary_zh": "專為PC重新打造及增強，《Until Dawn》邀請您重溫惡夢，讓自己沉浸在毛骨悚然的砍殺恐怖體驗中，每個決定都攸關生死。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313654
     },
     {
       "id": 265111,
@@ -12917,17 +12917,17 @@
       "steam_app_id": "2567870",
       "steam_url": "https://store.steampowered.com/app/2567870",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/f93d3397e599dd7a340792fff98ef850d50d29ce/header_alt_assets_2.jpg?t=1797518903",
+      "summary_zh": "從地獄的深處，與你的朋友們一起被鎖鍊攀爬穿過多樣的世界。無論是單打獨鬥還是合作，努力到達頂峰，並發現那裡等待著你的是什麼...",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313657
     },
     {
       "id": 262538,
@@ -12959,17 +12959,17 @@
       "steam_app_id": "2366980",
       "steam_url": "https://store.steampowered.com/app/2366980",
       "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366980/header.jpg?t=1733154706",
+      "summary_zh": "《Thank Goodness You're Here!》的場景設定在北英格蘭小鎮巴恩茲沃，這是個奇怪的荒誕搞笑鬧劇遊戲。玩家將扮演一名四處旅行的推銷員，在遊戲中到處閒晃並與當地居民交流。而這些居民似乎非常喜歡叫你去做一拖拉庫越來越奇怪的雜事…",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798313661
     },
     {
       "id": 262529,
@@ -13149,6 +13149,44 @@
       "steam_checked_at": null
     },
     {
+      "id": 403310,
+      "name": "Call of Duty: Modern Warfare 4",
+      "slug": "call-of-duty-modern-warfare-4",
+      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-23",
+      "release_ts": 1792713600,
+      "rating": 80.0,
+      "critic_rating": 86.7,
+      "total_rating": 83.3,
+      "total_rating_count": 70,
+      "time_to_beat_hours": {
+        "hastily": 41.7,
+        "normally": 9.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "4435490",
+      "steam_url": "https://store.steampowered.com/app/4435490",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 250634,
       "name": "Metal Gear Solid Delta: Snake Eater",
       "slug": "metal-gear-solid-delta-snake-eater",
@@ -13222,44 +13260,6 @@
       "steam_app_id": "2582320",
       "steam_url": "https://store.steampowered.com/app/2582320",
       "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 403310,
-      "name": "Call of Duty: Modern Warfare 4",
-      "slug": "call-of-duty-modern-warfare-4",
-      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-23",
-      "release_ts": 1792713600,
-      "rating": 80.0,
-      "critic_rating": 86.7,
-      "total_rating": 83.3,
-      "total_rating_count": 68,
-      "time_to_beat_hours": {
-        "hastily": 41.7,
-        "normally": 9.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "4435490",
-      "steam_url": "https://store.steampowered.com/app/4435490",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
