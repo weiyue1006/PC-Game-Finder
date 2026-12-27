@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:34:23.179516+00:00",
+  "updated_at": "2026-12-27T19:36:35.331763+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6135,
+      "total_rating_count": 6136,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -38,17 +38,17 @@
       "steam_app_id": "271590",
       "steam_url": "https://store.steampowered.com/app/271590",
       "epic_url": "https://www.epicgames.com/store/p/grand-theft-auto-v",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "summary_zh": "PC 版 Grand Theft Auto V 可讓玩家以 4K 或更高的解析度，探索獲得大獎肯定的洛聖都和布雷恩郡遊戲世界，而且也可讓玩家體驗每秒 60 影格的遊戲執行效果。",
+      "name_zh": "Grand Theft Auto V 傳承版",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400187
     },
     {
       "id": 1942,
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5615,
+      "total_rating_count": 5616,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -84,17 +84,17 @@
       "steam_app_id": "292030",
       "steam_url": "https://store.steampowered.com/app/292030",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/48493fc980431a886548d7ea3c35ed52d4d896eb/header_tchinese.jpg?t=1797005586",
+      "summary_zh": "《巫師 3：狂獵－重製版》帶來多項升級與強化，讓這款備受好評的角色扮演遊戲重煥新生。化身受雇的狩魔獵人「利維亞的傑洛特」，踏入黑暗奇幻的開放世界，展開尋找養女希里的壯闊冒險。",
+      "name_zh": "巫師3：狂獵 — 重製版",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400193
     },
     {
       "id": 72,
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4586,
+      "total_rating_count": 4587,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.4,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4422,
+      "total_rating_count": 4423,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4181,
+      "total_rating_count": 4182,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4099,
+      "total_rating_count": 4100,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 4.0,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4020,
+      "total_rating_count": 4021,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -393,7 +393,7 @@
       "rating": 90.3,
       "critic_rating": 79.1,
       "total_rating": 84.7,
-      "total_rating_count": 3525,
+      "total_rating_count": 3527,
       "time_to_beat_hours": {
         "hastily": 8.8,
         "normally": 13.6,
@@ -539,7 +539,7 @@
       "rating": 87.3,
       "critic_rating": 93.8,
       "total_rating": 90.6,
-      "total_rating_count": 3236,
+      "total_rating_count": 3237,
       "time_to_beat_hours": {
         "hastily": 454.5,
         "normally": 124.4,
@@ -587,7 +587,7 @@
       "rating": 88.4,
       "critic_rating": 80.0,
       "total_rating": 84.2,
-      "total_rating_count": 2979,
+      "total_rating_count": 2981,
       "time_to_beat_hours": {
         "hastily": 7.5,
         "normally": 11.8,
@@ -774,7 +774,7 @@
       ],
       "release_date": "2009-08-25",
       "release_ts": 1251158400,
-      "rating": 85.6,
+      "rating": 85.5,
       "critic_rating": 89.4,
       "total_rating": 87.5,
       "total_rating_count": 2626,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2406,
+      "total_rating_count": 2408,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1111,7 +1111,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2314,
+      "total_rating_count": 2315,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -1205,7 +1205,7 @@
       "rating": 85.2,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2124,
+      "total_rating_count": 2125,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -1435,10 +1435,10 @@
       ],
       "release_date": "2015-09-15",
       "release_ts": 1442275200,
-      "rating": 85.9,
+      "rating": 85.8,
       "critic_rating": 96.4,
       "total_rating": 91.1,
-      "total_rating_count": 1932,
+      "total_rating_count": 1933,
       "time_to_beat_hours": {
         "hastily": 4.4,
         "normally": 8.3,
@@ -1555,6 +1555,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 623,
+      "name": "Call of Duty 4: Modern Warfare",
+      "slug": "call-of-duty-4-modern-warfare",
+      "summary": "Call of Duty 4: Modern Warfare differs from previous installments of the Call of Duty series. Previous Call of Duty games have a distinct three country-specific campaign style, while Call of Duty 4 has a more film-like plot with interlaced story lines from the perspectives of Sgt. Paul Jackson of the Marines 1st Force Recon and Sgt. 'Soap' MacTavish of the British 22nd SAS Regiment.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wko.jpg",
+      "genres": [
+        "Shooter",
+        "Simulator"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2007-11-05",
+      "release_ts": 1194220800,
+      "rating": 84.3,
+      "critic_rating": 87.9,
+      "total_rating": 86.1,
+      "total_rating_count": 1880,
+      "time_to_beat_hours": {
+        "hastily": 9.1,
+        "normally": 9.0,
+        "completely": 18.0
+      },
+      "similar_ids": [
+        625,
+        622,
+        545,
+        979,
+        1122,
+        621
+      ],
+      "steam_app_id": "7940",
+      "steam_url": "https://store.steampowered.com/app/7940",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 75,
       "name": "Mass Effect 3",
       "slug": "mass-effect-3",
@@ -1590,54 +1638,6 @@
       ],
       "steam_app_id": "1238020",
       "steam_url": "https://store.steampowered.com/app/1238020",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 623,
-      "name": "Call of Duty 4: Modern Warfare",
-      "slug": "call-of-duty-4-modern-warfare",
-      "summary": "Call of Duty 4: Modern Warfare differs from previous installments of the Call of Duty series. Previous Call of Duty games have a distinct three country-specific campaign style, while Call of Duty 4 has a more film-like plot with interlaced story lines from the perspectives of Sgt. Paul Jackson of the Marines 1st Force Recon and Sgt. 'Soap' MacTavish of the British 22nd SAS Regiment.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wko.jpg",
-      "genres": [
-        "Shooter",
-        "Simulator"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2007-11-05",
-      "release_ts": 1194220800,
-      "rating": 84.3,
-      "critic_rating": 87.9,
-      "total_rating": 86.1,
-      "total_rating_count": 1879,
-      "time_to_beat_hours": {
-        "hastily": 9.1,
-        "normally": 9.0,
-        "completely": 18.0
-      },
-      "similar_ids": [
-        625,
-        622,
-        545,
-        979,
-        1122,
-        621
-      ],
-      "steam_app_id": "7940",
-      "steam_url": "https://store.steampowered.com/app/7940",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -1765,7 +1765,7 @@
       "rating": 89.3,
       "critic_rating": 93.5,
       "total_rating": 91.4,
-      "total_rating_count": 1827,
+      "total_rating_count": 1828,
       "time_to_beat_hours": {
         "hastily": 38.7,
         "normally": 68.6,
@@ -2230,7 +2230,7 @@
       "rating": 95.3,
       "critic_rating": 94.5,
       "total_rating": 94.9,
-      "total_rating_count": 1718,
+      "total_rating_count": 1719,
       "time_to_beat_hours": {
         "hastily": 125.8,
         "normally": 131.7,
@@ -2277,7 +2277,7 @@
       "rating": 85.7,
       "critic_rating": 92.5,
       "total_rating": 89.1,
-      "total_rating_count": 1703,
+      "total_rating_count": 1704,
       "time_to_beat_hours": {
         "hastily": 2.2,
         "normally": 3.5,
@@ -2323,13 +2323,11 @@
       "rating": 88.3,
       "critic_rating": 93.0,
       "total_rating": 90.7,
-      "total_rating_count": 1699,
+      "total_rating_count": 1701,
       "time_to_beat_hours": {
         "normally": 27.9
       },
-      "similar_ids": [
-        289
-      ],
+      "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
@@ -2593,7 +2591,7 @@
       "rating": 81.2,
       "critic_rating": 85.3,
       "total_rating": 83.3,
-      "total_rating_count": 1599,
+      "total_rating_count": 1600,
       "time_to_beat_hours": {
         "hastily": 10.5,
         "normally": 9.0,
@@ -2638,7 +2636,7 @@
       "rating": 86.2,
       "critic_rating": 62.7,
       "total_rating": 74.4,
-      "total_rating_count": 1573,
+      "total_rating_count": 1574,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 20.3,
@@ -2725,10 +2723,10 @@
       ],
       "release_date": "2015-03-11",
       "release_ts": 1426032000,
-      "rating": 86.7,
+      "rating": 86.6,
       "critic_rating": 88.3,
-      "total_rating": 87.5,
-      "total_rating_count": 1564,
+      "total_rating": 87.4,
+      "total_rating_count": 1565,
       "time_to_beat_hours": {
         "hastily": 7.0,
         "normally": 8.8,
@@ -2814,10 +2812,10 @@
       ],
       "release_date": "2003-07-15",
       "release_ts": 1058227200,
-      "rating": 90.2,
+      "rating": 90.3,
       "critic_rating": 93.7,
-      "total_rating": 91.9,
-      "total_rating_count": 1514,
+      "total_rating": 92.0,
+      "total_rating_count": 1515,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 38.8,
@@ -3001,7 +2999,7 @@
       "rating": 89.7,
       "critic_rating": 90.1,
       "total_rating": 89.9,
-      "total_rating_count": 1447,
+      "total_rating_count": 1448,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 41.6,
@@ -3045,7 +3043,7 @@
       ],
       "release_date": "2014-09-30",
       "release_ts": 1412035200,
-      "rating": 79.6,
+      "rating": 79.5,
       "critic_rating": 83.9,
       "total_rating": 81.7,
       "total_rating_count": 1426,
@@ -3188,7 +3186,7 @@
       "rating": 79.3,
       "critic_rating": 81.4,
       "total_rating": 80.3,
-      "total_rating_count": 1374,
+      "total_rating_count": 1375,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 13.8,
@@ -3237,7 +3235,7 @@
       "rating": 81.7,
       "critic_rating": 81.0,
       "total_rating": 81.3,
-      "total_rating_count": 1360,
+      "total_rating_count": 1361,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 164.0,
@@ -3245,9 +3243,9 @@
       },
       "similar_ids": [
         241,
-        559,
         1122,
-        352
+        559,
+        2963
       ],
       "steam_app_id": "4465480",
       "steam_url": "https://store.steampowered.com/app/4465480/",
@@ -3595,7 +3593,7 @@
       "rating": 81.5,
       "critic_rating": 88.7,
       "total_rating": 85.1,
-      "total_rating_count": 1257,
+      "total_rating_count": 1258,
       "time_to_beat_hours": {
         "hastily": 117.0,
         "normally": 115.8,
@@ -3772,7 +3770,7 @@
       "rating": 83.3,
       "critic_rating": 79.5,
       "total_rating": 81.4,
-      "total_rating_count": 1232,
+      "total_rating_count": 1233,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 10.1,
@@ -3907,7 +3905,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1223,
+      "total_rating_count": 1224,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -4689,7 +4687,7 @@
       "rating": 79.9,
       "critic_rating": 85.0,
       "total_rating": 82.5,
-      "total_rating_count": 1096,
+      "total_rating_count": 1097,
       "time_to_beat_hours": {
         "hastily": 5.1,
         "normally": 6.5,
@@ -4792,7 +4790,7 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1090,
+      "total_rating_count": 1091,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 67.5,
@@ -5282,7 +5280,7 @@
       "rating": 92.0,
       "critic_rating": 87.0,
       "total_rating": 89.5,
-      "total_rating_count": 1037,
+      "total_rating_count": 1038,
       "time_to_beat_hours": {
         "hastily": 28.5,
         "normally": 41.7,
@@ -5330,7 +5328,7 @@
       "rating": 75.3,
       "critic_rating": 84.0,
       "total_rating": 79.7,
-      "total_rating_count": 1037,
+      "total_rating_count": 1038,
       "time_to_beat_hours": {
         "hastily": 15767.4,
         "normally": 14451.9,
@@ -5778,7 +5776,7 @@
       "rating": 73.7,
       "critic_rating": 69.8,
       "total_rating": 71.8,
-      "total_rating_count": 951,
+      "total_rating_count": 952,
       "time_to_beat_hours": {
         "hastily": 8.3,
         "normally": 10.0,
@@ -5825,10 +5823,10 @@
       "rating": 83.2,
       "critic_rating": 86.7,
       "total_rating": 84.9,
-      "total_rating_count": 943,
+      "total_rating_count": 944,
       "time_to_beat_hours": {
         "hastily": 9.0,
-        "normally": 10.3,
+        "normally": 11.0,
         "completely": 12.5
       },
       "similar_ids": [
@@ -5966,7 +5964,7 @@
       "rating": 77.8,
       "critic_rating": 89.1,
       "total_rating": 83.5,
-      "total_rating_count": 927,
+      "total_rating_count": 928,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 8.5,
@@ -6012,7 +6010,7 @@
       "rating": 76.0,
       "critic_rating": 80.3,
       "total_rating": 78.1,
-      "total_rating_count": 922,
+      "total_rating_count": 923,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 14.9,
@@ -6150,7 +6148,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 912,
+      "total_rating_count": 913,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -6191,7 +6189,7 @@
       "rating": 82.8,
       "critic_rating": 80.0,
       "total_rating": 81.4,
-      "total_rating_count": 911,
+      "total_rating_count": 912,
       "time_to_beat_hours": {
         "hastily": 54.5,
         "normally": 170.0,
@@ -6411,7 +6409,7 @@
       "rating": 83.2,
       "critic_rating": 88.9,
       "total_rating": 86.0,
-      "total_rating_count": 887,
+      "total_rating_count": 889,
       "time_to_beat_hours": {
         "hastily": 4.9,
         "normally": 7.2,
@@ -7430,6 +7428,52 @@
       "steam_checked_at": null
     },
     {
+      "id": 241,
+      "name": "Counter-Strike",
+      "slug": "counter-strike",
+      "summary": "Counter-Strike is a team-based multiplayer tactical first-person shooter in which players join either the Terrorist or Counter-Terrorist side and compete in objective-based rounds. The primary game modes involve bomb defusal and hostage rescue, played across designated maps. Players purchase weapons and equipment between rounds using money earned from eliminations and completed objectives, and eliminated players must wait until the next round to respawn. Originally a fan-made modification for Half-Life created by Minh Le and Jess Cliffe in 1999, it was acquired by Valve and released as a standalone retail product in 2000, becoming one of the most influential first-person shooters and spawning multiple sequels including Counter-Strike: Source, Global Offensive, and Counter-Strike 2.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc32b.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2000-11-09",
+      "release_ts": 973728000,
+      "rating": 83.0,
+      "critic_rating": 70.0,
+      "total_rating": 76.5,
+      "total_rating_count": 781,
+      "time_to_beat_hours": {
+        "hastily": 9.0,
+        "normally": 15.0,
+        "completely": 761.0
+      },
+      "similar_ids": [
+        623,
+        622,
+        231,
+        621
+      ],
+      "steam_app_id": "10",
+      "steam_url": "https://store.steampowered.com/app/10",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 122,
       "name": "Left 4 Dead",
       "slug": "left-4-dead",
@@ -7459,52 +7503,6 @@
       ],
       "steam_app_id": "500",
       "steam_url": "https://store.steampowered.com/app/500",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 241,
-      "name": "Counter-Strike",
-      "slug": "counter-strike",
-      "summary": "Counter-Strike is a team-based multiplayer tactical first-person shooter in which players join either the Terrorist or Counter-Terrorist side and compete in objective-based rounds. The primary game modes involve bomb defusal and hostage rescue, played across designated maps. Players purchase weapons and equipment between rounds using money earned from eliminations and completed objectives, and eliminated players must wait until the next round to respawn. Originally a fan-made modification for Half-Life created by Minh Le and Jess Cliffe in 1999, it was acquired by Valve and released as a standalone retail product in 2000, becoming one of the most influential first-person shooters and spawning multiple sequels including Counter-Strike: Source, Global Offensive, and Counter-Strike 2.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc32b.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2000-11-09",
-      "release_ts": 973728000,
-      "rating": 83.0,
-      "critic_rating": 70.0,
-      "total_rating": 76.5,
-      "total_rating_count": 780,
-      "time_to_beat_hours": {
-        "hastily": 9.0,
-        "normally": 15.0,
-        "completely": 761.0
-      },
-      "similar_ids": [
-        623,
-        622,
-        231,
-        621
-      ],
-      "steam_app_id": "10",
-      "steam_url": "https://store.steampowered.com/app/10",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -7607,6 +7605,53 @@
       "steam_checked_at": null
     },
     {
+      "id": 1983,
+      "name": "Bastion",
+      "slug": "bastion",
+      "summary": "A hack-and-slash RPG featuring a reactive narrator, various unlockable weapons, weapon upgrades, practice mini-games and optional difficulty modifiers, set in an imaginary world in the aftermath of an uncertain apocalypse, in which the player embodies a teenager with a troubled past as he and the narrator work together to rebuild the world out of a persisting hub called the Bastion.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qlj.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2011-07-20",
+      "release_ts": 1311120000,
+      "rating": 82.5,
+      "critic_rating": 90.2,
+      "total_rating": 86.4,
+      "total_rating_count": 772,
+      "time_to_beat_hours": {
+        "hastily": 7.1,
+        "normally": 9.0,
+        "completely": 14.9
+      },
+      "similar_ids": [
+        1331,
+        1277,
+        3025
+      ],
+      "steam_app_id": "107100",
+      "steam_url": "https://store.steampowered.com/app/107100",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 9174,
       "name": "Little Nightmares",
       "slug": "little-nightmares",
@@ -7635,53 +7680,6 @@
       "similar_ids": [],
       "steam_app_id": "424840",
       "steam_url": "https://store.steampowered.com/app/424840",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1983,
-      "name": "Bastion",
-      "slug": "bastion",
-      "summary": "A hack-and-slash RPG featuring a reactive narrator, various unlockable weapons, weapon upgrades, practice mini-games and optional difficulty modifiers, set in an imaginary world in the aftermath of an uncertain apocalypse, in which the player embodies a teenager with a troubled past as he and the narrator work together to rebuild the world out of a persisting hub called the Bastion.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qlj.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2011-07-20",
-      "release_ts": 1311120000,
-      "rating": 82.5,
-      "critic_rating": 90.2,
-      "total_rating": 86.4,
-      "total_rating_count": 771,
-      "time_to_beat_hours": {
-        "hastily": 7.1,
-        "normally": 9.0,
-        "completely": 14.9
-      },
-      "similar_ids": [
-        1331,
-        1277,
-        3025
-      ],
-      "steam_app_id": "107100",
-      "steam_url": "https://store.steampowered.com/app/107100",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -7883,6 +7881,50 @@
       "steam_checked_at": null
     },
     {
+      "id": 2935,
+      "name": "Papers, Please",
+      "slug": "papers-please",
+      "summary": "The communist state of Arstotzka has just ended a 6-year war with neighboring Kolechia and reclaimed its rightful half of the border town, Grestin. Your job as immigration inspector is to control the flow of people entering the Arstotzkan side of Grestin from Kolechia. Among the throngs of immigrants and visitors looking for work are hidden smugglers, spies, and terrorists. Using only the documents provided by travelers and the Ministry of Admission's primitive inspect, search, and fingerprint systems you must decide who can enter Arstotzka and who will be turned away or arrested.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vep.jpg",
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Simulator",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2013-08-08",
+      "release_ts": 1375920000,
+      "rating": 81.8,
+      "critic_rating": 82.4,
+      "total_rating": 82.1,
+      "total_rating_count": 746,
+      "time_to_beat_hours": {
+        "hastily": 4.0,
+        "normally": 6.2,
+        "completely": 31.7
+      },
+      "similar_ids": [],
+      "steam_app_id": "239030",
+      "steam_url": "https://store.steampowered.com/app/239030",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 142,
       "name": "Star Wars: Battlefront II",
       "slug": "star-wars-battlefront-ii",
@@ -7910,52 +7952,6 @@
       ],
       "steam_app_id": "6060",
       "steam_url": "https://store.steampowered.com/app/6060",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 2935,
-      "name": "Papers, Please",
-      "slug": "papers-please",
-      "summary": "The communist state of Arstotzka has just ended a 6-year war with neighboring Kolechia and reclaimed its rightful half of the border town, Grestin. Your job as immigration inspector is to control the flow of people entering the Arstotzkan side of Grestin from Kolechia. Among the throngs of immigrants and visitors looking for work are hidden smugglers, spies, and terrorists. Using only the documents provided by travelers and the Ministry of Admission's primitive inspect, search, and fingerprint systems you must decide who can enter Arstotzka and who will be turned away or arrested.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vep.jpg",
-      "genres": [
-        "Point-and-click",
-        "Puzzle",
-        "Simulator",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2013-08-08",
-      "release_ts": 1375920000,
-      "rating": 81.8,
-      "critic_rating": 82.4,
-      "total_rating": 82.1,
-      "total_rating_count": 745,
-      "time_to_beat_hours": {
-        "hastily": 4.0,
-        "normally": 6.2,
-        "completely": 31.7
-      },
-      "similar_ids": [
-        281275
-      ],
-      "steam_app_id": "239030",
-      "steam_url": "https://store.steampowered.com/app/239030",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -8027,7 +8023,7 @@
       "rating": 76.8,
       "critic_rating": 77.2,
       "total_rating": 77.0,
-      "total_rating_count": 739,
+      "total_rating_count": 740,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 6.0,
@@ -8077,7 +8073,7 @@
       "rating": 90.0,
       "critic_rating": 91.0,
       "total_rating": 90.5,
-      "total_rating_count": 739,
+      "total_rating_count": 740,
       "time_to_beat_hours": {
         "completely": 70.0
       },
@@ -8157,7 +8153,7 @@
       "rating": 78.7,
       "critic_rating": 84.9,
       "total_rating": 81.8,
-      "total_rating_count": 726,
+      "total_rating_count": 727,
       "time_to_beat_hours": {
         "hastily": 24.0,
         "normally": 52.5,
@@ -8202,7 +8198,7 @@
       "rating": 90.1,
       "critic_rating": 94.5,
       "total_rating": 92.3,
-      "total_rating_count": 721,
+      "total_rating_count": 722,
       "time_to_beat_hours": {
         "hastily": 13.0,
         "normally": 20.2,
@@ -8366,6 +8362,50 @@
       "steam_checked_at": null
     },
     {
+      "id": 37016,
+      "name": "Metro Exodus",
+      "slug": "metro-exodus",
+      "summary": "Metro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created. Explore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter. Inspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaroh.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2019-02-15",
+      "release_ts": 1550188800,
+      "rating": 83.0,
+      "critic_rating": 83.2,
+      "total_rating": 83.1,
+      "total_rating_count": 706,
+      "time_to_beat_hours": {
+        "hastily": 16.5,
+        "normally": 17.7,
+        "completely": 26.0
+      },
+      "similar_ids": [
+        252837
+      ],
+      "steam_app_id": "412020",
+      "steam_url": "https://store.steampowered.com/app/412020",
+      "epic_url": "https://store.epicgames.com/en-US/p/metro-exodus",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 986,
       "name": "Halo 2",
       "slug": "halo-2",
@@ -8397,50 +8437,6 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 37016,
-      "name": "Metro Exodus",
-      "slug": "metro-exodus",
-      "summary": "Metro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created. Explore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter. Inspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaroh.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2019-02-15",
-      "release_ts": 1550188800,
-      "rating": 83.0,
-      "critic_rating": 83.2,
-      "total_rating": 83.1,
-      "total_rating_count": 705,
-      "time_to_beat_hours": {
-        "hastily": 16.5,
-        "normally": 17.7,
-        "completely": 26.0
-      },
-      "similar_ids": [
-        252837
-      ],
-      "steam_app_id": "412020",
-      "steam_url": "https://store.steampowered.com/app/412020",
-      "epic_url": "https://store.epicgames.com/en-US/p/metro-exodus",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8779,7 +8775,7 @@
       "rating": 83.4,
       "critic_rating": null,
       "total_rating": 83.4,
-      "total_rating_count": 689,
+      "total_rating_count": 690,
       "time_to_beat_hours": {
         "completely": 4806.0
       },
@@ -9218,7 +9214,7 @@
       "rating": 89.0,
       "critic_rating": 90.5,
       "total_rating": 89.8,
-      "total_rating_count": 382,
+      "total_rating_count": 383,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9307,7 +9303,7 @@
       "rating": 84.3,
       "critic_rating": 90.0,
       "total_rating": 87.1,
-      "total_rating_count": 341,
+      "total_rating_count": 343,
       "time_to_beat_hours": {
         "hastily": 24.5,
         "normally": 43.3,
@@ -9393,7 +9389,7 @@
       "rating": 86.4,
       "critic_rating": 85.0,
       "total_rating": 85.7,
-      "total_rating_count": 325,
+      "total_rating_count": 326,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9437,7 +9433,7 @@
       "rating": 73.4,
       "critic_rating": 70.0,
       "total_rating": 71.7,
-      "total_rating_count": 316,
+      "total_rating_count": 317,
       "time_to_beat_hours": {
         "hastily": 82.5,
         "normally": 80.0,
@@ -9604,10 +9600,10 @@
       ],
       "release_date": "2025-02-04",
       "release_ts": 1738627200,
-      "rating": 93.3,
+      "rating": 93.6,
       "critic_rating": 93.0,
-      "total_rating": 93.2,
-      "total_rating_count": 300,
+      "total_rating": 93.3,
+      "total_rating_count": 302,
       "time_to_beat_hours": {
         "hastily": 41.7,
         "normally": 90.9,
@@ -9821,7 +9817,7 @@
       "rating": 88.8,
       "critic_rating": 95.0,
       "total_rating": 91.9,
-      "total_rating_count": 247,
+      "total_rating_count": 248,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -9954,7 +9950,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 221,
+      "total_rating_count": 222,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -10115,7 +10111,7 @@
       "rating": 72.1,
       "critic_rating": 85.7,
       "total_rating": 78.9,
-      "total_rating_count": 197,
+      "total_rating_count": 198,
       "time_to_beat_hours": {
         "hastily": 3.0,
         "normally": 182.0,
@@ -10158,7 +10154,7 @@
       "rating": 88.6,
       "critic_rating": 93.0,
       "total_rating": 90.8,
-      "total_rating_count": 190,
+      "total_rating_count": 191,
       "time_to_beat_hours": {
         "normally": 39.5,
         "completely": 87.3
@@ -10242,10 +10238,10 @@
       ],
       "release_date": "2024-06-20",
       "release_ts": 1718841600,
-      "rating": 69.3,
+      "rating": 69.5,
       "critic_rating": 72.5,
-      "total_rating": 70.9,
-      "total_rating_count": 177,
+      "total_rating": 71.0,
+      "total_rating_count": 178,
       "time_to_beat_hours": null,
       "similar_ids": [
         202956
@@ -10433,48 +10429,6 @@
       "steam_checked_at": 1797956584
     },
     {
-      "id": 281275,
-      "name": "Buckshot Roulette",
-      "slug": "buckshot-roulette",
-      "summary": "Buckshot Roulette is an indie tabletop horror game that reimagines Russian roulette using a pump-action shotgun instead of a revolver. The player faces off against a computer-controlled opponent called \"The Dealer\" across three rounds, with consumable items introduced in later rounds that add strategic depth. The game features a single-player campaign and a multiplayer mode for up to four players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85h5.jpg",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows"
-      ],
-      "release_date": "2023-12-28",
-      "release_ts": 1703721600,
-      "rating": 77.4,
-      "critic_rating": 80.0,
-      "total_rating": 78.7,
-      "total_rating_count": 164,
-      "time_to_beat_hours": {
-        "hastily": 0.8,
-        "normally": 1.1,
-        "completely": 3.4
-      },
-      "similar_ids": [],
-      "steam_app_id": "2835570",
-      "steam_url": "https://store.steampowered.com/app/2835570",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1797423320",
-      "summary_zh": "用 12 號口徑霰彈槍玩俄羅斯輪盤。四人進入。一人離開。用你的性命賭一把運氣。祝你好運。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956592
-    },
-    {
       "id": 349524,
       "name": "Peak",
       "slug": "peak--1",
@@ -10580,7 +10534,7 @@
       "rating": 87.1,
       "critic_rating": 87.5,
       "total_rating": 87.3,
-      "total_rating_count": 160,
+      "total_rating_count": 161,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 13.9,
@@ -10917,7 +10871,7 @@
       "rating": 71.2,
       "critic_rating": 86.4,
       "total_rating": 78.8,
-      "total_rating_count": 140,
+      "total_rating_count": 141,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 13.3,
@@ -10944,6 +10898,49 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797968882
+    },
+    {
+      "id": 125633,
+      "name": "Crimson Desert Enhanced",
+      "slug": "crimson-desert-enhanced--1",
+      "summary": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Embark on a journey as the Greymane Kliff and restore what has been lost. Explore uncharted lands, fight against threats that stand in your way, and discover the wonders the world has in store.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2026-03-19",
+      "release_ts": 1773878400,
+      "rating": 86.6,
+      "critic_rating": 85.5,
+      "total_rating": 86.0,
+      "total_rating_count": 140,
+      "time_to_beat_hours": {
+        "hastily": 57.2,
+        "normally": 205.5,
+        "completely": 591.7
+      },
+      "similar_ids": [
+        279661,
+        115060
+      ],
+      "steam_app_id": "3321460",
+      "steam_url": "https://store.steampowered.com/app/3321460",
+      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
+      "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
+      "name_zh": "赤血沙漠：強化版",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968897
     },
     {
       "id": 217590,
@@ -11025,49 +11022,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797968892
-    },
-    {
-      "id": 125633,
-      "name": "Crimson Desert Enhanced",
-      "slug": "crimson-desert-enhanced--1",
-      "summary": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Embark on a journey as the Greymane Kliff and restore what has been lost. Explore uncharted lands, fight against threats that stand in your way, and discover the wonders the world has in store.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2026-03-19",
-      "release_ts": 1773878400,
-      "rating": 86.6,
-      "critic_rating": 85.5,
-      "total_rating": 86.0,
-      "total_rating_count": 139,
-      "time_to_beat_hours": {
-        "hastily": 57.2,
-        "normally": 205.5,
-        "completely": 591.7
-      },
-      "similar_ids": [
-        279661,
-        115060
-      ],
-      "steam_app_id": "3321460",
-      "steam_url": "https://store.steampowered.com/app/3321460",
-      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
-      "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
-      "name_zh": "赤血沙漠：強化版",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968897
     },
     {
       "id": 127346,
@@ -11428,7 +11382,7 @@
       "rating": 81.8,
       "critic_rating": 90.0,
       "total_rating": 85.9,
-      "total_rating_count": 120,
+      "total_rating_count": 122,
       "time_to_beat_hours": {
         "hastily": 18.5,
         "normally": 22.3,
@@ -11470,7 +11424,7 @@
       "rating": 72.6,
       "critic_rating": 82.0,
       "total_rating": 77.3,
-      "total_rating_count": 120,
+      "total_rating_count": 121,
       "time_to_beat_hours": {
         "normally": 6.2
       },
@@ -11675,7 +11629,7 @@
       "rating": 67.8,
       "critic_rating": 83.6,
       "total_rating": 75.7,
-      "total_rating_count": 110,
+      "total_rating_count": 111,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 64.7,
@@ -11954,6 +11908,51 @@
       "steam_checked_at": 1798141374
     },
     {
+      "id": 113360,
+      "name": "Hytale",
+      "slug": "hytale",
+      "summary": "Hytale combines the scope of a sandbox with the depth of a roleplaying game, immersing players in a procedurally generated world where teetering towers and deep dungeons promise rich rewards throughout their adventures. Hytale supports everything from block-by-block construction to scripting and minigame creation, delivered using easy to use and powerful tools.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc4t.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Adventure",
+        "Indie",
+        "Arcade"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2026-01-13",
+      "release_ts": 1768262400,
+      "rating": 89.3,
+      "critic_rating": 80.0,
+      "total_rating": 84.6,
+      "total_rating_count": 97,
+      "time_to_beat_hours": {
+        "hastily": 682.3,
+        "normally": 46.7,
+        "completely": 90.5
+      },
+      "similar_ids": [],
+      "steam_app_id": null,
+      "steam_url": null,
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 115060,
       "name": "Dragon's Dogma II",
       "slug": "dragons-dogma-ii",
@@ -11996,51 +11995,6 @@
       "steam_checked_at": 1798141378
     },
     {
-      "id": 113360,
-      "name": "Hytale",
-      "slug": "hytale",
-      "summary": "Hytale combines the scope of a sandbox with the depth of a roleplaying game, immersing players in a procedurally generated world where teetering towers and deep dungeons promise rich rewards throughout their adventures. Hytale supports everything from block-by-block construction to scripting and minigame creation, delivered using easy to use and powerful tools.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc4t.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Adventure",
-        "Indie",
-        "Arcade"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2026-01-13",
-      "release_ts": 1768262400,
-      "rating": 89.3,
-      "critic_rating": 80.0,
-      "total_rating": 84.7,
-      "total_rating_count": 96,
-      "time_to_beat_hours": {
-        "hastily": 682.3,
-        "normally": 46.7,
-        "completely": 90.5
-      },
-      "similar_ids": [],
-      "steam_app_id": null,
-      "steam_url": null,
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 166824,
       "name": "Indika",
       "slug": "indika",
@@ -12081,6 +12035,46 @@
       "steam_checked_at": 1798141382
     },
     {
+      "id": 405028,
+      "name": "Meccha Chameleon",
+      "slug": "meccha-chameleon--1",
+      "summary": "Paint yourself to blend in! \"Meccha Chameleon\" is a new-sensation hide-and-seek game where you paint your white body to mimic the stage. Spot, pose, and \"artistic skill\" are keys to survival. Deceive Seekers with techniques that put chameleons to shame! Supports public matches and streaming.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cr.jpg",
+      "genres": [
+        "Tactical",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-06-09",
+      "release_ts": 1780963200,
+      "rating": 68.0,
+      "critic_rating": 82.0,
+      "total_rating": 75.0,
+      "total_rating_count": 93,
+      "time_to_beat_hours": {
+        "hastily": 34004.7,
+        "normally": 25017.2,
+        "completely": 33338.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "4704690",
+      "steam_url": "https://store.steampowered.com/app/4704690",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798227641
+    },
+    {
       "id": 159029,
       "name": "XDefiant",
       "slug": "xdefiant",
@@ -12114,46 +12108,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": null
-    },
-    {
-      "id": 405028,
-      "name": "Meccha Chameleon",
-      "slug": "meccha-chameleon--1",
-      "summary": "Paint yourself to blend in! \"Meccha Chameleon\" is a new-sensation hide-and-seek game where you paint your white body to mimic the stage. Spot, pose, and \"artistic skill\" are keys to survival. Deceive Seekers with techniques that put chameleons to shame! Supports public matches and streaming.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cr.jpg",
-      "genres": [
-        "Tactical",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-06-09",
-      "release_ts": 1780963200,
-      "rating": 68.0,
-      "critic_rating": 82.0,
-      "total_rating": 75.0,
-      "total_rating_count": 92,
-      "time_to_beat_hours": {
-        "hastily": 34004.7,
-        "normally": 25017.2,
-        "completely": 33338.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "4704690",
-      "steam_url": "https://store.steampowered.com/app/4704690",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798227641
     },
     {
       "id": 204634,
@@ -12255,7 +12209,7 @@
       "rating": 56.0,
       "critic_rating": null,
       "total_rating": 56.0,
-      "total_rating_count": 89,
+      "total_rating_count": 90,
       "time_to_beat_hours": null,
       "similar_ids": [
         119277,
@@ -12295,7 +12249,7 @@
       "rating": 74.6,
       "critic_rating": 90.0,
       "total_rating": 82.3,
-      "total_rating_count": 89,
+      "total_rating_count": 90,
       "time_to_beat_hours": {
         "normally": 200.0
       },
@@ -12763,6 +12717,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 320137,
+      "name": "Cronos: The New Dawn",
+      "slug": "cronos-the-new-dawn",
+      "summary": "Cronos: The New Dawn is a pulse-pounding, third-person survival horror game that throws you into the heart of a deadly struggle against overwhelming foes, all while uncovering the mysteries of a twisted time travel story.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody1a.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "release_date": "2025-09-05",
+      "release_ts": 1757030400,
+      "rating": 75.3,
+      "critic_rating": 80.4,
+      "total_rating": 77.9,
+      "total_rating_count": 77,
+      "time_to_beat_hours": {
+        "hastily": 11.7,
+        "normally": 17.1,
+        "completely": 30.8
+      },
+      "similar_ids": [
+        38,
+        37,
+        4754,
+        1164,
+        103329
+      ],
+      "steam_app_id": "2101960",
+      "steam_url": "https://store.steampowered.com/app/2101960",
+      "epic_url": "https://store.epicgames.com/en-US/p/cronos-the-new-dawn-85b409",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header.jpg?t=1796315186",
+      "summary_zh": "全新生存恐怖體驗，盡在《時間旅者：重生曙光》。在殘酷的未來廢土世界求生，對抗夢魘般的融合怪物，穿梭時空收割靈魂，同時探尋那場讓人類毀滅的末日災變起源。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798313650
+    },
+    {
       "id": 217623,
       "name": "Like a Dragon: Infinite Wealth",
       "slug": "like-a-dragon-infinite-wealth",
@@ -12806,53 +12808,49 @@
       "steam_checked_at": 1798313646
     },
     {
-      "id": 320137,
-      "name": "Cronos: The New Dawn",
-      "slug": "cronos-the-new-dawn",
-      "summary": "Cronos: The New Dawn is a pulse-pounding, third-person survival horror game that throws you into the heart of a deadly struggle against overwhelming foes, all while uncovering the mysteries of a twisted time travel story.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody1a.jpg",
+      "id": 262529,
+      "name": "Little Nightmares III",
+      "slug": "little-nightmares-iii--1",
+      "summary": "Embark on a new adventure in the unique world of Little Nightmares.\n\nIn Little Nightmares III, you follow the journey of Low & Alone, as they search for a path that could lead them out of the Nowhere.\n\nTrapped within the Spiral, a cluster of disturbing places, the two friends will have to work together to survive in a dangerous world full of delusions and escape the grasp of an even greater threat lurking in the shadows.\n\nFor the first time in the franchise, face your childhood fears together with a friend using online co-op, or solo with an AI companion.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa171.jpg",
       "genres": [
-        "Shooter",
+        "Platform",
         "Puzzle",
         "Adventure"
       ],
       "platforms": [
-        "linux",
         "windows"
       ],
-      "release_date": "2025-09-05",
-      "release_ts": 1757030400,
-      "rating": 75.3,
-      "critic_rating": 80.4,
-      "total_rating": 77.9,
+      "release_date": "2025-10-10",
+      "release_ts": 1760054400,
+      "rating": 67.6,
+      "critic_rating": 74.6,
+      "total_rating": 71.1,
       "total_rating_count": 76,
       "time_to_beat_hours": {
-        "hastily": 11.7,
-        "normally": 17.1,
-        "completely": 30.8
+        "hastily": 5.0,
+        "normally": 6.2,
+        "completely": 13.0
       },
       "similar_ids": [
-        38,
-        37,
-        4754,
-        1164,
-        103329,
-        1377
+        115289,
+        222343,
+        191435
       ],
-      "steam_app_id": "2101960",
-      "steam_url": "https://store.steampowered.com/app/2101960",
-      "epic_url": "https://store.epicgames.com/en-US/p/cronos-the-new-dawn-85b409",
+      "steam_app_id": "1392860",
+      "steam_url": "https://store.steampowered.com/app/1392860",
+      "epic_url": null,
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header.jpg?t=1796315186",
-      "summary_zh": "全新生存恐怖體驗，盡在《時間旅者：重生曙光》。在殘酷的未來廢土世界求生，對抗夢魘般的融合怪物，穿梭時空收割靈魂，同時探尋那場讓人類毀滅的末日災變起源。",
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/08203a78705a88be83670a848f47a5c55cad35cd/header_tchinese.jpg?t=1790849221",
+      "summary_zh": "《小小夢魘3》為懸疑冒險遊戲。你將循著小洛以及小寂的旅程，尋找一條走出「虛無之地」的路。 與好友線上合作或是與AI同伴一起解謎，逃離這個夢魘般的世界。",
+      "name_zh": "小小夢魘3",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1798313650
+      "steam_checked_at": 1798400150
     },
     {
       "id": 284721,
@@ -12972,51 +12970,6 @@
       "steam_checked_at": 1798313661
     },
     {
-      "id": 262529,
-      "name": "Little Nightmares III",
-      "slug": "little-nightmares-iii--1",
-      "summary": "Embark on a new adventure in the unique world of Little Nightmares.\n\nIn Little Nightmares III, you follow the journey of Low & Alone, as they search for a path that could lead them out of the Nowhere.\n\nTrapped within the Spiral, a cluster of disturbing places, the two friends will have to work together to survive in a dangerous world full of delusions and escape the grasp of an even greater threat lurking in the shadows.\n\nFor the first time in the franchise, face your childhood fears together with a friend using online co-op, or solo with an AI companion.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa171.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-10-10",
-      "release_ts": 1760054400,
-      "rating": 67.6,
-      "critic_rating": 74.6,
-      "total_rating": 71.1,
-      "total_rating_count": 75,
-      "time_to_beat_hours": {
-        "hastily": 5.0,
-        "normally": 6.2,
-        "completely": 13.0
-      },
-      "similar_ids": [
-        115289,
-        222343,
-        191435
-      ],
-      "steam_app_id": "1392860",
-      "steam_url": "https://store.steampowered.com/app/1392860",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 214394,
       "name": "Dune: Awakening",
       "slug": "dune-awakening",
@@ -13048,17 +13001,17 @@
       "steam_app_id": "1172710",
       "steam_url": "https://store.steampowered.com/app/1172710",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1797868535",
+      "summary_zh": "在《Dune: Awakening》這款史詩級開放世界生存冒險中，探索有史以來最身歷其境的厄拉科斯。精通慢刃、甩開沙蟲、打造撲翼機、建立家園，與好友同行或獨自一人，揭開一段電影般的劇情。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400155
     },
     {
       "id": 194558,
@@ -13093,17 +13046,17 @@
       "steam_app_id": "4732690",
       "steam_url": "https://store.steampowered.com/app/4732690",
       "epic_url": "https://store.epicgames.com/en-US/p/arknightsendfield-f0f167",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/5760c918b0445cf1f338060122808850452c1087/header_tchinese.jpg?t=1797562003",
+      "summary_zh": "《明日方舟：終末地》是一款由Gryphline推出的3D即時策略RPG。玩家將作為終末地工業的管理員，探索塔衛二，保衛和拓展人類文明的邊疆。",
+      "name_zh": "明日方舟：終末地",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400159
     },
     {
       "id": 250621,
@@ -13136,17 +13089,17 @@
       "steam_app_id": "2420660",
       "steam_url": "https://store.steampowered.com/app/2420660",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg?t=1771587898",
+      "summary_zh": "感受動人心弦的故事，瞭解女子與一隻高貴的狼所建立起的畢生羈絆，一起在迅速消逝的世界裡展開精彩冒險。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400163
     },
     {
       "id": 403310,
@@ -13174,17 +13127,17 @@
       "steam_app_id": "4435490",
       "steam_url": "https://store.steampowered.com/app/4435490",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/f3c9d9d7793ad9259f34e6d671aca97dd35e4ab7/header_tchinese.jpg?t=1797360964",
+      "summary_zh": "在《決勝時刻®：現代戰爭® 4》中，朝鮮半島爆發戰爭，北韓發動全面入侵，世界局勢瀕臨失控。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400168
     },
     {
       "id": 250634,
@@ -13215,17 +13168,17 @@
       "steam_app_id": "2417610",
       "steam_url": "https://store.steampowered.com/app/2417610",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417610/05c97cbcd0cfc27c8ed6c7fc6d81e0995aa2a7d4/header.jpg?t=1762249119",
+      "summary_zh": "全部故事的起點。 以2004年推出的「METAL GEAR SOLID 3 SNAKE EATER」為範本的重製版作品。 在維持原作劇情與世界觀的同時，透過最新的畫面與富立體感的音效表現，享受在叢林中的極致求生匿蹤動作體驗。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400172
     },
     {
       "id": 305157,
@@ -13260,17 +13213,55 @@
       "steam_app_id": "2582320",
       "steam_url": "https://store.steampowered.com/app/2582320",
       "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
+      "summary_zh": "在三個好朋友相聚的最後一個晚上，他們一起踏上了最後一次冒險之旅。回放充滿回憶的混音帶，重溫一代人的原聲音樂。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798400177
+    },
+    {
+      "id": 250630,
+      "name": "Marathon",
+      "slug": "marathon--2",
+      "summary": "A PvP-focused extraction shooter set on the mysterious planet of Tau Ceti IV, Marathon will see players inhabit the bodies of Runners, cybernetic mercenaries who have been designed to survive the planet’s harsh environments and explore the lost colony that once inhabited Tau Ceti’s surface. Players will engage solo or in crews of three, searching for mysterious alien artifacts, as well as for valuable loot and new weapons and gear that they can add to their collection.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwbh.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-03-05",
+      "release_ts": 1772668800,
+      "rating": 70.3,
+      "critic_rating": 87.3,
+      "total_rating": 78.8,
+      "total_rating_count": 68,
+      "time_to_beat_hours": null,
+      "similar_ids": [
+        1877,
+        250616
+      ],
+      "steam_app_id": "3065800",
+      "steam_url": "https://store.steampowered.com/app/3065800",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/9a880a170e21afdb22eb24c113cd10107236da86/header_tchinese.jpg?t=1797357696",
+      "summary_zh": "一個超越生命與自我的世界。將你的意識下載至Bungie這款科幻射擊多人遊戲的生物模控軀殼中。無論是組隊還是單人行動，都能在天倉五IV展開戰鬥、探索，並迎戰恐怖威脅。每次疾行，都是一次超越前一具軀殼極限的機會。",
+      "name_zh": "失落星船：馬拉松",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798400182
     }
   ]
 }
