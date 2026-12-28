@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:36:35.331763+00:00",
+  "updated_at": "2026-12-28T19:47:36.947248+00:00",
   "count": 299,
   "games": [
     {
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4587,
+      "total_rating_count": 4588,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.4,
@@ -127,17 +127,17 @@
       "steam_app_id": "620",
       "steam_url": "https://store.steampowered.com/app/620",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+      "summary_zh": "「永久測試行動計畫」已經擴大，您現在可以設計合作遊戲謎題給您和您的好友！",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487211
     },
     {
       "id": 472,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4423,
+      "total_rating_count": 4424,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -174,17 +174,17 @@
       "steam_app_id": "72850",
       "steam_url": "https://store.steampowered.com/app/72850",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/72850/header.jpg?t=1788199504",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487215
     },
     {
       "id": 732,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4182,
+      "total_rating_count": 4183,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -221,17 +221,17 @@
       "steam_app_id": "12250",
       "steam_url": "https://store.steampowered.com/app/12250",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12250/header.jpg?t=1740751267",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487220
     },
     {
       "id": 71,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4100,
+      "total_rating_count": 4101,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 4.0,
@@ -271,17 +271,17 @@
       "steam_app_id": "52003",
       "steam_url": "https://store.steampowered.com/app/400",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "has_demo": true,
+      "demo_appid": "410",
+      "demo_url": "https://store.steampowered.com/app/410/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554",
+      "summary_zh": "Portal™ 是 Valve 新的單人遊戲。Portal 的場景為神秘的「光圈科學實驗室」，它已被譽為目前最富創意的新遊戲，將會帶給玩家好幾個小時的獨特遊戲體驗。 該遊戲是設計用於改變玩家在既定環境下處理、操作及猜測潛在可能性的方式；類似在任何既定狀態之下使用 Half-Life® 2 重力槍來運用物體的創舉。 玩家們必需要透過開啟傳送門移動物體及自己本身，以解開謎題與應付各項挑戰。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487225
     },
     {
       "id": 25076,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4021,
+      "total_rating_count": 4023,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -315,17 +315,17 @@
       "steam_app_id": "1174180",
       "steam_url": "https://store.steampowered.com/app/1174180",
       "epic_url": "https://store.epicgames.com/en-US/p/red-dead-redemption-2",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "summary_zh": "亞瑟．摩根與范特林幫派是逃亡中的亡命之徒。遭到聯邦探員與賞金獵人群起追捕的他們為了生存，必須一路劫掠與戰鬥，跨越整個蠻荒腹地。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487230
     },
     {
       "id": 19560,
@@ -346,7 +346,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.0,
-      "total_rating_count": 3721,
+      "total_rating_count": 3722,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -362,17 +362,17 @@
       "steam_app_id": "1593500",
       "steam_url": "https://store.steampowered.com/app/1593500",
       "epic_url": "https://www.epicgames.com/store/p/god-of-war",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+      "summary_zh": "向奧林匹斯諸神尋求復仇後已過多年，克雷多斯現在居住於北歐神話的眾神和怪物國度裡，過著凡人的生活。在這個嚴酷無情的世界，他必須為了生存而奮鬥……並將此生存之道傳授給自己的兒子。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487235
     },
     {
       "id": 233,
@@ -393,7 +393,7 @@
       "rating": 90.3,
       "critic_rating": 79.1,
       "total_rating": 84.7,
-      "total_rating_count": 3527,
+      "total_rating_count": 3529,
       "time_to_beat_hours": {
         "hastily": 8.8,
         "normally": 13.6,
@@ -408,17 +408,17 @@
       "steam_app_id": "220",
       "steam_url": "https://store.steampowered.com/app/220",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
+      "has_demo": true,
+      "demo_appid": "219",
+      "demo_url": "https://store.steampowered.com/app/219/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545",
+      "summary_zh": "高登．弗里曼自沉睡中甦醒，發現自己置身於被佔領的都市 17 號城。已無退路的人類在高登與艾莉克絲．凡斯的帶領之下進行反抗行動。 體驗第一人稱射擊遊戲的里程碑，在這個沉浸式世界中突破物理極限並進行血脈賁張的戰鬥。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487240
     },
     {
       "id": 127,
@@ -439,7 +439,7 @@
       "rating": 86.7,
       "critic_rating": 90.2,
       "total_rating": 88.5,
-      "total_rating_count": 3279,
+      "total_rating_count": 3280,
       "time_to_beat_hours": {
         "hastily": 20.4,
         "normally": 24.6,
@@ -456,17 +456,17 @@
       "steam_app_id": "33230",
       "steam_url": "https://store.steampowered.com/app/33230",
       "epic_url": "https://store.epicgames.com/en-US/p/assassins-creed-2",
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33230/header.jpg?t=1794343819",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487245
     },
     {
       "id": 20,
@@ -489,7 +489,7 @@
       "rating": 86.7,
       "critic_rating": 92.6,
       "total_rating": 89.7,
-      "total_rating_count": 3273,
+      "total_rating_count": 3275,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.8,
@@ -506,17 +506,17 @@
       "steam_app_id": "7670",
       "steam_url": "https://store.steampowered.com/app/7670",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
+      "has_demo": true,
+      "demo_appid": "7710",
+      "demo_url": "https://store.steampowered.com/app/7710/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487250
     },
     {
       "id": 733,
@@ -539,7 +539,7 @@
       "rating": 87.3,
       "critic_rating": 93.8,
       "total_rating": 90.6,
-      "total_rating_count": 3237,
+      "total_rating_count": 3238,
       "time_to_beat_hours": {
         "hastily": 454.5,
         "normally": 124.4,
@@ -554,17 +554,17 @@
       "steam_app_id": "12110",
       "steam_url": "https://store.steampowered.com/app/12110",
       "epic_url": null,
-      "has_demo": null,
+      "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12110/header.jpg?t=1634144465",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": null
+      "steam_checked_at": 1798487255
     },
     {
       "id": 231,
@@ -587,7 +587,7 @@
       "rating": 88.4,
       "critic_rating": 80.0,
       "total_rating": 84.2,
-      "total_rating_count": 2981,
+      "total_rating_count": 2984,
       "time_to_beat_hours": {
         "hastily": 7.5,
         "normally": 11.8,
@@ -729,7 +729,7 @@
       "rating": 85.6,
       "critic_rating": 93.2,
       "total_rating": 89.4,
-      "total_rating_count": 2730,
+      "total_rating_count": 2731,
       "time_to_beat_hours": {
         "hastily": 12.9,
         "normally": 16.4,
@@ -963,7 +963,7 @@
       "rating": 87.1,
       "critic_rating": 81.9,
       "total_rating": 84.5,
-      "total_rating_count": 2479,
+      "total_rating_count": 2480,
       "time_to_beat_hours": {
         "hastily": 21.1,
         "normally": 52.7,
@@ -1014,7 +1014,7 @@
       "rating": 81.5,
       "critic_rating": 84.6,
       "total_rating": 83.1,
-      "total_rating_count": 2428,
+      "total_rating_count": 2430,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.7,
@@ -1111,7 +1111,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2315,
+      "total_rating_count": 2316,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -1205,7 +1205,7 @@
       "rating": 85.2,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2125,
+      "total_rating_count": 2127,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1960,
+      "total_rating_count": 1961,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1387,7 +1387,7 @@
       "rating": 84.9,
       "critic_rating": 84.8,
       "total_rating": 84.8,
-      "total_rating_count": 1949,
+      "total_rating_count": 1950,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 16.1,
@@ -1491,8 +1491,8 @@
         "completely": 20.8
       },
       "similar_ids": [
-        8263,
-        11737
+        11737,
+        8263
       ],
       "steam_app_id": "319630",
       "steam_url": "https://store.steampowered.com/app/319630",
@@ -1537,7 +1537,8 @@
       },
       "similar_ids": [
         498,
-        1877
+        1877,
+        142
       ],
       "steam_app_id": "49520",
       "steam_url": "https://store.steampowered.com/app/49520",
@@ -1817,8 +1818,8 @@
       "similar_ids": [
         1266,
         537,
-        8263,
         113,
+        8263,
         5606,
         127
       ],
@@ -1900,7 +1901,7 @@
       "rating": 83.3,
       "critic_rating": 89.1,
       "total_rating": 86.2,
-      "total_rating_count": 1803,
+      "total_rating_count": 1804,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.5,
@@ -2092,7 +2093,7 @@
       "rating": 85.9,
       "critic_rating": 84.4,
       "total_rating": 85.1,
-      "total_rating_count": 1771,
+      "total_rating_count": 1772,
       "time_to_beat_hours": {
         "hastily": 10.3,
         "normally": 13.3,
@@ -2183,7 +2184,7 @@
       "rating": 83.4,
       "critic_rating": 75.2,
       "total_rating": 79.3,
-      "total_rating_count": 1720,
+      "total_rating_count": 1722,
       "time_to_beat_hours": {
         "hastily": 32.8,
         "normally": 72.7,
@@ -2230,7 +2231,7 @@
       "rating": 95.3,
       "critic_rating": 94.5,
       "total_rating": 94.9,
-      "total_rating_count": 1719,
+      "total_rating_count": 1721,
       "time_to_beat_hours": {
         "hastily": 125.8,
         "normally": 131.7,
@@ -2344,6 +2345,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 730,
+      "name": "Grand Theft Auto III",
+      "slug": "grand-theft-auto-iii",
+      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
+      "genres": [
+        "Shooter",
+        "Racing",
+        "Simulator",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2001-10-22",
+      "release_ts": 1003708800,
+      "rating": 84.3,
+      "critic_rating": 95.0,
+      "total_rating": 89.7,
+      "total_rating_count": 1651,
+      "time_to_beat_hours": {
+        "normally": 18.7,
+        "completely": 38.6
+      },
+      "similar_ids": [
+        731,
+        1267,
+        733,
+        732,
+        5503
+      ],
+      "steam_app_id": "12100",
+      "steam_url": "https://store.steampowered.com/app/12100",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1331,
       "name": "Limbo",
       "slug": "limbo",
@@ -2378,54 +2427,6 @@
       "steam_app_id": "48000",
       "steam_url": "https://store.steampowered.com/app/48000",
       "epic_url": "https://www.epicgames.com/store/p/limbo",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 730,
-      "name": "Grand Theft Auto III",
-      "slug": "grand-theft-auto-iii",
-      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
-      "genres": [
-        "Shooter",
-        "Racing",
-        "Simulator",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2001-10-22",
-      "release_ts": 1003708800,
-      "rating": 84.3,
-      "critic_rating": 95.0,
-      "total_rating": 89.7,
-      "total_rating_count": 1650,
-      "time_to_beat_hours": {
-        "normally": 18.7,
-        "completely": 38.6
-      },
-      "similar_ids": [
-        731,
-        1267,
-        733,
-        732,
-        5503
-      ],
-      "steam_app_id": "12100",
-      "steam_url": "https://store.steampowered.com/app/12100",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2815,7 +2816,7 @@
       "rating": 90.3,
       "critic_rating": 93.7,
       "total_rating": 92.0,
-      "total_rating_count": 1515,
+      "total_rating_count": 1516,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 38.8,
@@ -2909,7 +2910,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1478,
+      "total_rating_count": 1479,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -3325,7 +3326,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1342,
+      "total_rating_count": 1343,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3459,7 +3460,7 @@
       "rating": 87.9,
       "critic_rating": null,
       "total_rating": 87.9,
-      "total_rating_count": 1273,
+      "total_rating_count": 1275,
       "time_to_beat_hours": null,
       "similar_ids": [
         740
@@ -3543,7 +3544,7 @@
       "rating": 77.0,
       "critic_rating": 81.7,
       "total_rating": 79.4,
-      "total_rating_count": 1265,
+      "total_rating_count": 1266,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 17.9,
@@ -3724,7 +3725,7 @@
       "rating": 90.8,
       "critic_rating": 94.6,
       "total_rating": 92.7,
-      "total_rating_count": 1242,
+      "total_rating_count": 1243,
       "time_to_beat_hours": {
         "hastily": 22.1,
         "normally": 38.4,
@@ -3818,7 +3819,7 @@
       "rating": 78.8,
       "critic_rating": 79.3,
       "total_rating": 79.0,
-      "total_rating_count": 1228,
+      "total_rating_count": 1229,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 4.7,
@@ -3864,7 +3865,7 @@
       "rating": 82.0,
       "critic_rating": 88.6,
       "total_rating": 85.3,
-      "total_rating_count": 1227,
+      "total_rating_count": 1228,
       "time_to_beat_hours": {
         "hastily": 13.2,
         "normally": 26.4,
@@ -3905,7 +3906,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1224,
+      "total_rating_count": 1225,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -4208,6 +4209,53 @@
       "steam_checked_at": null
     },
     {
+      "id": 960,
+      "name": "Max Payne 3",
+      "slug": "max-payne-3",
+      "summary": "Max Payne 3 is a third-person shooter in which the player assumes the role of its titular character, Max Payne. A new feature to the series, introduced in Max Payne 3, is the cover system, which allows players to gain a tactical advantage, and avoid taking damage from enemies. To progress through the linear story, players take on enemies throughout levels. The game features interactive cutscenes which transition seamlessly into continuing gameplay; there are no loading screens across gameplay and cutscenes.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mjo.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2012-05-15",
+      "release_ts": 1337040000,
+      "rating": 82.0,
+      "critic_rating": 89.3,
+      "total_rating": 85.7,
+      "total_rating_count": 1185,
+      "time_to_beat_hours": {
+        "hastily": 10.6,
+        "normally": 12.0,
+        "completely": 22.0
+      },
+      "similar_ids": [
+        109,
+        1377,
+        529,
+        18,
+        40,
+        1020
+      ],
+      "steam_app_id": "204100",
+      "steam_url": "https://store.steampowered.com/app/204100",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 866,
       "name": "Sid Meier's Civilization V",
       "slug": "sid-meier-s-civilization-v",
@@ -4237,53 +4285,6 @@
       "similar_ids": [],
       "steam_app_id": "8930",
       "steam_url": "https://store.steampowered.com/app/8930",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 960,
-      "name": "Max Payne 3",
-      "slug": "max-payne-3",
-      "summary": "Max Payne 3 is a third-person shooter in which the player assumes the role of its titular character, Max Payne. A new feature to the series, introduced in Max Payne 3, is the cover system, which allows players to gain a tactical advantage, and avoid taking damage from enemies. To progress through the linear story, players take on enemies throughout levels. The game features interactive cutscenes which transition seamlessly into continuing gameplay; there are no loading screens across gameplay and cutscenes.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mjo.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2012-05-15",
-      "release_ts": 1337040000,
-      "rating": 82.0,
-      "critic_rating": 89.3,
-      "total_rating": 85.7,
-      "total_rating_count": 1184,
-      "time_to_beat_hours": {
-        "hastily": 10.6,
-        "normally": 12.0,
-        "completely": 22.0
-      },
-      "similar_ids": [
-        109,
-        1377,
-        529,
-        18,
-        40,
-        1020
-      ],
-      "steam_app_id": "204100",
-      "steam_url": "https://store.steampowered.com/app/204100",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -4499,7 +4500,7 @@
       "rating": 80.9,
       "critic_rating": 87.0,
       "total_rating": 83.9,
-      "total_rating_count": 1133,
+      "total_rating_count": 1134,
       "time_to_beat_hours": {
         "hastily": 24.0,
         "normally": 14.3,
@@ -4790,11 +4791,11 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1091,
+      "total_rating_count": 1092,
       "time_to_beat_hours": {
-        "hastily": 25.4,
-        "normally": 67.5,
-        "completely": 770.0
+        "hastily": 28.8,
+        "normally": 69.9,
+        "completely": 702.0
       },
       "similar_ids": [
         3225,
@@ -4946,6 +4947,55 @@
       "steam_checked_at": null
     },
     {
+      "id": 43,
+      "name": "Deus Ex: Human Revolution",
+      "slug": "deus-ex-human-revolution",
+      "summary": "In Deus Ex: Human Revolution you play Adam Jensen, a security specialist, handpicked to oversee the defense of one of America's most experimental biotechnology firms. But when a black ops team breaks in and kills the scientists you were hired to protect, everything you thought you knew about your job changes. At a time when scientific advancements are routinely turning athletes, soldiers and spies into super-enhanced beings, someone is working very hard to ensure mankind's evolution follows a particular path. You need to discover why - because the decisions you take and the choices you make will be the only things that can determine mankind's future.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rd2.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Role-playing (RPG)"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2011-08-23",
+      "release_ts": 1314057600,
+      "rating": 84.4,
+      "critic_rating": 92.1,
+      "total_rating": 88.2,
+      "total_rating_count": 1065,
+      "time_to_beat_hours": {
+        "hastily": 16.1,
+        "normally": 40.3,
+        "completely": 56.0
+      },
+      "similar_ids": [
+        41,
+        538,
+        40,
+        16,
+        960,
+        20
+      ],
+      "steam_app_id": "28050",
+      "steam_url": "https://store.steampowered.com/app/28050/",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 109,
       "name": "L.A. Noire",
       "slug": "l-a-noire",
@@ -4979,55 +5029,6 @@
       ],
       "steam_app_id": "110800",
       "steam_url": "https://store.steampowered.com/app/110800",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 43,
-      "name": "Deus Ex: Human Revolution",
-      "slug": "deus-ex-human-revolution",
-      "summary": "In Deus Ex: Human Revolution you play Adam Jensen, a security specialist, handpicked to oversee the defense of one of America's most experimental biotechnology firms. But when a black ops team breaks in and kills the scientists you were hired to protect, everything you thought you knew about your job changes. At a time when scientific advancements are routinely turning athletes, soldiers and spies into super-enhanced beings, someone is working very hard to ensure mankind's evolution follows a particular path. You need to discover why - because the decisions you take and the choices you make will be the only things that can determine mankind's future.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rd2.jpg",
-      "genres": [
-        "Shooter",
-        "Puzzle",
-        "Role-playing (RPG)"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2011-08-23",
-      "release_ts": 1314057600,
-      "rating": 84.4,
-      "critic_rating": 92.1,
-      "total_rating": 88.2,
-      "total_rating_count": 1064,
-      "time_to_beat_hours": {
-        "hastily": 16.1,
-        "normally": 40.3,
-        "completely": 56.0
-      },
-      "similar_ids": [
-        41,
-        538,
-        40,
-        16,
-        960,
-        20
-      ],
-      "steam_app_id": "28050",
-      "steam_url": "https://store.steampowered.com/app/28050/",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -5103,7 +5104,7 @@
       "rating": 81.3,
       "critic_rating": 83.0,
       "total_rating": 82.2,
-      "total_rating_count": 1046,
+      "total_rating_count": 1047,
       "time_to_beat_hours": {
         "hastily": 10.4,
         "normally": 13.1,
@@ -5151,7 +5152,7 @@
       "rating": 70.9,
       "critic_rating": 82.6,
       "total_rating": 76.8,
-      "total_rating_count": 1040,
+      "total_rating_count": 1041,
       "time_to_beat_hours": {
         "hastily": 3839.3,
         "normally": 298.0,
@@ -5200,9 +5201,7 @@
       "total_rating": 83.0,
       "total_rating_count": 1040,
       "time_to_beat_hours": null,
-      "similar_ids": [
-        289
-      ],
+      "similar_ids": [],
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
@@ -5370,7 +5369,7 @@
       "rating": 83.6,
       "critic_rating": 87.0,
       "total_rating": 85.3,
-      "total_rating_count": 1026,
+      "total_rating_count": 1027,
       "time_to_beat_hours": {
         "hastily": 1.1,
         "normally": 2.5,
@@ -5486,6 +5485,53 @@
       "steam_checked_at": null
     },
     {
+      "id": 625,
+      "name": "Call of Duty: World at War",
+      "slug": "call-of-duty-world-at-war",
+      "summary": "Call of Duty: World at War is a first-person shooter set during World War II, focusing on the Pacific and Eastern Front theaters. The single-player campaign follows two perspectives: U.S. Marine Private C. Miller fighting against the Imperial Japanese Army across islands in the Pacific, and Soviet Red Army Private Dimitri Petrenko advancing from Stalingrad to Berlin.\n\nThe game features more graphic violence than previous entries in the series, including limb dismemberment and destructible environments. Multiplayer retains the leveling, perk, and killstreak systems from Call of Duty 4: Modern Warfare. The game also introduced the cooperative Nazi Zombies survival mode, in which up to four players fight increasingly difficult waves of undead while purchasing weapons and unlocking new areas.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wl8.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2008-11-11",
+      "release_ts": 1226361600,
+      "rating": 75.3,
+      "critic_rating": 80.0,
+      "total_rating": 77.6,
+      "total_rating_count": 1003,
+      "time_to_beat_hours": {
+        "hastily": 8.3,
+        "normally": 13.0,
+        "completely": 21.7
+      },
+      "similar_ids": [
+        623,
+        622,
+        545,
+        1122,
+        621,
+        979
+      ],
+      "steam_app_id": "10090",
+      "steam_url": "https://store.steampowered.com/app/10090",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 103329,
       "name": "Control",
       "slug": "control",
@@ -5505,7 +5551,7 @@
       "total_rating": 83.3,
       "total_rating_count": 1002,
       "time_to_beat_hours": {
-        "hastily": 13.5,
+        "hastily": 12.0,
         "normally": 21.3,
         "completely": 31.1
       },
@@ -5518,53 +5564,6 @@
       "steam_app_id": "870780",
       "steam_url": "https://store.steampowered.com/app/870780",
       "epic_url": "https://store.epicgames.com/en-US/p/control",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 625,
-      "name": "Call of Duty: World at War",
-      "slug": "call-of-duty-world-at-war",
-      "summary": "Call of Duty: World at War is a first-person shooter set during World War II, focusing on the Pacific and Eastern Front theaters. The single-player campaign follows two perspectives: U.S. Marine Private C. Miller fighting against the Imperial Japanese Army across islands in the Pacific, and Soviet Red Army Private Dimitri Petrenko advancing from Stalingrad to Berlin.\n\nThe game features more graphic violence than previous entries in the series, including limb dismemberment and destructible environments. Multiplayer retains the leveling, perk, and killstreak systems from Call of Duty 4: Modern Warfare. The game also introduced the cooperative Nazi Zombies survival mode, in which up to four players fight increasingly difficult waves of undead while purchasing weapons and unlocking new areas.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wl8.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2008-11-11",
-      "release_ts": 1226361600,
-      "rating": 75.3,
-      "critic_rating": 80.0,
-      "total_rating": 77.6,
-      "total_rating_count": 1002,
-      "time_to_beat_hours": {
-        "hastily": 8.3,
-        "normally": 13.0,
-        "completely": 21.7
-      },
-      "similar_ids": [
-        623,
-        622,
-        545,
-        1122,
-        621,
-        979
-      ],
-      "steam_app_id": "10090",
-      "steam_url": "https://store.steampowered.com/app/10090",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -5733,7 +5732,7 @@
       "rating": 84.8,
       "critic_rating": 86.9,
       "total_rating": 85.8,
-      "total_rating_count": 958,
+      "total_rating_count": 959,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 17.6,
@@ -5870,7 +5869,7 @@
       "rating": 85.9,
       "critic_rating": 84.4,
       "total_rating": 85.2,
-      "total_rating_count": 938,
+      "total_rating_count": 937,
       "time_to_beat_hours": {
         "hastily": 36.4,
         "normally": 62.1,
@@ -6189,7 +6188,7 @@
       "rating": 82.8,
       "critic_rating": 80.0,
       "total_rating": 81.4,
-      "total_rating_count": 912,
+      "total_rating_count": 913,
       "time_to_beat_hours": {
         "hastily": 54.5,
         "normally": 170.0,
@@ -6409,7 +6408,7 @@
       "rating": 83.2,
       "critic_rating": 88.9,
       "total_rating": 86.0,
-      "total_rating_count": 889,
+      "total_rating_count": 890,
       "time_to_beat_hours": {
         "hastily": 4.9,
         "normally": 7.2,
@@ -6482,6 +6481,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 56,
+      "name": "The Elder Scrolls III: Morrowind",
+      "slug": "the-elder-scrolls-iii-morrowind",
+      "summary": "The Elder Scrolls III: Morrowind is an open-world first-person role-playing game and the third main entry in The Elder Scrolls series. Set on the island of Vvardenfell in the province of Morrowind, the player arrives as a released prisoner and becomes involved in the political and religious conflicts of the Dunmer people. Gameplay combines freeform exploration, real-time combat, and character customization across a vast landscape of ashlands, swamps, and volcanic terrain, with a main quest centered on an ancient prophecy.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2knd.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2002-05-01",
+      "release_ts": 1020211200,
+      "rating": 85.4,
+      "critic_rating": 63.2,
+      "total_rating": 74.3,
+      "total_rating_count": 869,
+      "time_to_beat_hours": {
+        "hastily": 25.0,
+        "normally": 89.7,
+        "completely": 310.0
+      },
+      "similar_ids": [
+        59,
+        472,
+        116,
+        16
+      ],
+      "steam_app_id": "22320",
+      "steam_url": "https://store.steampowered.com/app/22320",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 8263,
       "name": "Assassin's Creed Syndicate",
       "slug": "assassins-creed-syndicate",
@@ -6514,51 +6558,6 @@
       "steam_app_id": "368500",
       "steam_url": "https://store.steampowered.com/app/368500",
       "epic_url": "https://www.epicgames.com/store/p/assassins-creed-syndicate",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 56,
-      "name": "The Elder Scrolls III: Morrowind",
-      "slug": "the-elder-scrolls-iii-morrowind",
-      "summary": "The Elder Scrolls III: Morrowind is an open-world first-person role-playing game and the third main entry in The Elder Scrolls series. Set on the island of Vvardenfell in the province of Morrowind, the player arrives as a released prisoner and becomes involved in the political and religious conflicts of the Dunmer people. Gameplay combines freeform exploration, real-time combat, and character customization across a vast landscape of ashlands, swamps, and volcanic terrain, with a main quest centered on an ancient prophecy.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2knd.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2002-05-01",
-      "release_ts": 1020211200,
-      "rating": 85.4,
-      "critic_rating": 63.2,
-      "total_rating": 74.3,
-      "total_rating_count": 868,
-      "time_to_beat_hours": {
-        "hastily": 25.0,
-        "normally": 89.7,
-        "completely": 310.0
-      },
-      "similar_ids": [
-        59,
-        472,
-        116,
-        16
-      ],
-      "steam_app_id": "22320",
-      "steam_url": "https://store.steampowered.com/app/22320",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -6678,7 +6677,7 @@
       "rating": 79.7,
       "critic_rating": 81.1,
       "total_rating": 80.4,
-      "total_rating_count": 862,
+      "total_rating_count": 863,
       "time_to_beat_hours": {
         "hastily": 8.5,
         "normally": 10.1,
@@ -6906,7 +6905,7 @@
       "rating": 86.3,
       "critic_rating": 90.5,
       "total_rating": 88.4,
-      "total_rating_count": 846,
+      "total_rating_count": 847,
       "time_to_beat_hours": {
         "normally": 30.5,
         "completely": 36.2
@@ -7127,7 +7126,7 @@
       "rating": 84.8,
       "critic_rating": 85.8,
       "total_rating": 85.3,
-      "total_rating_count": 829,
+      "total_rating_count": 830,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 20.4,
@@ -7446,7 +7445,7 @@
       "rating": 83.0,
       "critic_rating": 70.0,
       "total_rating": 76.5,
-      "total_rating_count": 781,
+      "total_rating_count": 782,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.0,
@@ -7605,6 +7604,48 @@
       "steam_checked_at": null
     },
     {
+      "id": 9174,
+      "name": "Little Nightmares",
+      "slug": "little-nightmares",
+      "summary": "Little Nightmares is a puzzle-platform horror adventure game developed by Tarsier Studios and published by Bandai Namco Entertainment. Set in a mysterious world, Little Nightmares follows the journey of Six, a hungry little girl who must escape the Maw, an iron vessel inhabited by monstrous, twisted beings.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdi.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2017-04-28",
+      "release_ts": 1493337600,
+      "rating": 80.7,
+      "critic_rating": 77.7,
+      "total_rating": 79.2,
+      "total_rating_count": 772,
+      "time_to_beat_hours": {
+        "hastily": 2.0,
+        "normally": 3.6,
+        "completely": 9.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "424840",
+      "steam_url": "https://store.steampowered.com/app/424840",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1983,
       "name": "Bastion",
       "slug": "bastion",
@@ -7638,48 +7679,6 @@
       ],
       "steam_app_id": "107100",
       "steam_url": "https://store.steampowered.com/app/107100",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 9174,
-      "name": "Little Nightmares",
-      "slug": "little-nightmares",
-      "summary": "Little Nightmares is a puzzle-platform horror adventure game developed by Tarsier Studios and published by Bandai Namco Entertainment. Set in a mysterious world, Little Nightmares follows the journey of Six, a hungry little girl who must escape the Maw, an iron vessel inhabited by monstrous, twisted beings.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdi.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2017-04-28",
-      "release_ts": 1493337600,
-      "rating": 80.7,
-      "critic_rating": 77.7,
-      "total_rating": 79.2,
-      "total_rating_count": 771,
-      "time_to_beat_hours": {
-        "hastily": 2.0,
-        "normally": 3.6,
-        "completely": 9.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "424840",
-      "steam_url": "https://store.steampowered.com/app/424840",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -7807,7 +7806,7 @@
       "rating": 85.3,
       "critic_rating": 85.6,
       "total_rating": 85.5,
-      "total_rating_count": 747,
+      "total_rating_count": 748,
       "time_to_beat_hours": {
         "normally": 21.0,
         "completely": 32.0
@@ -7985,7 +7984,7 @@
       "rating": 78.4,
       "critic_rating": 88.2,
       "total_rating": 83.3,
-      "total_rating_count": 742,
+      "total_rating_count": 741,
       "time_to_beat_hours": null,
       "similar_ids": [],
       "steam_app_id": null,
@@ -8198,7 +8197,7 @@
       "rating": 90.1,
       "critic_rating": 94.5,
       "total_rating": 92.3,
-      "total_rating_count": 722,
+      "total_rating_count": 723,
       "time_to_beat_hours": {
         "hastily": 13.0,
         "normally": 20.2,
@@ -8554,7 +8553,7 @@
       "rating": 77.3,
       "critic_rating": 75.4,
       "total_rating": 76.3,
-      "total_rating_count": 695,
+      "total_rating_count": 697,
       "time_to_beat_hours": {
         "hastily": 5.2,
         "normally": 6.3,
@@ -9214,7 +9213,7 @@
       "rating": 89.0,
       "critic_rating": 90.5,
       "total_rating": 89.8,
-      "total_rating_count": 383,
+      "total_rating_count": 384,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9731,7 +9730,7 @@
       "rating": 88.5,
       "critic_rating": 91.0,
       "total_rating": 89.8,
-      "total_rating_count": 259,
+      "total_rating_count": 260,
       "time_to_beat_hours": {
         "hastily": 14.2,
         "normally": 15.5,
@@ -9817,7 +9816,7 @@
       "rating": 88.8,
       "critic_rating": 95.0,
       "total_rating": 91.9,
-      "total_rating_count": 248,
+      "total_rating_count": 249,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -9950,7 +9949,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 222,
+      "total_rating_count": 223,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -10111,7 +10110,7 @@
       "rating": 72.1,
       "critic_rating": 85.7,
       "total_rating": 78.9,
-      "total_rating_count": 198,
+      "total_rating_count": 199,
       "time_to_beat_hours": {
         "hastily": 3.0,
         "normally": 182.0,
@@ -10473,6 +10472,49 @@
       "steam_checked_at": 1797956588
     },
     {
+      "id": 134612,
+      "name": "Pragmata",
+      "slug": "pragmata",
+      "summary": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-04-17",
+      "release_ts": 1776384000,
+      "rating": 87.1,
+      "critic_rating": 87.5,
+      "total_rating": 87.3,
+      "total_rating_count": 162,
+      "time_to_beat_hours": {
+        "hastily": 10.4,
+        "normally": 14.2,
+        "completely": 24.6
+      },
+      "similar_ids": [
+        252827,
+        185252
+      ],
+      "steam_app_id": "3357650",
+      "steam_url": "https://store.steampowered.com/app/3357650",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "4003800",
+      "demo_url": "https://store.steampowered.com/app/4003800/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
+      "summary_zh": "《Pragmata》是Capcom的獨特科幻動作冒險遊戲。 命運多舛的調查小組成員休將與機器人女孩黛安娜合作，在被AI操控的月球設施中尋找返回地球的方法。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956599
+    },
+    {
       "id": 300976,
       "name": "Assassin's Creed Shadows",
       "slug": "assassins-creed-shadows",
@@ -10515,49 +10557,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797956595
-    },
-    {
-      "id": 134612,
-      "name": "Pragmata",
-      "slug": "pragmata",
-      "summary": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-04-17",
-      "release_ts": 1776384000,
-      "rating": 87.1,
-      "critic_rating": 87.5,
-      "total_rating": 87.3,
-      "total_rating_count": 161,
-      "time_to_beat_hours": {
-        "hastily": 9.8,
-        "normally": 13.9,
-        "completely": 24.0
-      },
-      "similar_ids": [
-        252827,
-        185252
-      ],
-      "steam_app_id": "3357650",
-      "steam_url": "https://store.steampowered.com/app/3357650",
-      "epic_url": null,
-      "has_demo": true,
-      "demo_appid": "4003800",
-      "demo_url": "https://store.steampowered.com/app/4003800/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
-      "summary_zh": "《Pragmata》是Capcom的獨特科幻動作冒險遊戲。 命運多舛的調查小組成員休將與機器人女孩黛安娜合作，在被AI操控的月球設施中尋找返回地球的方法。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956599
     },
     {
       "id": 101440,
@@ -11007,7 +11006,9 @@
         "normally": 21.7,
         "completely": 140.8
       },
-      "similar_ids": [],
+      "similar_ids": [
+        11737
+      ],
       "steam_app_id": "1569580",
       "steam_url": "https://store.steampowered.com/app/1569580",
       "epic_url": null,
@@ -11530,6 +11531,46 @@
       "steam_checked_at": 1798055103
     },
     {
+      "id": 135994,
+      "name": "Avowed",
+      "slug": "avowed",
+      "summary": "Welcome to the Living Lands, a mysterious island filled with adventure and danger.\n\nSet in the fictional world of Eora that was first introduced to players in the Pillars of Eternity franchise, Avowed is a first-person fantasy action RPG from the award-winning team at Obsidian Entertainment.\n\nThe Living Lands is a place that feels foreign yet somewhat intrinsic to you as it feels the island itself is calling out to you for help. Explore an island home to many different environments and landscapes, each with their own unique ecosystem.\n\nMix and match swords, spells, guns, and shields to fight your way. Dig into your grimoire for spells to trap, freeze or burn enemies, bash them with your shield, or use range bows to attack from a distance.\n\nCompanions from a spread of species will fight alongside you, with their own unique set of abilities. From a former mercenary to an eccentric wizard, they will be part of your journey with your choices shaping them as you help them with their quests.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7nbb.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-02-18",
+      "release_ts": 1739836800,
+      "rating": 74.7,
+      "critic_rating": 85.2,
+      "total_rating": 79.9,
+      "total_rating_count": 114,
+      "time_to_beat_hours": {
+        "hastily": 20.0,
+        "normally": 48.4,
+        "completely": 62.8
+      },
+      "similar_ids": [],
+      "steam_app_id": "2457220",
+      "steam_url": "https://store.steampowered.com/app/2457220",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/header.jpg?t=1771352530",
+      "summary_zh": "Avowed 是一款由 Obsidian Entertainment 推出的第一人稱奇幻 RPG。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798141347
+    },
+    {
       "id": 252827,
       "name": "Star Wars Outlaws",
       "slug": "star-wars-outlaws",
@@ -11570,46 +11611,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798055108
-    },
-    {
-      "id": 135994,
-      "name": "Avowed",
-      "slug": "avowed",
-      "summary": "Welcome to the Living Lands, a mysterious island filled with adventure and danger.\n\nSet in the fictional world of Eora that was first introduced to players in the Pillars of Eternity franchise, Avowed is a first-person fantasy action RPG from the award-winning team at Obsidian Entertainment.\n\nThe Living Lands is a place that feels foreign yet somewhat intrinsic to you as it feels the island itself is calling out to you for help. Explore an island home to many different environments and landscapes, each with their own unique ecosystem.\n\nMix and match swords, spells, guns, and shields to fight your way. Dig into your grimoire for spells to trap, freeze or burn enemies, bash them with your shield, or use range bows to attack from a distance.\n\nCompanions from a spread of species will fight alongside you, with their own unique set of abilities. From a former mercenary to an eccentric wizard, they will be part of your journey with your choices shaping them as you help them with their quests.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7nbb.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-02-18",
-      "release_ts": 1739836800,
-      "rating": 74.7,
-      "critic_rating": 85.2,
-      "total_rating": 79.9,
-      "total_rating_count": 113,
-      "time_to_beat_hours": {
-        "hastily": 20.0,
-        "normally": 48.4,
-        "completely": 62.8
-      },
-      "similar_ids": [],
-      "steam_app_id": "2457220",
-      "steam_url": "https://store.steampowered.com/app/2457220",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/header.jpg?t=1771352530",
-      "summary_zh": "Avowed 是一款由 Obsidian Entertainment 推出的第一人稱奇幻 RPG。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798141347
     },
     {
       "id": 267306,
@@ -11800,7 +11801,7 @@
       "rating": 79.8,
       "critic_rating": 81.3,
       "total_rating": 80.6,
-      "total_rating_count": 101,
+      "total_rating_count": 102,
       "time_to_beat_hours": {
         "hastily": 5.5,
         "normally": 6.0,
