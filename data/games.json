@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:47:36.947248+00:00",
+  "updated_at": "2026-12-29T19:49:14.053247+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6136,
+      "total_rating_count": 6137,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5616,
+      "total_rating_count": 5617,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -117,10 +117,10 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4588,
+      "total_rating_count": 4593,
       "time_to_beat_hours": {
         "hastily": 4.6,
-        "normally": 10.4,
+        "normally": 10.3,
         "completely": 27.1
       },
       "similar_ids": [],
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4424,
+      "total_rating_count": 4425,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4183,
+      "total_rating_count": 4184,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,10 +254,10 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4101,
+      "total_rating_count": 4105,
       "time_to_beat_hours": {
         "hastily": 1.9,
-        "normally": 4.0,
+        "normally": 3.9,
         "completely": 7.4
       },
       "similar_ids": [
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4023,
+      "total_rating_count": 4025,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -346,7 +346,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.0,
-      "total_rating_count": 3722,
+      "total_rating_count": 3723,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -393,7 +393,7 @@
       "rating": 90.3,
       "critic_rating": 79.1,
       "total_rating": 84.7,
-      "total_rating_count": 3529,
+      "total_rating_count": 3531,
       "time_to_beat_hours": {
         "hastily": 8.8,
         "normally": 13.6,
@@ -489,7 +489,7 @@
       "rating": 86.7,
       "critic_rating": 92.6,
       "total_rating": 89.7,
-      "total_rating_count": 3275,
+      "total_rating_count": 3276,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.8,
@@ -587,7 +587,7 @@
       "rating": 88.4,
       "critic_rating": 80.0,
       "total_rating": 84.2,
-      "total_rating_count": 2984,
+      "total_rating_count": 2985,
       "time_to_beat_hours": {
         "hastily": 7.5,
         "normally": 11.8,
@@ -682,7 +682,7 @@
       "rating": 87.6,
       "critic_rating": 91.2,
       "total_rating": 89.4,
-      "total_rating_count": 2754,
+      "total_rating_count": 2756,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 24.5,
@@ -729,7 +729,7 @@
       "rating": 85.6,
       "critic_rating": 93.2,
       "total_rating": 89.4,
-      "total_rating_count": 2731,
+      "total_rating_count": 2732,
       "time_to_beat_hours": {
         "hastily": 12.9,
         "normally": 16.4,
@@ -777,7 +777,7 @@
       "rating": 85.5,
       "critic_rating": 89.4,
       "total_rating": 87.5,
-      "total_rating_count": 2626,
+      "total_rating_count": 2627,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 14.6,
@@ -915,10 +915,10 @@
       ],
       "release_date": "2017-02-28",
       "release_ts": 1488240000,
-      "rating": 87.3,
+      "rating": 87.2,
       "critic_rating": 88.8,
-      "total_rating": 88.1,
-      "total_rating_count": 2531,
+      "total_rating": 88.0,
+      "total_rating_count": 2532,
       "time_to_beat_hours": {
         "hastily": 23.0,
         "normally": 59.0,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2408,
+      "total_rating_count": 2409,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1205,7 +1205,7 @@
       "rating": 85.2,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2127,
+      "total_rating_count": 2128,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1961,
+      "total_rating_count": 1963,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1438,7 +1438,7 @@
       "rating": 85.8,
       "critic_rating": 96.4,
       "total_rating": 91.1,
-      "total_rating_count": 1933,
+      "total_rating_count": 1934,
       "time_to_beat_hours": {
         "hastily": 4.4,
         "normally": 8.3,
@@ -1529,7 +1529,7 @@
       "rating": 83.6,
       "critic_rating": 80.7,
       "total_rating": 82.2,
-      "total_rating_count": 1900,
+      "total_rating_count": 1901,
       "time_to_beat_hours": {
         "hastily": 30.5,
         "normally": 62.7,
@@ -1571,10 +1571,10 @@
       ],
       "release_date": "2007-11-05",
       "release_ts": 1194220800,
-      "rating": 84.3,
+      "rating": 84.2,
       "critic_rating": 87.9,
-      "total_rating": 86.1,
-      "total_rating_count": 1880,
+      "total_rating": 86.0,
+      "total_rating_count": 1882,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1675,7 +1675,7 @@
       "rating": 86.0,
       "critic_rating": 90.5,
       "total_rating": 88.2,
-      "total_rating_count": 1864,
+      "total_rating_count": 1865,
       "time_to_beat_hours": {
         "hastily": 50.0,
         "normally": 90.0,
@@ -1901,7 +1901,7 @@
       "rating": 83.3,
       "critic_rating": 89.1,
       "total_rating": 86.2,
-      "total_rating_count": 1804,
+      "total_rating_count": 1805,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.5,
@@ -2165,6 +2165,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 119171,
+      "name": "Baldur's Gate III",
+      "slug": "baldurs-gate-iii",
+      "summary": "An ancient evil has returned to Baldur's Gate, intent on devouring it from the inside out. The fate of Faerun lies in your hands. Alone, you may resist. But together, you can overcome.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Adventure"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2023-08-03",
+      "release_ts": 1691020800,
+      "rating": 95.3,
+      "critic_rating": 94.5,
+      "total_rating": 94.9,
+      "total_rating_count": 1723,
+      "time_to_beat_hours": {
+        "hastily": 125.8,
+        "normally": 131.7,
+        "completely": 5225.1
+      },
+      "similar_ids": [
+        1887,
+        125642,
+        119133
+      ],
+      "steam_app_id": "1086940",
+      "steam_url": "https://store.steampowered.com/app/1086940",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1877,
       "name": "Cyberpunk 2077",
       "slug": "cyberpunk-2077",
@@ -2210,54 +2258,6 @@
       "steam_checked_at": null
     },
     {
-      "id": 119171,
-      "name": "Baldur's Gate III",
-      "slug": "baldurs-gate-iii",
-      "summary": "An ancient evil has returned to Baldur's Gate, intent on devouring it from the inside out. The fate of Faerun lies in your hands. Alone, you may resist. But together, you can overcome.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Adventure"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2023-08-03",
-      "release_ts": 1691020800,
-      "rating": 95.3,
-      "critic_rating": 94.5,
-      "total_rating": 94.9,
-      "total_rating_count": 1721,
-      "time_to_beat_hours": {
-        "hastily": 125.8,
-        "normally": 131.7,
-        "completely": 5225.1
-      },
-      "similar_ids": [
-        1887,
-        125642,
-        119133
-      ],
-      "steam_app_id": "1086940",
-      "steam_url": "https://store.steampowered.com/app/1086940",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 7342,
       "name": "Inside",
       "slug": "inside",
@@ -2278,7 +2278,7 @@
       "rating": 85.7,
       "critic_rating": 92.5,
       "total_rating": 89.1,
-      "total_rating_count": 1704,
+      "total_rating_count": 1705,
       "time_to_beat_hours": {
         "hastily": 2.2,
         "normally": 3.5,
@@ -2324,7 +2324,7 @@
       "rating": 88.3,
       "critic_rating": 93.0,
       "total_rating": 90.7,
-      "total_rating_count": 1701,
+      "total_rating_count": 1702,
       "time_to_beat_hours": {
         "normally": 27.9
       },
@@ -2332,6 +2332,53 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 1331,
+      "name": "Limbo",
+      "slug": "limbo",
+      "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2010-07-21",
+      "release_ts": 1279670400,
+      "rating": 80.9,
+      "critic_rating": 84.0,
+      "total_rating": 82.5,
+      "total_rating_count": 1651,
+      "time_to_beat_hours": {
+        "hastily": 2.6,
+        "normally": 3.9,
+        "completely": 6.3
+      },
+      "similar_ids": [
+        7342,
+        1910
+      ],
+      "steam_app_id": "48000",
+      "steam_url": "https://store.steampowered.com/app/48000",
+      "epic_url": "https://www.epicgames.com/store/p/limbo",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2380,53 +2427,6 @@
       "steam_app_id": "12100",
       "steam_url": "https://store.steampowered.com/app/12100",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1331,
-      "name": "Limbo",
-      "slug": "limbo",
-      "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2010-07-21",
-      "release_ts": 1279670400,
-      "rating": 80.9,
-      "critic_rating": 84.0,
-      "total_rating": 82.5,
-      "total_rating_count": 1650,
-      "time_to_beat_hours": {
-        "hastily": 2.6,
-        "normally": 3.9,
-        "completely": 6.3
-      },
-      "similar_ids": [
-        7342,
-        1910
-      ],
-      "steam_app_id": "48000",
-      "steam_url": "https://store.steampowered.com/app/48000",
-      "epic_url": "https://www.epicgames.com/store/p/limbo",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2545,7 +2545,7 @@
       "rating": 85.1,
       "critic_rating": 80.6,
       "total_rating": 82.8,
-      "total_rating_count": 1606,
+      "total_rating_count": 1607,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 45.6,
@@ -2592,7 +2592,7 @@
       "rating": 81.2,
       "critic_rating": 85.3,
       "total_rating": 83.3,
-      "total_rating_count": 1600,
+      "total_rating_count": 1601,
       "time_to_beat_hours": {
         "hastily": 10.5,
         "normally": 9.0,
@@ -2637,7 +2637,7 @@
       "rating": 86.2,
       "critic_rating": 62.7,
       "total_rating": 74.4,
-      "total_rating_count": 1574,
+      "total_rating_count": 1575,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 20.3,
@@ -2772,13 +2772,13 @@
       "time_to_beat_hours": {
         "hastily": 17.5,
         "normally": 21.7,
-        "completely": 65.8
+        "completely": 61.6
       },
       "similar_ids": [
         537,
         128,
-        8263,
         5606,
+        8263,
         113,
         501
       ],
@@ -2954,7 +2954,7 @@
       "rating": 87.6,
       "critic_rating": 70.0,
       "total_rating": 78.8,
-      "total_rating_count": 1476,
+      "total_rating_count": 1477,
       "time_to_beat_hours": {
         "hastily": 3.9,
         "normally": 6.2,
@@ -3495,10 +3495,10 @@
       ],
       "release_date": "2008-10-14",
       "release_ts": 1223942400,
-      "rating": 85.7,
+      "rating": 85.6,
       "critic_rating": 88.2,
       "total_rating": 86.9,
-      "total_rating_count": 1269,
+      "total_rating_count": 1270,
       "time_to_beat_hours": {
         "hastily": 14.7,
         "normally": 20.4,
@@ -3684,7 +3684,7 @@
       "rating": 92.7,
       "critic_rating": 89.1,
       "total_rating": 90.9,
-      "total_rating_count": 1249,
+      "total_rating_count": 1250,
       "time_to_beat_hours": {
         "hastily": 19.0,
         "normally": 33.1,
@@ -3819,7 +3819,7 @@
       "rating": 78.8,
       "critic_rating": 79.3,
       "total_rating": 79.0,
-      "total_rating_count": 1229,
+      "total_rating_count": 1230,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 4.7,
@@ -3906,7 +3906,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.3,
-      "total_rating_count": 1225,
+      "total_rating_count": 1226,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -3996,11 +3996,11 @@
       "rating": 85.4,
       "critic_rating": 93.9,
       "total_rating": 89.6,
-      "total_rating_count": 1208,
+      "total_rating_count": 1210,
       "time_to_beat_hours": {
-        "hastily": 2.0,
-        "normally": 2.8,
-        "completely": 6.1
+        "hastily": 2.1,
+        "normally": 2.9,
+        "completely": 6.0
       },
       "similar_ids": [],
       "steam_app_id": "638230",
@@ -4226,7 +4226,7 @@
       "rating": 82.0,
       "critic_rating": 89.3,
       "total_rating": 85.7,
-      "total_rating_count": 1185,
+      "total_rating_count": 1186,
       "time_to_beat_hours": {
         "hastily": 10.6,
         "normally": 12.0,
@@ -4317,7 +4317,7 @@
       "rating": 86.8,
       "critic_rating": 89.4,
       "total_rating": 88.1,
-      "total_rating_count": 1157,
+      "total_rating_count": 1158,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 25.0,
@@ -4500,7 +4500,7 @@
       "rating": 80.9,
       "critic_rating": 87.0,
       "total_rating": 83.9,
-      "total_rating_count": 1134,
+      "total_rating_count": 1135,
       "time_to_beat_hours": {
         "hastily": 24.0,
         "normally": 14.3,
@@ -4791,7 +4791,7 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1092,
+      "total_rating_count": 1093,
       "time_to_beat_hours": {
         "hastily": 28.8,
         "normally": 69.9,
@@ -4832,10 +4832,10 @@
       ],
       "release_date": "2005-10-25",
       "release_ts": 1130198400,
-      "rating": 82.9,
+      "rating": 82.8,
       "critic_rating": 84.4,
       "total_rating": 83.6,
-      "total_rating_count": 1089,
+      "total_rating_count": 1091,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 10.0,
@@ -4878,10 +4878,10 @@
       ],
       "release_date": "2003-10-14",
       "release_ts": 1066089600,
-      "rating": 85.9,
+      "rating": 85.8,
       "critic_rating": 84.3,
       "total_rating": 85.1,
-      "total_rating_count": 1087,
+      "total_rating_count": 1088,
       "time_to_beat_hours": {
         "hastily": 5.3,
         "normally": 7.3,
@@ -4922,7 +4922,7 @@
       "rating": 80.9,
       "critic_rating": 82.8,
       "total_rating": 81.9,
-      "total_rating_count": 1073,
+      "total_rating_count": 1074,
       "time_to_beat_hours": {
         "hastily": 11.3,
         "normally": 21.0,
@@ -5058,10 +5058,10 @@
       ],
       "release_date": "2009-10-20",
       "release_ts": 1255996800,
-      "rating": 78.9,
+      "rating": 78.8,
       "critic_rating": 80.0,
       "total_rating": 79.4,
-      "total_rating_count": 1048,
+      "total_rating_count": 1049,
       "time_to_beat_hours": {
         "hastily": 26.3,
         "normally": 40.9,
@@ -5199,7 +5199,7 @@
       "rating": 86.1,
       "critic_rating": 80.0,
       "total_rating": 83.0,
-      "total_rating_count": 1040,
+      "total_rating_count": 1041,
       "time_to_beat_hours": null,
       "similar_ids": [],
       "steam_app_id": null,
@@ -5234,7 +5234,7 @@
       "rating": 84.5,
       "critic_rating": 84.7,
       "total_rating": 84.6,
-      "total_rating_count": 1040,
+      "total_rating_count": 1041,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 24.0,
@@ -5276,10 +5276,10 @@
       ],
       "release_date": "2025-04-24",
       "release_ts": 1745452800,
-      "rating": 92.0,
+      "rating": 92.1,
       "critic_rating": 87.0,
       "total_rating": 89.5,
-      "total_rating_count": 1038,
+      "total_rating_count": 1040,
       "time_to_beat_hours": {
         "hastily": 28.5,
         "normally": 41.7,
@@ -5305,7 +5305,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955351
+      "steam_checked_at": 1798573709
     },
     {
       "id": 115,
@@ -5485,6 +5485,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 103329,
+      "name": "Control",
+      "slug": "control",
+      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2019-08-27",
+      "release_ts": 1566864000,
+      "rating": 83.1,
+      "critic_rating": 83.4,
+      "total_rating": 83.3,
+      "total_rating_count": 1004,
+      "time_to_beat_hours": {
+        "hastily": 12.0,
+        "normally": 21.3,
+        "completely": 31.1
+      },
+      "similar_ids": [
+        11156,
+        119133,
+        9174,
+        115289
+      ],
+      "steam_app_id": "870780",
+      "steam_url": "https://store.steampowered.com/app/870780",
+      "epic_url": "https://store.epicgames.com/en-US/p/control",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 625,
       "name": "Call of Duty: World at War",
       "slug": "call-of-duty-world-at-war",
@@ -5519,51 +5564,6 @@
       "steam_app_id": "10090",
       "steam_url": "https://store.steampowered.com/app/10090",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 103329,
-      "name": "Control",
-      "slug": "control",
-      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2019-08-27",
-      "release_ts": 1566864000,
-      "rating": 83.1,
-      "critic_rating": 83.4,
-      "total_rating": 83.3,
-      "total_rating_count": 1002,
-      "time_to_beat_hours": {
-        "hastily": 12.0,
-        "normally": 21.3,
-        "completely": 31.1
-      },
-      "similar_ids": [
-        11156,
-        119133,
-        9174,
-        115289
-      ],
-      "steam_app_id": "870780",
-      "steam_url": "https://store.steampowered.com/app/870780",
-      "epic_url": "https://store.epicgames.com/en-US/p/control",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -5866,10 +5866,10 @@
       ],
       "release_date": "2019-11-08",
       "release_ts": 1573171200,
-      "rating": 85.9,
+      "rating": 85.8,
       "critic_rating": 84.4,
-      "total_rating": 85.2,
-      "total_rating_count": 937,
+      "total_rating": 85.1,
+      "total_rating_count": 938,
       "time_to_beat_hours": {
         "hastily": 36.4,
         "normally": 62.1,
@@ -5917,7 +5917,7 @@
       "rating": 82.1,
       "critic_rating": 76.7,
       "total_rating": 79.4,
-      "total_rating_count": 934,
+      "total_rating_count": 935,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 6.3,
@@ -6095,10 +6095,10 @@
       ],
       "release_date": "1998-10-29",
       "release_ts": 909619200,
-      "rating": 89.2,
+      "rating": 89.1,
       "critic_rating": null,
-      "total_rating": 89.2,
-      "total_rating_count": 917,
+      "total_rating": 89.1,
+      "total_rating_count": 918,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 46.7,
@@ -6147,7 +6147,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 913,
+      "total_rating_count": 914,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -6327,7 +6327,7 @@
       "rating": 83.2,
       "critic_rating": 78.5,
       "total_rating": 80.8,
-      "total_rating_count": 898,
+      "total_rating_count": 899,
       "time_to_beat_hours": {
         "normally": 16.0
       },
@@ -6408,7 +6408,7 @@
       "rating": 83.2,
       "critic_rating": 88.9,
       "total_rating": 86.0,
-      "total_rating_count": 890,
+      "total_rating_count": 891,
       "time_to_beat_hours": {
         "hastily": 4.9,
         "normally": 7.2,
@@ -6498,7 +6498,7 @@
       "rating": 85.4,
       "critic_rating": 63.2,
       "total_rating": 74.3,
-      "total_rating_count": 869,
+      "total_rating_count": 870,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 89.7,
@@ -6571,6 +6571,52 @@
       "steam_checked_at": null
     },
     {
+      "id": 621,
+      "name": "Call of Duty",
+      "slug": "call-of-duty",
+      "summary": "Call of Duty is a first-person shooter set during World War II, developed by Infinity Ward using a modified id Tech 3 engine. The single-player campaign spans three separate perspectives, with the player controlling American, British, and Soviet soldiers across the European theater. Gameplay emphasizes squad-based combat with AI-controlled allies who support the player during missions, making use of authentic period firearms, iron sight aiming, and a health point system with medkits.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n19.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2003-10-29",
+      "release_ts": 1067385600,
+      "rating": 81.0,
+      "critic_rating": 86.7,
+      "total_rating": 83.9,
+      "total_rating_count": 866,
+      "time_to_beat_hours": {
+        "hastily": 9.8,
+        "normally": 11.8,
+        "completely": 22.8
+      },
+      "similar_ids": [
+        622,
+        623,
+        625,
+        1122,
+        979
+      ],
+      "steam_app_id": "2620",
+      "steam_url": "https://store.steampowered.com/app/2620",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 987,
       "name": "Halo 3",
       "slug": "halo-3",
@@ -6598,52 +6644,6 @@
       ],
       "steam_app_id": "1064271",
       "steam_url": "https://store.steampowered.com/app/1064271",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 621,
-      "name": "Call of Duty",
-      "slug": "call-of-duty",
-      "summary": "Call of Duty is a first-person shooter set during World War II, developed by Infinity Ward using a modified id Tech 3 engine. The single-player campaign spans three separate perspectives, with the player controlling American, British, and Soviet soldiers across the European theater. Gameplay emphasizes squad-based combat with AI-controlled allies who support the player during missions, making use of authentic period firearms, iron sight aiming, and a health point system with medkits.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n19.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2003-10-29",
-      "release_ts": 1067385600,
-      "rating": 81.0,
-      "critic_rating": 86.7,
-      "total_rating": 83.9,
-      "total_rating_count": 864,
-      "time_to_beat_hours": {
-        "hastily": 9.8,
-        "normally": 11.8,
-        "completely": 22.8
-      },
-      "similar_ids": [
-        622,
-        623,
-        625,
-        1122,
-        979
-      ],
-      "steam_app_id": "2620",
-      "steam_url": "https://store.steampowered.com/app/2620",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -7036,7 +7036,7 @@
       "rating": 80.3,
       "critic_rating": 80.9,
       "total_rating": 80.6,
-      "total_rating_count": 840,
+      "total_rating_count": 842,
       "time_to_beat_hours": {
         "hastily": 8.9,
         "normally": 12.7,
@@ -7266,7 +7266,7 @@
       "rating": 72.8,
       "critic_rating": 66.3,
       "total_rating": 69.6,
-      "total_rating_count": 799,
+      "total_rating_count": 800,
       "time_to_beat_hours": {
         "hastily": 8.7,
         "normally": 11.6,
@@ -7311,7 +7311,7 @@
       "rating": 84.6,
       "critic_rating": 86.1,
       "total_rating": 85.3,
-      "total_rating_count": 792,
+      "total_rating_count": 793,
       "time_to_beat_hours": {
         "hastily": 12.2,
         "normally": 19.6,
@@ -7355,7 +7355,7 @@
       "rating": 81.6,
       "critic_rating": 84.2,
       "total_rating": 82.9,
-      "total_rating_count": 792,
+      "total_rating_count": 793,
       "time_to_beat_hours": {
         "hastily": 4.5,
         "normally": 10.0,
@@ -7445,7 +7445,7 @@
       "rating": 83.0,
       "critic_rating": 70.0,
       "total_rating": 76.5,
-      "total_rating_count": 782,
+      "total_rating_count": 783,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.0,
@@ -7490,7 +7490,7 @@
       "rating": 80.1,
       "critic_rating": 84.9,
       "total_rating": 82.5,
-      "total_rating_count": 781,
+      "total_rating_count": 782,
       "time_to_beat_hours": {
         "hastily": 15.5,
         "normally": 32.0
@@ -7535,7 +7535,7 @@
       "rating": 81.4,
       "critic_rating": 85.0,
       "total_rating": 83.2,
-      "total_rating_count": 778,
+      "total_rating_count": 779,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 6.7,
@@ -7833,6 +7833,47 @@
       "steam_checked_at": null
     },
     {
+      "id": 142,
+      "name": "Star Wars: Battlefront II",
+      "slug": "star-wars-battlefront-ii",
+      "summary": "Star Wars: Battlefront II is the sequel to Star Wars: Battlefront. It is a high-selling Star Wars video game following the many adventures of several characters. The two games are very similar, as both revolve around troopers from various factions fighting in different locales. Battlefront II, however, includes elements and missions from Star Wars: Episode III Revenge of the Sith, as well as enhanced aspects of gameplay including space combat and the ability to play as Jedi characters or other heroes.\n\nWith brand new space combat, playable Jedi characters, and over 16 all new battlefronts, Star Wars Battlefront II gives you more ways than ever before to play the classic Star Wars battles any way you want.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1g4.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2005-10-31",
+      "release_ts": 1130716800,
+      "rating": 85.1,
+      "critic_rating": 75.6,
+      "total_rating": 80.4,
+      "total_rating_count": 748,
+      "time_to_beat_hours": {
+        "hastily": 4.0,
+        "normally": 8.0
+      },
+      "similar_ids": [
+        250616,
+        208476
+      ],
+      "steam_app_id": "6060",
+      "steam_url": "https://store.steampowered.com/app/6060",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 539,
       "name": "Metro: Last Light",
       "slug": "metro-last-light",
@@ -7910,47 +7951,6 @@
       "similar_ids": [],
       "steam_app_id": "239030",
       "steam_url": "https://store.steampowered.com/app/239030",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 142,
-      "name": "Star Wars: Battlefront II",
-      "slug": "star-wars-battlefront-ii",
-      "summary": "Star Wars: Battlefront II is the sequel to Star Wars: Battlefront. It is a high-selling Star Wars video game following the many adventures of several characters. The two games are very similar, as both revolve around troopers from various factions fighting in different locales. Battlefront II, however, includes elements and missions from Star Wars: Episode III Revenge of the Sith, as well as enhanced aspects of gameplay including space combat and the ability to play as Jedi characters or other heroes.\n\nWith brand new space combat, playable Jedi characters, and over 16 all new battlefronts, Star Wars Battlefront II gives you more ways than ever before to play the classic Star Wars battles any way you want.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1g4.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2005-10-31",
-      "release_ts": 1130716800,
-      "rating": 85.2,
-      "critic_rating": 75.6,
-      "total_rating": 80.4,
-      "total_rating_count": 746,
-      "time_to_beat_hours": {
-        "hastily": 4.0,
-        "normally": 8.0
-      },
-      "similar_ids": [
-        250616,
-        208476
-      ],
-      "steam_app_id": "6060",
-      "steam_url": "https://store.steampowered.com/app/6060",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -8222,6 +8222,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 19531,
+      "name": "Prey",
+      "slug": "prey--1",
+      "summary": "In Prey, you awaken aboard Talos I, a space station orbiting the moon in the year 2032. You are the key subject of an experiment meant to alter humanity forever – but things have gone terribly wrong. The space station has been overrun by hostile aliens and you are now being hunted. As you dig into the dark secrets of Talos I and your own past, you must survive using the tools found on the station, your wits, weapons, and mind-bending abilities.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9aoh.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2017-05-04",
+      "release_ts": 1493856000,
+      "rating": 80.5,
+      "critic_rating": 75.8,
+      "total_rating": 78.2,
+      "total_rating_count": 723,
+      "time_to_beat_hours": {
+        "hastily": 15.5,
+        "normally": 28.8,
+        "completely": 37.2
+      },
+      "similar_ids": [
+        11118,
+        19562,
+        9727,
+        1910,
+        4754
+      ],
+      "steam_app_id": "480490",
+      "steam_url": "https://store.steampowered.com/app/480490",
+      "epic_url": "https://store.epicgames.com/en-US/p/prey",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 37777,
       "name": "Shadow of the Tomb Raider",
       "slug": "shadow-of-the-tomb-raider",
@@ -8254,54 +8302,6 @@
       "steam_app_id": "750920",
       "steam_url": "https://store.steampowered.com/app/750920",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 19531,
-      "name": "Prey",
-      "slug": "prey--1",
-      "summary": "In Prey, you awaken aboard Talos I, a space station orbiting the moon in the year 2032. You are the key subject of an experiment meant to alter humanity forever – but things have gone terribly wrong. The space station has been overrun by hostile aliens and you are now being hunted. As you dig into the dark secrets of Talos I and your own past, you must survive using the tools found on the station, your wits, weapons, and mind-bending abilities.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9aoh.jpg",
-      "genres": [
-        "Shooter",
-        "Puzzle",
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2017-05-04",
-      "release_ts": 1493856000,
-      "rating": 80.5,
-      "critic_rating": 75.8,
-      "total_rating": 78.2,
-      "total_rating_count": 721,
-      "time_to_beat_hours": {
-        "hastily": 15.5,
-        "normally": 28.8,
-        "completely": 37.2
-      },
-      "similar_ids": [
-        11118,
-        19562,
-        9727,
-        1910,
-        4754
-      ],
-      "steam_app_id": "480490",
-      "steam_url": "https://store.steampowered.com/app/480490",
-      "epic_url": "https://store.epicgames.com/en-US/p/prey",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8494,6 +8494,45 @@
       "steam_checked_at": null
     },
     {
+      "id": 36897,
+      "name": "A Way Out",
+      "slug": "a-way-out",
+      "summary": "A Way Out is a cooperative action-adventure game designed exclusively for two-player split-screen play, either locally or online. Each player controls one of two protagonists, Leo and Vincent, who form a reluctant partnership to break out of prison. Gameplay involves stealth, combat, driving, and environmental puzzle-solving, with both characters taking different cooperative roles in each situation. The game features a branching narrative that unfolds simultaneously for both players through its split-screen presentation.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vca.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2018-03-23",
+      "release_ts": 1521763200,
+      "rating": 77.3,
+      "critic_rating": 75.4,
+      "total_rating": 76.3,
+      "total_rating_count": 698,
+      "time_to_beat_hours": {
+        "hastily": 5.2,
+        "normally": 6.3,
+        "completely": 7.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "1222700",
+      "steam_url": "https://store.steampowered.com/app/1222700",
+      "epic_url": "https://store.epicgames.com/en-US/p/a-way-out-635680",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 119277,
       "name": "Genshin Impact",
       "slug": "genshin-impact",
@@ -8524,45 +8563,6 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": "https://store.epicgames.com/en-US/p/genshin-impact",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 36897,
-      "name": "A Way Out",
-      "slug": "a-way-out",
-      "summary": "A Way Out is a cooperative action-adventure game designed exclusively for two-player split-screen play, either locally or online. Each player controls one of two protagonists, Leo and Vincent, who form a reluctant partnership to break out of prison. Gameplay involves stealth, combat, driving, and environmental puzzle-solving, with both characters taking different cooperative roles in each situation. The game features a branching narrative that unfolds simultaneously for both players through its split-screen presentation.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vca.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2018-03-23",
-      "release_ts": 1521763200,
-      "rating": 77.3,
-      "critic_rating": 75.4,
-      "total_rating": 76.3,
-      "total_rating_count": 697,
-      "time_to_beat_hours": {
-        "hastily": 5.2,
-        "normally": 6.3,
-        "completely": 7.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "1222700",
-      "steam_url": "https://store.steampowered.com/app/1222700",
-      "epic_url": "https://store.epicgames.com/en-US/p/a-way-out-635680",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8624,6 +8624,48 @@
       "steam_checked_at": null
     },
     {
+      "id": 1277,
+      "name": "Plants vs. Zombies",
+      "slug": "plants-vs-zombies",
+      "summary": "Plants vs. Zombies is a tower defense game in which players protect their suburban home from waves of approaching zombies by placing various plants on a grid-based lawn. Each plant has a unique defensive function, from shooting projectiles to blocking or exploding, while different zombie types require specific strategies to defeat. The game spans five stages across daytime, nighttime, backyard pool, fog, and rooftop settings, with additional puzzle, mini-game, and survival modes.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69id.jpg",
+      "genres": [
+        "Puzzle",
+        "Real Time Strategy (RTS)",
+        "Strategy",
+        "Tactical"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2009-05-05",
+      "release_ts": 1241481600,
+      "rating": 78.8,
+      "critic_rating": 70.9,
+      "total_rating": 74.9,
+      "total_rating_count": 695,
+      "time_to_beat_hours": {
+        "normally": 14.0,
+        "completely": 52.3
+      },
+      "similar_ids": [],
+      "steam_app_id": null,
+      "steam_url": null,
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1267,
       "name": "Sleeping Dogs",
       "slug": "sleeping-dogs",
@@ -8658,48 +8700,6 @@
       ],
       "steam_app_id": "202170",
       "steam_url": "https://store.steampowered.com/app/202170",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1277,
-      "name": "Plants vs. Zombies",
-      "slug": "plants-vs-zombies",
-      "summary": "Plants vs. Zombies is a tower defense game in which players protect their suburban home from waves of approaching zombies by placing various plants on a grid-based lawn. Each plant has a unique defensive function, from shooting projectiles to blocking or exploding, while different zombie types require specific strategies to defeat. The game spans five stages across daytime, nighttime, backyard pool, fog, and rooftop settings, with additional puzzle, mini-game, and survival modes.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69id.jpg",
-      "genres": [
-        "Puzzle",
-        "Real Time Strategy (RTS)",
-        "Strategy",
-        "Tactical"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2009-05-05",
-      "release_ts": 1241481600,
-      "rating": 78.8,
-      "critic_rating": 70.9,
-      "total_rating": 74.9,
-      "total_rating_count": 694,
-      "time_to_beat_hours": {
-        "normally": 14.0,
-        "completely": 52.3
-      },
-      "similar_ids": [],
-      "steam_app_id": null,
-      "steam_url": null,
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -8774,7 +8774,7 @@
       "rating": 83.4,
       "critic_rating": null,
       "total_rating": 83.4,
-      "total_rating_count": 690,
+      "total_rating_count": 691,
       "time_to_beat_hours": {
         "completely": 4806.0
       },
@@ -8907,7 +8907,7 @@
       "rating": 72.9,
       "critic_rating": 67.3,
       "total_rating": 70.1,
-      "total_rating_count": 679,
+      "total_rating_count": 680,
       "time_to_beat_hours": null,
       "similar_ids": [],
       "steam_app_id": "1222670",
@@ -8941,10 +8941,10 @@
       ],
       "release_date": "1997-10-10",
       "release_ts": 876441600,
-      "rating": 85.6,
+      "rating": 85.5,
       "critic_rating": null,
-      "total_rating": 85.6,
-      "total_rating_count": 672,
+      "total_rating": 85.5,
+      "total_rating_count": 674,
       "time_to_beat_hours": {
         "hastily": 10.0,
         "normally": 25.0,
@@ -9080,13 +9080,14 @@
       "rating": 80.6,
       "critic_rating": 87.2,
       "total_rating": 83.9,
-      "total_rating_count": 665,
+      "total_rating_count": 666,
       "time_to_beat_hours": {
         "hastily": 6.1,
         "normally": 6.2
       },
       "similar_ids": [
-        559
+        559,
+        498
       ],
       "steam_app_id": "24960",
       "steam_url": "https://store.steampowered.com/app/24960",
@@ -9149,7 +9150,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955355
+      "steam_checked_at": 1798573714
     },
     {
       "id": 251833,
@@ -9192,7 +9193,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955360
+      "steam_checked_at": 1798573718
     },
     {
       "id": 347668,
@@ -9226,14 +9227,14 @@
       "has_demo": true,
       "demo_appid": "4459100",
       "demo_url": "https://store.steampowered.com/app/4459100/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
       "summary_zh": "予生者恐懼。給屍者安魂。 《Resident Evil Requiem》標誌著「Resident Evil」系列和生存恐怖遊戲的新紀元即將開始。「Requiem」（安魂曲）將會撼動玩家的精神深處。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955364
+      "steam_checked_at": 1798573723
     },
     {
       "id": 294041,
@@ -9272,14 +9273,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1798186226",
       "summary_zh": "《漫威爭鋒》是一款超級英雄PvP團隊射擊遊戲。你可以從豐富多樣的超級英雄和反派陣容中，挑選心儀的角色，組成全明星隊伍，在漫威多元宇宙各種充滿特色的地圖上，利用獨特的超能力來一場精彩的激戰。",
       "name_zh": "漫威爭鋒",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955369
+      "steam_checked_at": 1798573727
     },
     {
       "id": 104967,
@@ -9325,7 +9326,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955374
+      "steam_checked_at": 1798573732
     },
     {
       "id": 250616,
@@ -9366,7 +9367,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955380
+      "steam_checked_at": 1798573737
     },
     {
       "id": 325609,
@@ -9385,7 +9386,7 @@
       ],
       "release_date": "2025-10-22",
       "release_ts": 1761091200,
-      "rating": 86.4,
+      "rating": 86.5,
       "critic_rating": 85.0,
       "total_rating": 85.7,
       "total_rating_count": 326,
@@ -9408,7 +9409,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955385
+      "steam_checked_at": 1798573741
     },
     {
       "id": 151665,
@@ -9449,14 +9450,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/9d8ae48ecad6babbd4176d58e5e197d4b807b5d7/header_alt_assets_4_tchinese.jpg?t=1797307552",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/485d79e6c9100c48048efa68a083787ef47c1120/header_tchinese.jpg?t=1797307552",
       "summary_zh": "在廣大的世界裡闖蕩並蒐集不可思議的生物『帕魯』，享受戰鬥、建造、農業和工業的樂趣。這是一款能對應多人同樂的全新開放世界生存工藝遊戲。",
       "name_zh": "Palworld / 幻獸帕魯",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955389
+      "steam_checked_at": 1798573747
     },
     {
       "id": 222341,
@@ -9496,7 +9497,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955393
+      "steam_checked_at": 1798573752
     },
     {
       "id": 202956,
@@ -9556,10 +9557,10 @@
       ],
       "release_date": "2025-11-15",
       "release_ts": 1763164800,
-      "rating": 71.6,
+      "rating": 73.0,
       "critic_rating": 30.0,
-      "total_rating": 50.8,
-      "total_rating_count": 305,
+      "total_rating": 51.5,
+      "total_rating_count": 306,
       "time_to_beat_hours": {
         "hastily": 550.0,
         "normally": 1246.2,
@@ -9949,7 +9950,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 223,
+      "total_rating_count": 224,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -9993,7 +9994,7 @@
       "rating": 73.1,
       "critic_rating": 95.0,
       "total_rating": 84.0,
-      "total_rating_count": 216,
+      "total_rating_count": 217,
       "time_to_beat_hours": {
         "hastily": 93.3,
         "normally": 236.2,
@@ -10899,6 +10900,51 @@
       "steam_checked_at": 1797968882
     },
     {
+      "id": 149657,
+      "name": "Blue Prince",
+      "slug": "blue-prince",
+      "summary": "Welcome to Mt. Holly, where every dawn unveils a new mystery. Navigate through shifting corridors and ever-changing chambers in this genre-defying strategy puzzle adventure. But will the unpredictable path you create lead you to the rumored Room 46?",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9mzd.jpg",
+      "genres": [
+        "Puzzle",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2025-04-10",
+      "release_ts": 1744243200,
+      "rating": 87.5,
+      "critic_rating": 90.8,
+      "total_rating": 89.1,
+      "total_rating_count": 140,
+      "time_to_beat_hours": {
+        "hastily": 17.0,
+        "normally": 21.7,
+        "completely": 140.8
+      },
+      "similar_ids": [
+        11737
+      ],
+      "steam_app_id": "1569580",
+      "steam_url": "https://store.steampowered.com/app/1569580",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg?t=1794319403",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968892
+    },
+    {
       "id": 125633,
       "name": "Crimson Desert Enhanced",
       "slug": "crimson-desert-enhanced--1",
@@ -10978,51 +11024,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797968887
-    },
-    {
-      "id": 149657,
-      "name": "Blue Prince",
-      "slug": "blue-prince",
-      "summary": "Welcome to Mt. Holly, where every dawn unveils a new mystery. Navigate through shifting corridors and ever-changing chambers in this genre-defying strategy puzzle adventure. But will the unpredictable path you create lead you to the rumored Room 46?",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9mzd.jpg",
-      "genres": [
-        "Puzzle",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2025-04-10",
-      "release_ts": 1744243200,
-      "rating": 87.5,
-      "critic_rating": 90.8,
-      "total_rating": 89.1,
-      "total_rating_count": 139,
-      "time_to_beat_hours": {
-        "hastily": 17.0,
-        "normally": 21.7,
-        "completely": 140.8
-      },
-      "similar_ids": [
-        11737
-      ],
-      "steam_app_id": "1569580",
-      "steam_url": "https://store.steampowered.com/app/1569580",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg?t=1794319403",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968892
     },
     {
       "id": 127346,
@@ -11210,7 +11211,7 @@
       "rating": 72.8,
       "critic_rating": 80.0,
       "total_rating": 76.4,
-      "total_rating_count": 124,
+      "total_rating_count": 125,
       "time_to_beat_hours": {
         "hastily": 10.3,
         "normally": 132.0,
@@ -11691,6 +11692,54 @@
       "steam_checked_at": 1798141355
     },
     {
+      "id": 171233,
+      "name": "Deltarune",
+      "slug": "deltarune",
+      "summary": "Dive into the parallel story to UNDERTALE! Fight or spare your way through action-packed battles as you explore a mysterious world alongside an endearing cast of new and familiar characters.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9m71.jpg",
+      "genres": [
+        "Music",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2025-06-04",
+      "release_ts": 1748995200,
+      "rating": 84.1,
+      "critic_rating": null,
+      "total_rating": 84.1,
+      "total_rating_count": 107,
+      "time_to_beat_hours": {
+        "hastily": 17.0,
+        "normally": 23.0,
+        "completely": 43.0
+      },
+      "similar_ids": [
+        191435,
+        135994
+      ],
+      "steam_app_id": "1671210",
+      "steam_url": "https://store.steampowered.com/app/1671210",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "1690940",
+      "demo_url": "https://store.steampowered.com/app/1690940/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/7ccda5b1631d2e60cc756a3271e845dbb9168821/header.jpg?t=1782314340",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798141363
+    },
+    {
       "id": 194821,
       "name": "Nine Sols",
       "slug": "nine-sols",
@@ -11734,54 +11783,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798141359
-    },
-    {
-      "id": 171233,
-      "name": "Deltarune",
-      "slug": "deltarune",
-      "summary": "Dive into the parallel story to UNDERTALE! Fight or spare your way through action-packed battles as you explore a mysterious world alongside an endearing cast of new and familiar characters.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9m71.jpg",
-      "genres": [
-        "Music",
-        "Puzzle",
-        "Role-playing (RPG)",
-        "Turn-based strategy (TBS)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2025-06-04",
-      "release_ts": 1748995200,
-      "rating": 84.1,
-      "critic_rating": null,
-      "total_rating": 84.1,
-      "total_rating_count": 106,
-      "time_to_beat_hours": {
-        "hastily": 17.0,
-        "normally": 23.0,
-        "completely": 43.0
-      },
-      "similar_ids": [
-        191435,
-        135994
-      ],
-      "steam_app_id": "1671210",
-      "steam_url": "https://store.steampowered.com/app/1671210",
-      "epic_url": null,
-      "has_demo": true,
-      "demo_appid": "1690940",
-      "demo_url": "https://store.steampowered.com/app/1690940/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/7ccda5b1631d2e60cc756a3271e845dbb9168821/header.jpg?t=1782314340",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798141363
     },
     {
       "id": 314265,
@@ -12053,7 +12054,7 @@
       "rating": 68.0,
       "critic_rating": 82.0,
       "total_rating": 75.0,
-      "total_rating_count": 93,
+      "total_rating_count": 94,
       "time_to_beat_hours": {
         "hastily": 34004.7,
         "normally": 25017.2,
@@ -12154,6 +12155,47 @@
       "steam_checked_at": 1798227645
     },
     {
+      "id": 248643,
+      "name": "Enshrouded",
+      "slug": "enshrouded",
+      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-15",
+      "release_ts": 1792022400,
+      "rating": 74.6,
+      "critic_rating": 90.0,
+      "total_rating": 82.3,
+      "total_rating_count": 91,
+      "time_to_beat_hours": {
+        "normally": 200.0
+      },
+      "similar_ids": [
+        214394,
+        208476
+      ],
+      "steam_app_id": "1203620",
+      "steam_url": "https://store.steampowered.com/app/1203620",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "summary_zh": "《霧鎖王國》是一款單人及合作生存動作 RPG，你的自由與創意永遠是第一優先。征服吞噬餘火之谷的腐化迷霧「霧幕」：探索一個手工打造、充滿秘密的世界，隨心所欲塑造你的英雄，並在完全可改造的大地上，隨處建造任何東西。",
+      "name_zh": "霧鎖王國 (Enshrouded)",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798227665
+    },
+    {
       "id": 148228,
       "name": "V Rising",
       "slug": "v-rising",
@@ -12207,9 +12249,9 @@
       ],
       "release_date": "2026-04-29",
       "release_ts": 1777420800,
-      "rating": 56.0,
+      "rating": 55.9,
       "critic_rating": null,
-      "total_rating": 56.0,
+      "total_rating": 55.9,
       "total_rating_count": 90,
       "time_to_beat_hours": null,
       "similar_ids": [
@@ -12231,47 +12273,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798227653
-    },
-    {
-      "id": 248643,
-      "name": "Enshrouded",
-      "slug": "enshrouded",
-      "summary": "You are Flameborn, last ember of hope of a dying race. Awaken, survive the terror of a corrupting fog, and reclaim the lost beauty of your kingdom. Venture into a vast world, vanquish punishing bosses, build grand halls and forge your path in this co-op survival Action RPG for up to 16 players.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod12a.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-15",
-      "release_ts": 1792022400,
-      "rating": 74.6,
-      "critic_rating": 90.0,
-      "total_rating": 82.3,
-      "total_rating_count": 90,
-      "time_to_beat_hours": {
-        "normally": 200.0
-      },
-      "similar_ids": [
-        214394,
-        208476
-      ],
-      "steam_app_id": "1203620",
-      "steam_url": "https://store.steampowered.com/app/1203620",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-      "summary_zh": "《霧鎖王國》是一款單人及合作生存動作 RPG，你的自由與創意永遠是第一優先。征服吞噬餘火之谷的腐化迷霧「霧幕」：探索一個手工打造、充滿秘密的世界，隨心所欲塑造你的英雄，並在完全可改造的大地上，隨處建造任何東西。",
-      "name_zh": "霧鎖王國 (Enshrouded)",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798227665
     },
     {
       "id": 95118,
@@ -13019,7 +13020,7 @@
       "name": "Arknights: Endfield",
       "slug": "arknights-endfield",
       "summary": "Arknights: Endfield is a 3D real-time strategy RPG developed by HYPERGRYPH. You will take on the role of the Endministrator of Endfield Industries, set out across Talos-II to uncover its secrets, and defend and expand the frontiers of human civilization.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codg98.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe34r.jpg",
       "genres": [
         "Role-playing (RPG)",
         "Strategy",
@@ -13058,6 +13059,44 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400159
+    },
+    {
+      "id": 403310,
+      "name": "Call of Duty: Modern Warfare 4",
+      "slug": "call-of-duty-modern-warfare-4",
+      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-23",
+      "release_ts": 1792713600,
+      "rating": 77.2,
+      "critic_rating": 86.7,
+      "total_rating": 81.9,
+      "total_rating_count": 71,
+      "time_to_beat_hours": {
+        "hastily": 41.7,
+        "normally": 9.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "4435490",
+      "steam_url": "https://store.steampowered.com/app/4435490",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/f3c9d9d7793ad9259f34e6d671aca97dd35e4ab7/header_tchinese.jpg?t=1797360964",
+      "summary_zh": "在《決勝時刻®：現代戰爭® 4》中，朝鮮半島爆發戰爭，北韓發動全面入侵，世界局勢瀕臨失控。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798400168
     },
     {
       "id": 250621,
@@ -13101,44 +13140,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400163
-    },
-    {
-      "id": 403310,
-      "name": "Call of Duty: Modern Warfare 4",
-      "slug": "call-of-duty-modern-warfare-4",
-      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-23",
-      "release_ts": 1792713600,
-      "rating": 80.0,
-      "critic_rating": 86.7,
-      "total_rating": 83.3,
-      "total_rating_count": 70,
-      "time_to_beat_hours": {
-        "hastily": 41.7,
-        "normally": 9.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "4435490",
-      "steam_url": "https://store.steampowered.com/app/4435490",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/f3c9d9d7793ad9259f34e6d671aca97dd35e4ab7/header_tchinese.jpg?t=1797360964",
-      "summary_zh": "在《決勝時刻®：現代戰爭® 4》中，朝鮮半島爆發戰爭，北韓發動全面入侵，世界局勢瀕臨失控。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798400168
     },
     {
       "id": 250634,
