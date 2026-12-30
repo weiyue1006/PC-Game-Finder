@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:49:14.053247+00:00",
+  "updated_at": "2026-12-30T19:49:14.270268+00:00",
   "count": 299,
   "games": [
     {
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4593,
+      "total_rating_count": 4594,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.3,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4425,
+      "total_rating_count": 4427,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4184,
+      "total_rating_count": 4185,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4105,
+      "total_rating_count": 4106,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 3.9,
@@ -587,7 +587,7 @@
       "rating": 88.4,
       "critic_rating": 80.0,
       "total_rating": 84.2,
-      "total_rating_count": 2985,
+      "total_rating_count": 2984,
       "time_to_beat_hours": {
         "hastily": 7.5,
         "normally": 11.8,
@@ -682,7 +682,7 @@
       "rating": 87.6,
       "critic_rating": 91.2,
       "total_rating": 89.4,
-      "total_rating_count": 2756,
+      "total_rating_count": 2757,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 24.5,
@@ -1155,7 +1155,7 @@
       "rating": 83.5,
       "critic_rating": 89.5,
       "total_rating": 86.5,
-      "total_rating_count": 2273,
+      "total_rating_count": 2274,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 21.6,
@@ -1387,7 +1387,7 @@
       "rating": 84.9,
       "critic_rating": 84.8,
       "total_rating": 84.8,
-      "total_rating_count": 1950,
+      "total_rating_count": 1951,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 16.1,
@@ -2043,7 +2043,7 @@
       "rating": 86.3,
       "critic_rating": 90.2,
       "total_rating": 88.2,
-      "total_rating_count": 1778,
+      "total_rating_count": 1780,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 59.4,
@@ -2093,7 +2093,7 @@
       "rating": 85.9,
       "critic_rating": 84.4,
       "total_rating": 85.1,
-      "total_rating_count": 1772,
+      "total_rating_count": 1773,
       "time_to_beat_hours": {
         "hastily": 10.3,
         "normally": 13.3,
@@ -2165,6 +2165,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 1877,
+      "name": "Cyberpunk 2077",
+      "slug": "cyberpunk-2077",
+      "summary": "Cyberpunk 2077 is an open-world action-adventure game set in Night City, a sprawling metropolis driven by power, glamour, and body modification. Players assume the role of V, a mercenary outlaw in pursuit of a unique implant that holds the key to immortality. The game allows extensive customization of cyberware, skills, and playstyle. Choices made throughout the journey influence both the narrative and the world.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
+      "genres": [
+        "Shooter",
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2020-12-10",
+      "release_ts": 1607558400,
+      "rating": 83.4,
+      "critic_rating": 75.2,
+      "total_rating": 79.3,
+      "total_rating_count": 1725,
+      "time_to_beat_hours": {
+        "hastily": 32.8,
+        "normally": 72.7,
+        "completely": 129.2
+      },
+      "similar_ids": [
+        134612,
+        252827
+      ],
+      "steam_app_id": "1091500",
+      "steam_url": "https://store.steampowered.com/app/1091500",
+      "epic_url": "https://store.epicgames.com/en-US/p/cyberpunk-2077",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 119171,
       "name": "Baldur's Gate III",
       "slug": "baldurs-gate-iii",
@@ -2200,51 +2245,6 @@
       "steam_app_id": "1086940",
       "steam_url": "https://store.steampowered.com/app/1086940",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1877,
-      "name": "Cyberpunk 2077",
-      "slug": "cyberpunk-2077",
-      "summary": "Cyberpunk 2077 is an open-world action-adventure game set in Night City, a sprawling metropolis driven by power, glamour, and body modification. Players assume the role of V, a mercenary outlaw in pursuit of a unique implant that holds the key to immortality. The game allows extensive customization of cyberware, skills, and playstyle. Choices made throughout the journey influence both the narrative and the world.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2020-12-10",
-      "release_ts": 1607558400,
-      "rating": 83.4,
-      "critic_rating": 75.2,
-      "total_rating": 79.3,
-      "total_rating_count": 1722,
-      "time_to_beat_hours": {
-        "hastily": 32.8,
-        "normally": 72.7,
-        "completely": 129.2
-      },
-      "similar_ids": [
-        134612,
-        252827
-      ],
-      "steam_app_id": "1091500",
-      "steam_url": "https://store.steampowered.com/app/1091500",
-      "epic_url": "https://store.epicgames.com/en-US/p/cyberpunk-2077",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2366,7 +2366,7 @@
       "rating": 80.9,
       "critic_rating": 84.0,
       "total_rating": 82.5,
-      "total_rating_count": 1651,
+      "total_rating_count": 1652,
       "time_to_beat_hours": {
         "hastily": 2.6,
         "normally": 3.9,
@@ -2412,7 +2412,7 @@
       "rating": 84.3,
       "critic_rating": 95.0,
       "total_rating": 89.7,
-      "total_rating_count": 1651,
+      "total_rating_count": 1652,
       "time_to_beat_hours": {
         "normally": 18.7,
         "completely": 38.6
@@ -2545,7 +2545,7 @@
       "rating": 85.1,
       "critic_rating": 80.6,
       "total_rating": 82.8,
-      "total_rating_count": 1607,
+      "total_rating_count": 1608,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 45.6,
@@ -2634,10 +2634,10 @@
       ],
       "release_date": "2002-08-29",
       "release_ts": 1030579200,
-      "rating": 86.2,
+      "rating": 86.0,
       "critic_rating": 62.7,
       "total_rating": 74.4,
-      "total_rating_count": 1575,
+      "total_rating_count": 1576,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 20.3,
@@ -2816,7 +2816,7 @@
       "rating": 90.3,
       "critic_rating": 93.7,
       "total_rating": 92.0,
-      "total_rating_count": 1516,
+      "total_rating_count": 1517,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 38.8,
@@ -2866,7 +2866,7 @@
       "rating": 86.7,
       "critic_rating": 91.3,
       "total_rating": 89.0,
-      "total_rating_count": 1507,
+      "total_rating_count": 1508,
       "time_to_beat_hours": {
         "hastily": 10.6,
         "normally": 20.1,
@@ -3326,7 +3326,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1343,
+      "total_rating_count": 1344,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3637,7 +3637,7 @@
       "rating": 83.7,
       "critic_rating": 80.4,
       "total_rating": 82.0,
-      "total_rating_count": 1255,
+      "total_rating_count": 1256,
       "time_to_beat_hours": {
         "hastily": 8.5,
         "normally": 12.5,
@@ -3819,7 +3819,7 @@
       "rating": 78.8,
       "critic_rating": 79.3,
       "total_rating": 79.0,
-      "total_rating_count": 1230,
+      "total_rating_count": 1231,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 4.7,
@@ -3905,8 +3905,8 @@
       "release_ts": 1616630400,
       "rating": 88.2,
       "critic_rating": 90.3,
-      "total_rating": 89.3,
-      "total_rating_count": 1226,
+      "total_rating": 89.2,
+      "total_rating_count": 1227,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -3996,7 +3996,7 @@
       "rating": 85.4,
       "critic_rating": 93.9,
       "total_rating": 89.6,
-      "total_rating_count": 1210,
+      "total_rating_count": 1211,
       "time_to_beat_hours": {
         "hastily": 2.1,
         "normally": 2.9,
@@ -4356,7 +4356,7 @@
       "rating": 81.4,
       "critic_rating": 80.2,
       "total_rating": 80.8,
-      "total_rating_count": 1156,
+      "total_rating_count": 1157,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 11.0,
@@ -4549,7 +4549,7 @@
       "rating": 84.0,
       "critic_rating": 84.3,
       "total_rating": 84.1,
-      "total_rating_count": 1125,
+      "total_rating_count": 1126,
       "time_to_beat_hours": {
         "hastily": 6.7,
         "normally": 7.9,
@@ -4966,7 +4966,7 @@
       "rating": 84.4,
       "critic_rating": 92.1,
       "total_rating": 88.2,
-      "total_rating_count": 1065,
+      "total_rating_count": 1066,
       "time_to_beat_hours": {
         "hastily": 16.1,
         "normally": 40.3,
@@ -5327,7 +5327,7 @@
       "rating": 75.3,
       "critic_rating": 84.0,
       "total_rating": 79.7,
-      "total_rating_count": 1038,
+      "total_rating_count": 1039,
       "time_to_beat_hours": {
         "hastily": 15767.4,
         "normally": 14451.9,
@@ -5369,7 +5369,7 @@
       "rating": 83.6,
       "critic_rating": 87.0,
       "total_rating": 85.3,
-      "total_rating_count": 1027,
+      "total_rating_count": 1028,
       "time_to_beat_hours": {
         "hastily": 1.1,
         "normally": 2.5,
@@ -5502,7 +5502,7 @@
       "rating": 83.1,
       "critic_rating": 83.4,
       "total_rating": 83.3,
-      "total_rating_count": 1004,
+      "total_rating_count": 1005,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 21.3,
@@ -6098,7 +6098,7 @@
       "rating": 89.1,
       "critic_rating": null,
       "total_rating": 89.1,
-      "total_rating_count": 918,
+      "total_rating_count": 917,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 46.7,
@@ -6147,7 +6147,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 914,
+      "total_rating_count": 915,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -6495,10 +6495,10 @@
       ],
       "release_date": "2002-05-01",
       "release_ts": 1020211200,
-      "rating": 85.4,
+      "rating": 85.3,
       "critic_rating": 63.2,
       "total_rating": 74.3,
-      "total_rating_count": 870,
+      "total_rating_count": 871,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 89.7,
@@ -6677,7 +6677,7 @@
       "rating": 79.7,
       "critic_rating": 81.1,
       "total_rating": 80.4,
-      "total_rating_count": 863,
+      "total_rating_count": 864,
       "time_to_beat_hours": {
         "hastily": 8.5,
         "normally": 10.1,
@@ -6790,6 +6790,53 @@
       "steam_checked_at": null
     },
     {
+      "id": 2003,
+      "name": "Batman: Arkham Origins",
+      "slug": "batman-arkham-origins",
+      "summary": "Batman: Arkham Origins features an expanded Gotham City and introduces an original prequel storyline occurring several years before the events of Batman: Arkham Asylum and Batman: Arkham City.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nmd.jpg",
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2013-10-24",
+      "release_ts": 1382572800,
+      "rating": 75.2,
+      "critic_rating": 71.1,
+      "total_rating": 73.1,
+      "total_rating_count": 851,
+      "time_to_beat_hours": {
+        "hastily": 15.0,
+        "normally": 21.2,
+        "completely": 46.6
+      },
+      "similar_ids": [
+        501,
+        5503,
+        500,
+        960,
+        3025,
+        1121
+      ],
+      "steam_app_id": "209000",
+      "steam_url": "https://store.steampowered.com/app/209000",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 80,
       "name": "The Witcher",
       "slug": "the-witcher",
@@ -6824,53 +6871,6 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 2003,
-      "name": "Batman: Arkham Origins",
-      "slug": "batman-arkham-origins",
-      "summary": "Batman: Arkham Origins features an expanded Gotham City and introduces an original prequel storyline occurring several years before the events of Batman: Arkham Asylum and Batman: Arkham City.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nmd.jpg",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2013-10-24",
-      "release_ts": 1382572800,
-      "rating": 75.2,
-      "critic_rating": 71.1,
-      "total_rating": 73.1,
-      "total_rating_count": 850,
-      "time_to_beat_hours": {
-        "hastily": 15.0,
-        "normally": 21.2,
-        "completely": 46.6
-      },
-      "similar_ids": [
-        501,
-        5503,
-        500,
-        960,
-        3025,
-        1121
-      ],
-      "steam_app_id": "209000",
-      "steam_url": "https://store.steampowered.com/app/209000",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -7295,6 +7295,49 @@
       "steam_checked_at": null
     },
     {
+      "id": 836,
+      "name": "Prince of Persia: The Sands of Time",
+      "slug": "prince-of-persia-the-sands-of-time",
+      "summary": "Deceived by the treacherous Vizier, I was led to unleash the Sands of Time curse upon the Sultan's kingdom. With little but an ancient dagger and a devious princess to aid me, I must undo my fatal mistake. Mine is a fight for survival… not glory.\n\n• Reverse, accelerate, and slow time itself with the almighty Sands of Time.\n• Master the Prince's speed, agility, and ferocious fighting skills.\n• Explore and survive the vast kingdoms of medieval Persia.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4t8l.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2003-11-11",
+      "release_ts": 1068508800,
+      "rating": 81.6,
+      "critic_rating": 84.2,
+      "total_rating": 82.9,
+      "total_rating_count": 795,
+      "time_to_beat_hours": {
+        "hastily": 4.5,
+        "normally": 10.0,
+        "completely": 11.0
+      },
+      "similar_ids": [
+        127
+      ],
+      "steam_app_id": "13600",
+      "steam_url": "https://store.steampowered.com/app/13600",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 103298,
       "name": "Doom Eternal",
       "slug": "doom-eternal",
@@ -7324,49 +7367,6 @@
       "steam_app_id": "782330",
       "steam_url": "https://store.steampowered.com/app/782330",
       "epic_url": "https://store.epicgames.com/en-US/p/doom-eternal",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 836,
-      "name": "Prince of Persia: The Sands of Time",
-      "slug": "prince-of-persia-the-sands-of-time",
-      "summary": "Deceived by the treacherous Vizier, I was led to unleash the Sands of Time curse upon the Sultan's kingdom. With little but an ancient dagger and a devious princess to aid me, I must undo my fatal mistake. Mine is a fight for survival… not glory.\n\n• Reverse, accelerate, and slow time itself with the almighty Sands of Time.\n• Master the Prince's speed, agility, and ferocious fighting skills.\n• Explore and survive the vast kingdoms of medieval Persia.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4t8l.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2003-11-11",
-      "release_ts": 1068508800,
-      "rating": 81.6,
-      "critic_rating": 84.2,
-      "total_rating": 82.9,
-      "total_rating_count": 793,
-      "time_to_beat_hours": {
-        "hastily": 4.5,
-        "normally": 10.0,
-        "completely": 11.0
-      },
-      "similar_ids": [
-        127
-      ],
-      "steam_app_id": "13600",
-      "steam_url": "https://store.steampowered.com/app/13600",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -7535,7 +7535,7 @@
       "rating": 81.4,
       "critic_rating": 85.0,
       "total_rating": 83.2,
-      "total_rating_count": 779,
+      "total_rating_count": 780,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 6.7,
@@ -8510,7 +8510,7 @@
       "rating": 77.3,
       "critic_rating": 75.4,
       "total_rating": 76.3,
-      "total_rating_count": 698,
+      "total_rating_count": 699,
       "time_to_beat_hours": {
         "hastily": 5.2,
         "normally": 6.3,
@@ -8550,7 +8550,7 @@
       "rating": 78.6,
       "critic_rating": 83.3,
       "total_rating": 80.9,
-      "total_rating_count": 697,
+      "total_rating_count": 698,
       "time_to_beat_hours": {
         "hastily": 468.5,
         "normally": 819.1,
@@ -8944,7 +8944,7 @@
       "rating": 85.5,
       "critic_rating": null,
       "total_rating": 85.5,
-      "total_rating_count": 674,
+      "total_rating_count": 673,
       "time_to_beat_hours": {
         "hastily": 10.0,
         "normally": 25.0,
@@ -9389,7 +9389,7 @@
       "rating": 86.5,
       "critic_rating": 85.0,
       "total_rating": 85.7,
-      "total_rating_count": 326,
+      "total_rating_count": 327,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9538,7 +9538,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955521
+      "steam_checked_at": 1798660108
     },
     {
       "id": 15536,
@@ -9575,14 +9575,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955526
+      "steam_checked_at": 1798660113
     },
     {
       "id": 298526,
@@ -9625,7 +9625,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955531
+      "steam_checked_at": 1798660118
     },
     {
       "id": 185258,
@@ -9667,7 +9667,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955536
+      "steam_checked_at": 1798660123
     },
     {
       "id": 136879,
@@ -9710,7 +9710,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955541
+      "steam_checked_at": 1798660127
     },
     {
       "id": 325594,
@@ -9754,7 +9754,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955546
+      "steam_checked_at": 1798660132
     },
     {
       "id": 142415,
@@ -9795,7 +9795,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955551
+      "steam_checked_at": 1798660137
     },
     {
       "id": 125642,
@@ -9832,14 +9832,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955556
+      "steam_checked_at": 1798660142
     },
     {
       "id": 5574,
@@ -9888,7 +9888,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955560
+      "steam_checked_at": 1798660146
     },
     {
       "id": 277143,
@@ -9930,7 +9930,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955565
+      "steam_checked_at": 1798660152
     },
     {
       "id": 141114,
@@ -9950,7 +9950,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 224,
+      "total_rating_count": 225,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -10197,7 +10197,7 @@
       "rating": 79.7,
       "critic_rating": 78.8,
       "total_rating": 79.3,
-      "total_rating_count": 190,
+      "total_rating_count": 191,
       "time_to_beat_hours": {
         "hastily": 10.3,
         "normally": 33.2,
@@ -10260,6 +10260,51 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797955819
+    },
+    {
+      "id": 133236,
+      "name": "Final Fantasy VII Rebirth",
+      "slug": "final-fantasy-vii-rebirth",
+      "summary": "Final Fantasy VII Rebirth is the second entry in the Final Fantasy VII remake project, which retells the story of the genre-redefining RPG across three distinct games. Iconic heroes Cloud, Barret, Tifa, Aerith and Red XIII have escaped from the dystopian city Midgar and are now in pursuit of Sephiroth, the vengeful swordsman from Cloud’s past who was thought to be dead.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-02-29",
+      "release_ts": 1709164800,
+      "rating": 89.7,
+      "critic_rating": 88.7,
+      "total_rating": 89.2,
+      "total_rating_count": 173,
+      "time_to_beat_hours": {
+        "hastily": 53.6,
+        "normally": 97.3,
+        "completely": 101.0
+      },
+      "similar_ids": [
+        115060,
+        279661,
+        136879
+      ],
+      "steam_app_id": "2909400",
+      "steam_url": "https://store.steampowered.com/app/2909400",
+      "epic_url": "https://store.epicgames.com/en-US/p/final-fantasy-vii-rebirth",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+      "summary_zh": "克勞德一行人脫離魔晄都市米德加，踏進廣袤的世界展開旅程。 本作有全新的故事、在廣闊世界中的自由冒險以及增進與夥伴間情誼的戰鬥， 帶來繼《FINAL FANTASY VII REMAKE》之後更加進化的遊戲體驗。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956584
     },
     {
       "id": 117170,
@@ -10382,51 +10427,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797955828
-    },
-    {
-      "id": 133236,
-      "name": "Final Fantasy VII Rebirth",
-      "slug": "final-fantasy-vii-rebirth",
-      "summary": "Final Fantasy VII Rebirth is the second entry in the Final Fantasy VII remake project, which retells the story of the genre-redefining RPG across three distinct games. Iconic heroes Cloud, Barret, Tifa, Aerith and Red XIII have escaped from the dystopian city Midgar and are now in pursuit of Sephiroth, the vengeful swordsman from Cloud’s past who was thought to be dead.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-02-29",
-      "release_ts": 1709164800,
-      "rating": 89.7,
-      "critic_rating": 88.7,
-      "total_rating": 89.2,
-      "total_rating_count": 172,
-      "time_to_beat_hours": {
-        "hastily": 53.6,
-        "normally": 97.3,
-        "completely": 101.0
-      },
-      "similar_ids": [
-        115060,
-        279661,
-        136879
-      ],
-      "steam_app_id": "2909400",
-      "steam_url": "https://store.steampowered.com/app/2909400",
-      "epic_url": "https://store.epicgames.com/en-US/p/final-fantasy-vii-rebirth",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-      "summary_zh": "克勞德一行人脫離魔晄都市米德加，踏進廣袤的世界展開旅程。 本作有全新的故事、在廣闊世界中的自由冒險以及增進與夥伴間情誼的戰鬥， 帶來繼《FINAL FANTASY VII REMAKE》之後更加進化的遊戲體驗。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956584
     },
     {
       "id": 349524,
@@ -10729,6 +10729,48 @@
       "steam_checked_at": 1797968868
     },
     {
+      "id": 252647,
+      "name": "Persona 3 Reload",
+      "slug": "persona-3-reload",
+      "summary": "Step into the shoes of a transfer student thrust into an unexpected fate when entering the hour \"hidden\" between one day and the next. Awaken an incredible power and chase the mysteries of the Dark Hour, fight for your friends, and leave a mark on their memories forever.\n\nPersona 3 Reload is a captivating reimagining of the genre-defining RPG, reborn for the modern era.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4jz.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-02-02",
+      "release_ts": 1706832000,
+      "rating": 90.3,
+      "critic_rating": 88.6,
+      "total_rating": 89.5,
+      "total_rating_count": 149,
+      "time_to_beat_hours": {
+        "hastily": 63.5,
+        "normally": 84.2,
+        "completely": 130.0
+      },
+      "similar_ids": [
+        217623
+      ],
+      "steam_app_id": "2161700",
+      "steam_url": "https://store.steampowered.com/app/2161700",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "3358440",
+      "demo_url": "https://store.steampowered.com/app/3358440/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+      "summary_zh": "《女神異聞錄３》大幅翻新，於現行最新遊戲平台上重新復甦！",
+      "name_zh": "女神異聞錄３ Reload",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956612
+    },
+    {
       "id": 252476,
       "name": "Prince of Persia: The Lost Crown",
       "slug": "prince-of-persia-the-lost-crown",
@@ -10770,48 +10812,6 @@
       "steam_checked_at": 1797968872
     },
     {
-      "id": 252647,
-      "name": "Persona 3 Reload",
-      "slug": "persona-3-reload",
-      "summary": "Step into the shoes of a transfer student thrust into an unexpected fate when entering the hour \"hidden\" between one day and the next. Awaken an incredible power and chase the mysteries of the Dark Hour, fight for your friends, and leave a mark on their memories forever.\n\nPersona 3 Reload is a captivating reimagining of the genre-defining RPG, reborn for the modern era.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4jz.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-02-02",
-      "release_ts": 1706832000,
-      "rating": 89.7,
-      "critic_rating": 88.6,
-      "total_rating": 89.2,
-      "total_rating_count": 148,
-      "time_to_beat_hours": {
-        "hastily": 63.5,
-        "normally": 84.2,
-        "completely": 130.0
-      },
-      "similar_ids": [
-        217623
-      ],
-      "steam_app_id": "2161700",
-      "steam_url": "https://store.steampowered.com/app/2161700",
-      "epic_url": null,
-      "has_demo": true,
-      "demo_appid": "3358440",
-      "demo_url": "https://store.steampowered.com/app/3358440/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
-      "summary_zh": "《女神異聞錄３》大幅翻新，於現行最新遊戲平台上重新復甦！",
-      "name_zh": "女神異聞錄３ Reload",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956612
-    },
-    {
       "id": 314276,
       "name": "Mafia: The Old Country",
       "slug": "mafia-the-old-country",
@@ -10829,7 +10829,7 @@
       "rating": 76.4,
       "critic_rating": 77.8,
       "total_rating": 77.1,
-      "total_rating_count": 144,
+      "total_rating_count": 145,
       "time_to_beat_hours": {
         "hastily": 11.6,
         "normally": 12.8,
@@ -11426,7 +11426,7 @@
       "rating": 72.6,
       "critic_rating": 82.0,
       "total_rating": 77.3,
-      "total_rating_count": 121,
+      "total_rating_count": 122,
       "time_to_beat_hours": {
         "normally": 6.2
       },
@@ -11852,7 +11852,8 @@
       },
       "similar_ids": [
         214394,
-        151665
+        151665,
+        148228
       ],
       "steam_app_id": "2139460",
       "steam_url": "https://store.steampowered.com/app/2139460",
@@ -12077,6 +12078,49 @@
       "steam_checked_at": 1798227641
     },
     {
+      "id": 204634,
+      "name": "The Alters",
+      "slug": "the-alters",
+      "summary": "Explore an emotional sci-fi game with a unique blend of survival, adventure, and base-building elements. Help Jan Dolski, the sole survivor of an ill-fated space expedition, create alternative versions of himself to escape a hostile planet and tackle personal turmoils with this unconventional crew.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaju.jpg",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-06-13",
+      "release_ts": 1749772800,
+      "rating": 80.2,
+      "critic_rating": 86.6,
+      "total_rating": 83.4,
+      "total_rating_count": 93,
+      "time_to_beat_hours": {
+        "hastily": 22.5,
+        "normally": 30.0,
+        "completely": 51.5
+      },
+      "similar_ids": [
+        134612,
+        135994
+      ],
+      "steam_app_id": "1601570",
+      "steam_url": "https://store.steampowered.com/app/1601570",
+      "epic_url": "https://store.epicgames.com/en-US/p/the-alters-5df5b6",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1797521986",
+      "summary_zh": "體驗這款斬獲殊榮的劇情向科幻生存遊戲，幫助遇難太空探險隊的倖存者揚·道爾斯基創造不同的分身，帶領一支非比尋常的團隊，逃離這顆危機四伏的星球，擺脫內心的掙扎。",
+      "name_zh": "多重人生",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798227645
+    },
+    {
       "id": 159029,
       "name": "XDefiant",
       "slug": "xdefiant",
@@ -12110,49 +12154,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": null
-    },
-    {
-      "id": 204634,
-      "name": "The Alters",
-      "slug": "the-alters",
-      "summary": "Explore an emotional sci-fi game with a unique blend of survival, adventure, and base-building elements. Help Jan Dolski, the sole survivor of an ill-fated space expedition, create alternative versions of himself to escape a hostile planet and tackle personal turmoils with this unconventional crew.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaju.jpg",
-      "genres": [
-        "Simulator",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-06-13",
-      "release_ts": 1749772800,
-      "rating": 80.2,
-      "critic_rating": 86.6,
-      "total_rating": 83.4,
-      "total_rating_count": 92,
-      "time_to_beat_hours": {
-        "hastily": 22.5,
-        "normally": 30.0,
-        "completely": 51.5
-      },
-      "similar_ids": [
-        134612,
-        135994
-      ],
-      "steam_app_id": "1601570",
-      "steam_url": "https://store.steampowered.com/app/1601570",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-alters-5df5b6",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/05e3c5b872152c1ba70f6a0def8cf49ae2123a4b/header.jpg?t=1797521986",
-      "summary_zh": "體驗這款斬獲殊榮的劇情向科幻生存遊戲，幫助遇難太空探險隊的倖存者揚·道爾斯基創造不同的分身，帶領一支非比尋常的團隊，逃離這顆危機四伏的星球，擺脫內心的掙扎。",
-      "name_zh": "多重人生",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798227645
     },
     {
       "id": 248643,
@@ -12810,6 +12811,43 @@
       "steam_checked_at": 1798313646
     },
     {
+      "id": 284721,
+      "name": "Until Dawn",
+      "slug": "until-dawn--1",
+      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-10-04",
+      "release_ts": 1728000000,
+      "rating": 80.8,
+      "critic_rating": 78.0,
+      "total_rating": 79.4,
+      "total_rating_count": 76,
+      "time_to_beat_hours": {
+        "completely": 11.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2172010",
+      "steam_url": "https://store.steampowered.com/app/2172010",
+      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172010/header.jpg?t=1750959555",
+      "summary_zh": "專為PC重新打造及增強，《Until Dawn》邀請您重溫惡夢，讓自己沉浸在毛骨悚然的砍殺恐怖體驗中，每個決定都攸關生死。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798313654
+    },
+    {
       "id": 262529,
       "name": "Little Nightmares III",
       "slug": "little-nightmares-iii--1",
@@ -12853,43 +12891,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400150
-    },
-    {
-      "id": 284721,
-      "name": "Until Dawn",
-      "slug": "until-dawn--1",
-      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-10-04",
-      "release_ts": 1728000000,
-      "rating": 80.8,
-      "critic_rating": 78.0,
-      "total_rating": 79.4,
-      "total_rating_count": 75,
-      "time_to_beat_hours": {
-        "completely": 11.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2172010",
-      "steam_url": "https://store.steampowered.com/app/2172010",
-      "epic_url": "https://store.epicgames.com/en-US/p/until-dawn",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172010/header.jpg?t=1750959555",
-      "summary_zh": "專為PC重新打造及增強，《Until Dawn》邀請您重溫惡夢，讓自己沉浸在毛骨悚然的砍殺恐怖體驗中，每個決定都攸關生死。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798313654
     },
     {
       "id": 265111,
@@ -13061,6 +13062,49 @@
       "steam_checked_at": 1798400159
     },
     {
+      "id": 250621,
+      "name": "Neva",
+      "slug": "neva",
+      "summary": "Neva is an action-adventure game developed by Nomada Studio and published by Devolver Digital.\nThe gameplay combines side-scrolling platforming with environmental puzzles and combat.\nNeva has been praised for its stunning art style, emotional storytelling, and refined gameplay mechanics, building upon the foundation laid by GRIS.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2024-10-15",
+      "release_ts": 1728950400,
+      "rating": 82.9,
+      "critic_rating": 92.5,
+      "total_rating": 87.7,
+      "total_rating_count": 72,
+      "time_to_beat_hours": {
+        "hastily": 4.0,
+        "normally": 5.0,
+        "completely": 4.9
+      },
+      "similar_ids": [],
+      "steam_app_id": "2420660",
+      "steam_url": "https://store.steampowered.com/app/2420660",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg?t=1771587898",
+      "summary_zh": "感受動人心弦的故事，瞭解女子與一隻高貴的狼所建立起的畢生羈絆，一起在迅速消逝的世界裡展開精彩冒險。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798400163
+    },
+    {
       "id": 403310,
       "name": "Call of Duty: Modern Warfare 4",
       "slug": "call-of-duty-modern-warfare-4",
@@ -13097,49 +13141,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400168
-    },
-    {
-      "id": 250621,
-      "name": "Neva",
-      "slug": "neva",
-      "summary": "Neva is an action-adventure game developed by Nomada Studio and published by Devolver Digital.\nThe gameplay combines side-scrolling platforming with environmental puzzles and combat.\nNeva has been praised for its stunning art style, emotional storytelling, and refined gameplay mechanics, building upon the foundation laid by GRIS.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2024-10-15",
-      "release_ts": 1728950400,
-      "rating": 82.9,
-      "critic_rating": 92.5,
-      "total_rating": 87.7,
-      "total_rating_count": 71,
-      "time_to_beat_hours": {
-        "hastily": 4.0,
-        "normally": 5.0,
-        "completely": 4.9
-      },
-      "similar_ids": [],
-      "steam_app_id": "2420660",
-      "steam_url": "https://store.steampowered.com/app/2420660",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg?t=1771587898",
-      "summary_zh": "感受動人心弦的故事，瞭解女子與一隻高貴的狼所建立起的畢生羈絆，一起在迅速消逝的世界裡展開精彩冒險。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798400163
     },
     {
       "id": 250634,
