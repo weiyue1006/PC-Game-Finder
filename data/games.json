@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:49:14.270268+00:00",
+  "updated_at": "2026-12-31T19:42:44.513917+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6137,
+      "total_rating_count": 6138,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4025,
+      "total_rating_count": 4026,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -346,7 +346,7 @@
       "rating": 91.9,
       "critic_rating": 96.2,
       "total_rating": 94.0,
-      "total_rating_count": 3723,
+      "total_rating_count": 3725,
       "time_to_beat_hours": {
         "hastily": 30.7,
         "normally": 32.9,
@@ -489,7 +489,7 @@
       "rating": 86.7,
       "critic_rating": 92.6,
       "total_rating": 89.7,
-      "total_rating_count": 3276,
+      "total_rating_count": 3278,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.8,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2409,
+      "total_rating_count": 2410,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1111,7 +1111,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2316,
+      "total_rating_count": 2317,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -1202,10 +1202,10 @@
       ],
       "release_date": "2011-11-18",
       "release_ts": 1321574400,
-      "rating": 85.2,
+      "rating": 85.1,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2128,
+      "total_rating_count": 2129,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1963,
+      "total_rating_count": 1964,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1481,7 +1481,7 @@
       ],
       "release_date": "2015-01-29",
       "release_ts": 1422489600,
-      "rating": 83.0,
+      "rating": 82.9,
       "critic_rating": 78.8,
       "total_rating": 80.9,
       "total_rating_count": 1925,
@@ -1574,7 +1574,7 @@
       "rating": 84.2,
       "critic_rating": 87.9,
       "total_rating": 86.0,
-      "total_rating_count": 1882,
+      "total_rating_count": 1883,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1766,7 +1766,7 @@
       "rating": 89.3,
       "critic_rating": 93.5,
       "total_rating": 91.4,
-      "total_rating_count": 1828,
+      "total_rating_count": 1829,
       "time_to_beat_hours": {
         "hastily": 38.7,
         "normally": 68.6,
@@ -2043,7 +2043,7 @@
       "rating": 86.3,
       "critic_rating": 90.2,
       "total_rating": 88.2,
-      "total_rating_count": 1780,
+      "total_rating_count": 1781,
       "time_to_beat_hours": {
         "hastily": 25.0,
         "normally": 59.4,
@@ -2231,7 +2231,7 @@
       "rating": 95.3,
       "critic_rating": 94.5,
       "total_rating": 94.9,
-      "total_rating_count": 1723,
+      "total_rating_count": 1724,
       "time_to_beat_hours": {
         "hastily": 125.8,
         "normally": 131.7,
@@ -2501,7 +2501,7 @@
       "rating": 89.8,
       "critic_rating": 85.7,
       "total_rating": 87.7,
-      "total_rating_count": 1625,
+      "total_rating_count": 1626,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 33.3,
@@ -2664,6 +2664,49 @@
       "steam_checked_at": null
     },
     {
+      "id": 7344,
+      "name": "Ori and the Blind Forest",
+      "slug": "ori-and-the-blind-forest",
+      "summary": "The forest of Nibel is dying. After a powerful storm sets a series of devastating events in motion, an unlikely hero must journey to find his courage and confront a dark nemesis to save his home. Ori and the Blind Forest tells the tale of a young orphan destined for heroics, through a visually stunning action-platformer crafted by Moon Studios for Xbox One and PC. Featuring hand-painted artwork, meticulously animated character performance, and a fully orchestrated score, Ori and the Blind Forest explores a deeply emotional story about love and sacrifice, and the hope that exists in us all.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y41.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2015-03-11",
+      "release_ts": 1426032000,
+      "rating": 86.6,
+      "critic_rating": 88.3,
+      "total_rating": 87.4,
+      "total_rating_count": 1566,
+      "time_to_beat_hours": {
+        "hastily": 7.0,
+        "normally": 8.8,
+        "completely": 12.4
+      },
+      "similar_ids": [
+        9174
+      ],
+      "steam_app_id": "261570",
+      "steam_url": "https://store.steampowered.com/app/261570",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 5503,
       "name": "Batman: Arkham Knight",
       "slug": "batman-arkham-knight",
@@ -2696,49 +2739,6 @@
       "steam_app_id": "208650",
       "steam_url": "https://store.steampowered.com/app/208650",
       "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 7344,
-      "name": "Ori and the Blind Forest",
-      "slug": "ori-and-the-blind-forest",
-      "summary": "The forest of Nibel is dying. After a powerful storm sets a series of devastating events in motion, an unlikely hero must journey to find his courage and confront a dark nemesis to save his home. Ori and the Blind Forest tells the tale of a young orphan destined for heroics, through a visually stunning action-platformer crafted by Moon Studios for Xbox One and PC. Featuring hand-painted artwork, meticulously animated character performance, and a fully orchestrated score, Ori and the Blind Forest explores a deeply emotional story about love and sacrifice, and the hope that exists in us all.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y41.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2015-03-11",
-      "release_ts": 1426032000,
-      "rating": 86.6,
-      "critic_rating": 88.3,
-      "total_rating": 87.4,
-      "total_rating_count": 1565,
-      "time_to_beat_hours": {
-        "hastily": 7.0,
-        "normally": 8.8,
-        "completely": 12.4
-      },
-      "similar_ids": [
-        9174
-      ],
-      "steam_app_id": "261570",
-      "steam_url": "https://store.steampowered.com/app/261570",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2910,7 +2910,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1479,
+      "total_rating_count": 1481,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -3187,7 +3187,7 @@
       "rating": 79.3,
       "critic_rating": 81.4,
       "total_rating": 80.3,
-      "total_rating_count": 1375,
+      "total_rating_count": 1376,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 13.8,
@@ -3326,7 +3326,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1344,
+      "total_rating_count": 1345,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3498,7 +3498,7 @@
       "rating": 85.6,
       "critic_rating": 88.2,
       "total_rating": 86.9,
-      "total_rating_count": 1270,
+      "total_rating_count": 1271,
       "time_to_beat_hours": {
         "hastily": 14.7,
         "normally": 20.4,
@@ -3819,7 +3819,7 @@
       "rating": 78.8,
       "critic_rating": 79.3,
       "total_rating": 79.0,
-      "total_rating_count": 1231,
+      "total_rating_count": 1232,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 4.7,
@@ -3834,6 +3834,49 @@
       "steam_app_id": "383870",
       "steam_url": "https://store.steampowered.com/app/383870",
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 135243,
+      "name": "It Takes Two",
+      "slug": "it-takes-two",
+      "summary": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online. Players control Cody and May, a married couple transformed into dolls, as they travel through fantastical environments based on their home and relationship. Gameplay combines platforming, puzzle-solving, and action sequences, with each level introducing new mechanics and giving the two characters different abilities that must be used together to progress. The game frequently changes its core mechanics from chapter to chapter, incorporating sections involving shooting, racing, flight, and other genres.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2021-03-25",
+      "release_ts": 1616630400,
+      "rating": 88.2,
+      "critic_rating": 90.3,
+      "total_rating": 89.2,
+      "total_rating_count": 1228,
+      "time_to_beat_hours": {
+        "hastily": 11.2,
+        "normally": 14.5,
+        "completely": 19.9
+      },
+      "similar_ids": [
+        36897
+      ],
+      "steam_app_id": "1426210",
+      "steam_url": "https://store.steampowered.com/app/1426210",
+      "epic_url": "https://www.epicgames.com/store/p/it-takes-two",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -3875,49 +3918,6 @@
       "steam_app_id": "550",
       "steam_url": "https://store.steampowered.com/app/550",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 135243,
-      "name": "It Takes Two",
-      "slug": "it-takes-two",
-      "summary": "It Takes Two is a cooperative action-adventure game designed exclusively for two players, playable in local split-screen or online. Players control Cody and May, a married couple transformed into dolls, as they travel through fantastical environments based on their home and relationship. Gameplay combines platforming, puzzle-solving, and action sequences, with each level introducing new mechanics and giving the two characters different abilities that must be used together to progress. The game frequently changes its core mechanics from chapter to chapter, incorporating sections involving shooting, racing, flight, and other genres.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2021-03-25",
-      "release_ts": 1616630400,
-      "rating": 88.2,
-      "critic_rating": 90.3,
-      "total_rating": 89.2,
-      "total_rating_count": 1227,
-      "time_to_beat_hours": {
-        "hastily": 11.2,
-        "normally": 14.5,
-        "completely": 19.9
-      },
-      "similar_ids": [
-        36897
-      ],
-      "steam_app_id": "1426210",
-      "steam_url": "https://store.steampowered.com/app/1426210",
-      "epic_url": "https://www.epicgames.com/store/p/it-takes-two",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -4405,7 +4405,7 @@
       "rating": 84.0,
       "critic_rating": 85.2,
       "total_rating": 84.6,
-      "total_rating_count": 1155,
+      "total_rating_count": 1156,
       "time_to_beat_hours": {
         "hastily": 6.9,
         "normally": 10.9,
@@ -4791,7 +4791,7 @@
       "rating": 82.4,
       "critic_rating": 81.0,
       "total_rating": 81.7,
-      "total_rating_count": 1093,
+      "total_rating_count": 1094,
       "time_to_beat_hours": {
         "hastily": 28.8,
         "normally": 69.9,
@@ -5134,6 +5134,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 305152,
+      "name": "Clair Obscur: Expedition 33",
+      "slug": "clair-obscur-expedition-33",
+      "summary": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-04-24",
+      "release_ts": 1745452800,
+      "rating": 92.1,
+      "critic_rating": 87.0,
+      "total_rating": 89.5,
+      "total_rating_count": 1041,
+      "time_to_beat_hours": {
+        "hastily": 28.5,
+        "normally": 41.7,
+        "completely": 78.9
+      },
+      "similar_ids": [
+        119133,
+        103329,
+        11156,
+        136625,
+        135994
+      ],
+      "steam_app_id": "1903340",
+      "steam_url": "https://store.steampowered.com/app/1903340",
+      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/39a470b18702cf10380d193ec217f1aba722566e/header_tchinese.jpg?t=1797521634",
+      "summary_zh": "率領33號遠征隊踏上征途，擊敗繪母，阻止她再次揮動死亡的筆刷。這款回合制RPG遊戲融合即時機制，法國「美好年代」風格的奇幻異境待你探索，各具特色的獨特敵人等你迎戰。",
+      "name_zh": "光與影：33號遠征隊",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798573709
+    },
+    {
       "id": 1905,
       "name": "Fortnite",
       "slug": "fortnite",
@@ -5258,54 +5306,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": null
-    },
-    {
-      "id": 305152,
-      "name": "Clair Obscur: Expedition 33",
-      "slug": "clair-obscur-expedition-33",
-      "summary": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Turn-based strategy (TBS)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-04-24",
-      "release_ts": 1745452800,
-      "rating": 92.1,
-      "critic_rating": 87.0,
-      "total_rating": 89.5,
-      "total_rating_count": 1040,
-      "time_to_beat_hours": {
-        "hastily": 28.5,
-        "normally": 41.7,
-        "completely": 78.9
-      },
-      "similar_ids": [
-        119133,
-        103329,
-        11156,
-        136625,
-        135994
-      ],
-      "steam_app_id": "1903340",
-      "steam_url": "https://store.steampowered.com/app/1903340",
-      "epic_url": "https://store.epicgames.com/en-US/p/expedition-33-b3240d",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/39a470b18702cf10380d193ec217f1aba722566e/header_tchinese.jpg?t=1797521634",
-      "summary_zh": "率領33號遠征隊踏上征途，擊敗繪母，阻止她再次揮動死亡的筆刷。這款回合制RPG遊戲融合即時機制，法國「美好年代」風格的奇幻異境待你探索，各具特色的獨特敵人等你迎戰。",
-      "name_zh": "光與影：33號遠征隊",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798573709
     },
     {
       "id": 115,
@@ -5502,7 +5502,7 @@
       "rating": 83.1,
       "critic_rating": 83.4,
       "total_rating": 83.3,
-      "total_rating_count": 1005,
+      "total_rating_count": 1007,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 21.3,
@@ -5732,7 +5732,7 @@
       "rating": 84.8,
       "critic_rating": 86.9,
       "total_rating": 85.8,
-      "total_rating_count": 959,
+      "total_rating_count": 960,
       "time_to_beat_hours": {
         "hastily": 8.0,
         "normally": 17.6,
@@ -5971,8 +5971,8 @@
       },
       "similar_ids": [
         17447,
-        250616,
         352,
+        250616,
         262186
       ],
       "steam_app_id": null,
@@ -6057,7 +6057,7 @@
       "rating": 83.8,
       "critic_rating": 86.2,
       "total_rating": 85.0,
-      "total_rating_count": 920,
+      "total_rating_count": 921,
       "time_to_beat_hours": {
         "hastily": 4124.0,
         "normally": 6616.7,
@@ -6147,7 +6147,7 @@
       "rating": 89.5,
       "critic_rating": 84.7,
       "total_rating": 87.1,
-      "total_rating_count": 915,
+      "total_rating_count": 916,
       "time_to_beat_hours": {
         "hastily": 12.0,
         "normally": 19.0,
@@ -6365,7 +6365,7 @@
       ],
       "release_date": "2018-03-26",
       "release_ts": 1522022400,
-      "rating": 75.8,
+      "rating": 75.9,
       "critic_rating": 84.3,
       "total_rating": 80.1,
       "total_rating_count": 897,
@@ -6588,7 +6588,7 @@
       "rating": 81.0,
       "critic_rating": 86.7,
       "total_rating": 83.9,
-      "total_rating_count": 866,
+      "total_rating_count": 867,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 11.8,
@@ -6951,9 +6951,9 @@
       "rating": 92.8,
       "critic_rating": 77.3,
       "total_rating": 85.1,
-      "total_rating_count": 844,
+      "total_rating_count": 845,
       "time_to_beat_hours": {
-        "hastily": 19.5,
+        "hastily": 17.4,
         "normally": 18.8,
         "completely": 24.6
       },
@@ -6991,7 +6991,7 @@
       "rating": 73.5,
       "critic_rating": 78.4,
       "total_rating": 76.0,
-      "total_rating_count": 843,
+      "total_rating_count": 844,
       "time_to_beat_hours": {
         "hastily": 13.5,
         "normally": 30.4,
@@ -7535,7 +7535,7 @@
       "rating": 81.4,
       "critic_rating": 85.0,
       "total_rating": 83.2,
-      "total_rating_count": 780,
+      "total_rating_count": 781,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 6.7,
@@ -8380,7 +8380,7 @@
       "rating": 83.0,
       "critic_rating": 83.2,
       "total_rating": 83.1,
-      "total_rating_count": 706,
+      "total_rating_count": 708,
       "time_to_beat_hours": {
         "hastily": 16.5,
         "normally": 17.7,
@@ -8510,7 +8510,7 @@
       "rating": 77.3,
       "critic_rating": 75.4,
       "total_rating": 76.3,
-      "total_rating_count": 699,
+      "total_rating_count": 700,
       "time_to_beat_hours": {
         "hastily": 5.2,
         "normally": 6.3,
@@ -8814,7 +8814,7 @@
       "rating": 75.4,
       "critic_rating": 88.0,
       "total_rating": 81.7,
-      "total_rating_count": 685,
+      "total_rating_count": 686,
       "time_to_beat_hours": {
         "hastily": 35.3,
         "normally": 292.7,
@@ -8864,7 +8864,7 @@
       "rating": 71.7,
       "critic_rating": 73.8,
       "total_rating": 72.8,
-      "total_rating_count": 684,
+      "total_rating_count": 685,
       "time_to_beat_hours": {
         "hastily": 31.0,
         "normally": 77.0,
@@ -9037,7 +9037,7 @@
       "rating": 74.4,
       "critic_rating": 82.4,
       "total_rating": 78.4,
-      "total_rating_count": 667,
+      "total_rating_count": 668,
       "time_to_beat_hours": {
         "hastily": 5.0,
         "normally": 10.5,
@@ -9214,7 +9214,7 @@
       "rating": 89.0,
       "critic_rating": 90.5,
       "total_rating": 89.8,
-      "total_rating_count": 384,
+      "total_rating_count": 387,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9257,7 +9257,7 @@
       "rating": 75.5,
       "critic_rating": 78.5,
       "total_rating": 77.0,
-      "total_rating_count": 373,
+      "total_rating_count": 374,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 13.5,
@@ -9343,10 +9343,10 @@
       ],
       "release_date": "2024-02-08",
       "release_ts": 1707350400,
-      "rating": 81.3,
+      "rating": 81.2,
       "critic_rating": 87.7,
       "total_rating": 84.5,
-      "total_rating_count": 330,
+      "total_rating_count": 331,
       "time_to_beat_hours": {
         "completely": 40.0
       },
@@ -9386,10 +9386,10 @@
       ],
       "release_date": "2025-10-22",
       "release_ts": 1761091200,
-      "rating": 86.5,
+      "rating": 86.6,
       "critic_rating": 85.0,
-      "total_rating": 85.7,
-      "total_rating_count": 327,
+      "total_rating": 85.8,
+      "total_rating_count": 328,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9603,7 +9603,7 @@
       "rating": 93.6,
       "critic_rating": 93.0,
       "total_rating": 93.3,
-      "total_rating_count": 302,
+      "total_rating_count": 303,
       "time_to_beat_hours": {
         "hastily": 41.7,
         "normally": 90.9,
@@ -9641,10 +9641,10 @@
       ],
       "release_date": "2025-10-30",
       "release_ts": 1761782400,
-      "rating": 81.7,
+      "rating": 81.3,
       "critic_rating": 89.2,
-      "total_rating": 85.5,
-      "total_rating_count": 283,
+      "total_rating": 85.3,
+      "total_rating_count": 284,
       "time_to_beat_hours": {
         "normally": 100.0,
         "completely": 100.0
@@ -9731,7 +9731,7 @@
       "rating": 88.5,
       "critic_rating": 91.0,
       "total_rating": 89.8,
-      "total_rating_count": 260,
+      "total_rating_count": 261,
       "time_to_beat_hours": {
         "hastily": 14.2,
         "normally": 15.5,
@@ -9757,6 +9757,45 @@
       "steam_checked_at": 1798660132
     },
     {
+      "id": 132516,
+      "name": "Phasmophobia",
+      "slug": "phasmophobia",
+      "summary": "Phasmophobia is a cooperative horror investigation game played from a first-person perspective, supporting one to four players. Players take on the role of ghost hunters who must identify the type of ghost haunting a designated location by gathering evidence using various paranormal investigation equipment. The game features speech recognition, allowing ghosts and certain equipment to respond to words spoken by players. As investigators spend time at the site, their sanity decreases, eventually triggering hunts during which the ghost actively pursues and can kill players. The game includes multiple location types of varying size, twenty-nine ghost types each with unique behaviors and evidence, and a progression system where players earn money to unlock and upgrade equipment. Virtual reality is optionally supported.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamcz.jpg",
+      "genres": [
+        "Puzzle",
+        "Tactical",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-12-31",
+      "release_ts": 1798675200,
+      "rating": 67.6,
+      "critic_rating": null,
+      "total_rating": 67.6,
+      "total_rating_count": 254,
+      "time_to_beat_hours": {
+        "normally": 21.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "739630",
+      "steam_url": "https://store.steampowered.com/app/739630",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/9f617245bf09c19f65607dcba43c7805f636c223/header_alt_assets_16.jpg?t=1797955639",
+      "summary_zh": null,
+      "name_zh": "Phasmophobia 恐鬼症",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798746118
+    },
+    {
       "id": 142415,
       "name": "Indiana Jones and the Great Circle",
       "slug": "indiana-jones-and-the-great-circle",
@@ -9775,7 +9814,7 @@
       "rating": 87.0,
       "critic_rating": 89.3,
       "total_rating": 88.2,
-      "total_rating_count": 249,
+      "total_rating_count": 250,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 29.4,
@@ -9817,7 +9856,7 @@
       "rating": 88.8,
       "critic_rating": 95.0,
       "total_rating": 91.9,
-      "total_rating_count": 249,
+      "total_rating_count": 250,
       "time_to_beat_hours": {
         "hastily": 4.0,
         "normally": 48.7,
@@ -9950,7 +9989,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 225,
+      "total_rating_count": 226,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -9966,14 +10005,14 @@
       "has_demo": true,
       "demo_appid": "5283790",
       "demo_url": "https://store.steampowered.com/app/5283790/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/9a25e1fc644afbd5412b2f97b3be578e2b408c2a/header_tchinese.jpg?t=1796919836",
       "summary_zh": "贏得你的代號。007 初露锋芒 是由 IO Interactive 推出的刺激間諜動作冒險遊戲。扮演年輕又足智多謀，有時卻有些魯莽的 MI6 訓練計畫新人詹姆士・龐德，探索這位全球最知名間諜的起源故事。",
       "name_zh": "007 初露鋒芒",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955789
+      "steam_checked_at": 1798746123
     },
     {
       "id": 90558,
@@ -10014,7 +10053,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955793
+      "steam_checked_at": 1798746128
     },
     {
       "id": 302156,
@@ -10030,10 +10069,10 @@
       ],
       "release_date": "2024-10-25",
       "release_ts": 1729814400,
-      "rating": 73.9,
+      "rating": 73.6,
       "critic_rating": 82.6,
-      "total_rating": 78.2,
-      "total_rating_count": 202,
+      "total_rating": 78.1,
+      "total_rating_count": 203,
       "time_to_beat_hours": {
         "hastily": 3468.7,
         "normally": 1758.3,
@@ -10053,7 +10092,46 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955798
+      "steam_checked_at": 1798746132
+    },
+    {
+      "id": 317407,
+      "name": "Battlefield 6",
+      "slug": "battlefield-6",
+      "summary": "Battlefield 6 is a first-person shooter featuring a single-player campaign and team-based online multiplayer. Players fight as infantry or operate military vehicles across large-scale battlefields, using class-based squad roles, environmental destruction, and a range of weapons and equipment.\n\nThe game also includes Battlefield Portal, a toolset for creating and sharing custom multiplayer experiences.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5zt.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-10-10",
+      "release_ts": 1760054400,
+      "rating": 72.1,
+      "critic_rating": 85.7,
+      "total_rating": 78.9,
+      "total_rating_count": 200,
+      "time_to_beat_hours": {
+        "hastily": 3.0,
+        "normally": 182.0,
+        "completely": 65.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2807960",
+      "steam_url": "https://store.steampowered.com/app/2807960",
+      "epic_url": "https://store.epicgames.com/en-US/p/battlefield-6",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/56738195f8f54759e2c40ce5ccc0b81d7ac85170/header_tchinese.jpg?t=1796745552",
+      "summary_zh": "終極的全面戰爭體驗。在坦克、戰鬥噴射機和大型戰鬥軍械的戰爭中，你的小隊才是致命兵器。",
+      "name_zh": "戰地風雲™ 6",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798746137
     },
     {
       "id": 127342,
@@ -10092,46 +10170,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955802
-    },
-    {
-      "id": 317407,
-      "name": "Battlefield 6",
-      "slug": "battlefield-6",
-      "summary": "Battlefield 6 is a first-person shooter featuring a single-player campaign and team-based online multiplayer. Players fight as infantry or operate military vehicles across large-scale battlefields, using class-based squad roles, environmental destruction, and a range of weapons and equipment.\n\nThe game also includes Battlefield Portal, a toolset for creating and sharing custom multiplayer experiences.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5zt.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-10-10",
-      "release_ts": 1760054400,
-      "rating": 72.1,
-      "critic_rating": 85.7,
-      "total_rating": 78.9,
-      "total_rating_count": 199,
-      "time_to_beat_hours": {
-        "hastily": 3.0,
-        "normally": 182.0,
-        "completely": 65.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2807960",
-      "steam_url": "https://store.steampowered.com/app/2807960",
-      "epic_url": "https://store.epicgames.com/en-US/p/battlefield-6",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/56738195f8f54759e2c40ce5ccc0b81d7ac85170/header_tchinese.jpg?t=1796745552",
-      "summary_zh": "終極的全面戰爭體驗。在坦克、戰鬥噴射機和大型戰鬥軍械的戰爭中，你的小隊才是致命兵器。",
-      "name_zh": "戰地風雲™ 6",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797955806
+      "steam_checked_at": 1798746142
     },
     {
       "id": 228525,
@@ -10176,7 +10215,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955810
+      "steam_checked_at": 1798746147
     },
     {
       "id": 185252,
@@ -10220,7 +10259,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955814
+      "steam_checked_at": 1798746151
     },
     {
       "id": 200551,
@@ -10252,14 +10291,52 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/c79648c7ef87dc8369e0c0f1752d82bc0b4bbe26/header_alt_assets_4_tchinese.jpg?t=1797493626",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/c79648c7ef87dc8369e0c0f1752d82bc0b4bbe26/header_alt_assets_5_tchinese.jpg?t=1797493626",
       "summary_zh": "《絕區零》是由HoYoverse推出的全新都市幻想ARPG。由玩家扮演的「繩匠」，將與形形色色、風格各異的「代理人」們一起探索空洞、對抗敵人、完成委託，並揭開新艾利都背後的秘密。",
       "name_zh": "絕區零",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955819
+      "steam_checked_at": 1798746156
+    },
+    {
+      "id": 332780,
+      "name": "R.E.P.O.",
+      "slug": "repo",
+      "summary": "R.E.P.O. (Retrieve, Extract and Profit Operation) is an online cooperative survival horror game for up to six players, developed by Swedish studio Semiwork using the Unity engine. Players are tasked with locating valuable physics-based objects within procedurally generated environments and carefully transporting them to extraction points without damaging them, all while avoiding hostile creatures. Between levels, players spend earned currency on permanent upgrades, weapons, and tools at a service station. The game emphasizes verbal coordination and strategic planning among teammates.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lxz.jpg",
+      "genres": [
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-02-26",
+      "release_ts": 1740528000,
+      "rating": 71.5,
+      "critic_rating": null,
+      "total_rating": 71.5,
+      "total_rating_count": 173,
+      "time_to_beat_hours": {
+        "hastily": 350.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "3241660",
+      "steam_url": "https://store.steampowered.com/app/3241660",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798746162
     },
     {
       "id": 133236,
@@ -10332,7 +10409,10 @@
         "completely": 54.3
       },
       "similar_ids": [
-        279661
+        1877,
+        202956,
+        200551,
+        134612
       ],
       "steam_app_id": "3489700",
       "steam_url": "https://store.steampowered.com/app/3489700",
@@ -10348,44 +10428,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797955823
-    },
-    {
-      "id": 332780,
-      "name": "R.E.P.O.",
-      "slug": "repo",
-      "summary": "R.E.P.O. (Retrieve, Extract and Profit Operation) is an online cooperative survival horror game for up to six players, developed by Swedish studio Semiwork using the Unity engine. Players are tasked with locating valuable physics-based objects within procedurally generated environments and carefully transporting them to extraction points without damaging them, all while avoiding hostile creatures. Between levels, players spend earned currency on permanent upgrades, weapons, and tools at a service station. The game emphasizes verbal coordination and strategic planning among teammates.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9lxz.jpg",
-      "genres": [
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-02-26",
-      "release_ts": 1740528000,
-      "rating": 71.4,
-      "critic_rating": null,
-      "total_rating": 71.4,
-      "total_rating_count": 172,
-      "time_to_beat_hours": {
-        "hastily": 350.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "3241660",
-      "steam_url": "https://store.steampowered.com/app/3241660",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956579
     },
     {
       "id": 302704,
@@ -10429,6 +10471,49 @@
       "steam_checked_at": 1797955828
     },
     {
+      "id": 134612,
+      "name": "Pragmata",
+      "slug": "pragmata",
+      "summary": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-04-17",
+      "release_ts": 1776384000,
+      "rating": 86.9,
+      "critic_rating": 87.5,
+      "total_rating": 87.2,
+      "total_rating_count": 165,
+      "time_to_beat_hours": {
+        "hastily": 10.4,
+        "normally": 14.0,
+        "completely": 24.6
+      },
+      "similar_ids": [
+        252827,
+        185252
+      ],
+      "steam_app_id": "3357650",
+      "steam_url": "https://store.steampowered.com/app/3357650",
+      "epic_url": null,
+      "has_demo": true,
+      "demo_appid": "4003800",
+      "demo_url": "https://store.steampowered.com/app/4003800/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
+      "summary_zh": "《Pragmata》是Capcom的獨特科幻動作冒險遊戲。 命運多舛的調查小組成員休將與機器人女孩黛安娜合作，在被AI操控的月球設施中尋找返回地球的方法。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797956599
+    },
+    {
       "id": 349524,
       "name": "Peak",
       "slug": "peak--1",
@@ -10444,10 +10529,10 @@
       ],
       "release_date": "2025-06-16",
       "release_ts": 1750032000,
-      "rating": 79.0,
+      "rating": 78.8,
       "critic_rating": 86.0,
-      "total_rating": 82.5,
-      "total_rating_count": 163,
+      "total_rating": 82.4,
+      "total_rating_count": 164,
       "time_to_beat_hours": {
         "hastily": 5.6,
         "normally": 6.2,
@@ -10471,49 +10556,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797956588
-    },
-    {
-      "id": 134612,
-      "name": "Pragmata",
-      "slug": "pragmata",
-      "summary": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-04-17",
-      "release_ts": 1776384000,
-      "rating": 87.1,
-      "critic_rating": 87.5,
-      "total_rating": 87.3,
-      "total_rating_count": 162,
-      "time_to_beat_hours": {
-        "hastily": 10.4,
-        "normally": 14.2,
-        "completely": 24.6
-      },
-      "similar_ids": [
-        252827,
-        185252
-      ],
-      "steam_app_id": "3357650",
-      "steam_url": "https://store.steampowered.com/app/3357650",
-      "epic_url": null,
-      "has_demo": true,
-      "demo_appid": "4003800",
-      "demo_url": "https://store.steampowered.com/app/4003800/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
-      "summary_zh": "《Pragmata》是Capcom的獨特科幻動作冒險遊戲。 命運多舛的調查小組成員休將與機器人女孩黛安娜合作，在被AI操控的月球設施中尋找返回地球的方法。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797956599
     },
     {
       "id": 300976,
@@ -10829,7 +10871,7 @@
       "rating": 76.4,
       "critic_rating": 77.8,
       "total_rating": 77.1,
-      "total_rating_count": 145,
+      "total_rating_count": 146,
       "time_to_beat_hours": {
         "hastily": 11.6,
         "normally": 12.8,
@@ -10900,6 +10942,49 @@
       "steam_checked_at": 1797968882
     },
     {
+      "id": 125633,
+      "name": "Crimson Desert Enhanced",
+      "slug": "crimson-desert-enhanced--1",
+      "summary": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Embark on a journey as the Greymane Kliff and restore what has been lost. Explore uncharted lands, fight against threats that stand in your way, and discover the wonders the world has in store.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2026-03-19",
+      "release_ts": 1773878400,
+      "rating": 86.6,
+      "critic_rating": 85.5,
+      "total_rating": 86.0,
+      "total_rating_count": 141,
+      "time_to_beat_hours": {
+        "hastily": 57.2,
+        "normally": 205.5,
+        "completely": 591.7
+      },
+      "similar_ids": [
+        279661,
+        115060
+      ],
+      "steam_app_id": "3321460",
+      "steam_url": "https://store.steampowered.com/app/3321460",
+      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
+      "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
+      "name_zh": "赤血沙漠：強化版",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1797968897
+    },
+    {
       "id": 149657,
       "name": "Blue Prince",
       "slug": "blue-prince",
@@ -10943,49 +11028,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1797968892
-    },
-    {
-      "id": 125633,
-      "name": "Crimson Desert Enhanced",
-      "slug": "crimson-desert-enhanced--1",
-      "summary": "Crimson Desert is an open-world action-adventure game set in the beautiful yet brutal continent of Pywel. Embark on a journey as the Greymane Kliff and restore what has been lost. Explore uncharted lands, fight against threats that stand in your way, and discover the wonders the world has in store.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2026-03-19",
-      "release_ts": 1773878400,
-      "rating": 86.6,
-      "critic_rating": 85.5,
-      "total_rating": 86.0,
-      "total_rating_count": 140,
-      "time_to_beat_hours": {
-        "hastily": 57.2,
-        "normally": 205.5,
-        "completely": 591.7
-      },
-      "similar_ids": [
-        279661,
-        115060
-      ],
-      "steam_app_id": "3321460",
-      "steam_url": "https://store.steampowered.com/app/3321460",
-      "epic_url": "https://store.epicgames.com/en-US/p/crimson-desert-6d6135",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
-      "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
-      "name_zh": "赤血沙漠：強化版",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968897
     },
     {
       "id": 217590,
@@ -12250,9 +12292,9 @@
       ],
       "release_date": "2026-04-29",
       "release_ts": 1777420800,
-      "rating": 55.9,
+      "rating": 56.0,
       "critic_rating": null,
-      "total_rating": 55.9,
+      "total_rating": 56.0,
       "total_rating_count": 90,
       "time_to_beat_hours": null,
       "similar_ids": [
@@ -12537,10 +12579,10 @@
       ],
       "release_date": "2024-04-01",
       "release_ts": 1711929600,
-      "rating": 60.8,
+      "rating": 60.7,
       "critic_rating": null,
-      "total_rating": 60.8,
-      "total_rating_count": 83,
+      "total_rating": 60.7,
+      "total_rating_count": 84,
       "time_to_beat_hours": {
         "hastily": 75.3,
         "normally": 16221.8,
@@ -13143,6 +13185,51 @@
       "steam_checked_at": 1798400168
     },
     {
+      "id": 305157,
+      "name": "Mixtape",
+      "slug": "mixtape--1",
+      "summary": "Mixtape is a narrative adventure game developed by Beethoven & Dinosaur and published by Annapurna Interactive. Set during the last night of high school, it follows three friends as they revisit memories connected to music, youth and leaving home. The game combines story scenes with playable vignettes, including skating, parties, and other moments, all framed by a licensed soundtrack.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2wi.jpg",
+      "genres": [
+        "Music",
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2026-05-07",
+      "release_ts": 1778112000,
+      "rating": 75.0,
+      "critic_rating": 74.0,
+      "total_rating": 74.5,
+      "total_rating_count": 70,
+      "time_to_beat_hours": {
+        "hastily": 3.0,
+        "normally": 3.7,
+        "completely": 4.3
+      },
+      "similar_ids": [
+        135994
+      ],
+      "steam_app_id": "2582320",
+      "steam_url": "https://store.steampowered.com/app/2582320",
+      "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
+      "summary_zh": "在三個好朋友相聚的最後一個晚上，他們一起踏上了最後一次冒險之旅。回放充滿回憶的混音帶，重溫一代人的原聲音樂。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798400177
+    },
+    {
       "id": 250634,
       "name": "Metal Gear Solid Delta: Snake Eater",
       "slug": "metal-gear-solid-delta-snake-eater",
@@ -13182,89 +13269,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400172
-    },
-    {
-      "id": 305157,
-      "name": "Mixtape",
-      "slug": "mixtape--1",
-      "summary": "Mixtape is a narrative adventure game developed by Beethoven & Dinosaur and published by Annapurna Interactive. Set during the last night of high school, it follows three friends as they revisit memories connected to music, youth and leaving home. The game combines story scenes with playable vignettes, including skating, parties, and other moments, all framed by a licensed soundtrack.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2wi.jpg",
-      "genres": [
-        "Music",
-        "Adventure",
-        "Indie",
-        "Visual Novel"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2026-05-07",
-      "release_ts": 1778112000,
-      "rating": 75.0,
-      "critic_rating": 74.0,
-      "total_rating": 74.5,
-      "total_rating_count": 69,
-      "time_to_beat_hours": {
-        "hastily": 3.0,
-        "normally": 3.7,
-        "completely": 4.3
-      },
-      "similar_ids": [
-        135994
-      ],
-      "steam_app_id": "2582320",
-      "steam_url": "https://store.steampowered.com/app/2582320",
-      "epic_url": "https://store.epicgames.com/en-US/p/mixtape-f18a26",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
-      "summary_zh": "在三個好朋友相聚的最後一個晚上，他們一起踏上了最後一次冒險之旅。回放充滿回憶的混音帶，重溫一代人的原聲音樂。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798400177
-    },
-    {
-      "id": 250630,
-      "name": "Marathon",
-      "slug": "marathon--2",
-      "summary": "A PvP-focused extraction shooter set on the mysterious planet of Tau Ceti IV, Marathon will see players inhabit the bodies of Runners, cybernetic mercenaries who have been designed to survive the planet’s harsh environments and explore the lost colony that once inhabited Tau Ceti’s surface. Players will engage solo or in crews of three, searching for mysterious alien artifacts, as well as for valuable loot and new weapons and gear that they can add to their collection.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwbh.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-03-05",
-      "release_ts": 1772668800,
-      "rating": 70.3,
-      "critic_rating": 87.3,
-      "total_rating": 78.8,
-      "total_rating_count": 68,
-      "time_to_beat_hours": null,
-      "similar_ids": [
-        1877,
-        250616
-      ],
-      "steam_app_id": "3065800",
-      "steam_url": "https://store.steampowered.com/app/3065800",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/9a880a170e21afdb22eb24c113cd10107236da86/header_tchinese.jpg?t=1797357696",
-      "summary_zh": "一個超越生命與自我的世界。將你的意識下載至Bungie這款科幻射擊多人遊戲的生物模控軀殼中。無論是組隊還是單人行動，都能在天倉五IV展開戰鬥、探索，並迎戰恐怖威脅。每次疾行，都是一次超越前一具軀殼極限的機會。",
-      "name_zh": "失落星船：馬拉松",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798400182
     }
   ]
 }
