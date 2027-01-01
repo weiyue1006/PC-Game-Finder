@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:42:44.513917+00:00",
+  "updated_at": "2027-01-01T19:42:34.799890+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6138,
+      "total_rating_count": 6139,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4185,
+      "total_rating_count": 4187,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4106,
+      "total_rating_count": 4107,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 3.9,
@@ -439,7 +439,7 @@
       "rating": 86.7,
       "critic_rating": 90.2,
       "total_rating": 88.5,
-      "total_rating_count": 3280,
+      "total_rating_count": 3281,
       "time_to_beat_hours": {
         "hastily": 20.4,
         "normally": 24.6,
@@ -539,7 +539,7 @@
       "rating": 87.3,
       "critic_rating": 93.8,
       "total_rating": 90.6,
-      "total_rating_count": 3238,
+      "total_rating_count": 3239,
       "time_to_beat_hours": {
         "hastily": 454.5,
         "normally": 124.4,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2410,
+      "total_rating_count": 2412,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1155,7 +1155,7 @@
       "rating": 83.5,
       "critic_rating": 89.5,
       "total_rating": 86.5,
-      "total_rating_count": 2274,
+      "total_rating_count": 2275,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 21.6,
@@ -1293,7 +1293,7 @@
       "rating": 85.2,
       "critic_rating": 87.0,
       "total_rating": 86.1,
-      "total_rating_count": 1971,
+      "total_rating_count": 1972,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 17.2,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1964,
+      "total_rating_count": 1965,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1716,7 +1716,7 @@
       "rating": 83.3,
       "critic_rating": 84.6,
       "total_rating": 83.9,
-      "total_rating_count": 1848,
+      "total_rating_count": 1849,
       "time_to_beat_hours": {
         "hastily": 24.1,
         "normally": 36.0,
@@ -1809,7 +1809,7 @@
       "rating": 73.1,
       "critic_rating": 80.8,
       "total_rating": 76.9,
-      "total_rating_count": 1820,
+      "total_rating_count": 1821,
       "time_to_beat_hours": {
         "hastily": 13.4,
         "normally": 16.1,
@@ -1856,7 +1856,7 @@
       "rating": 85.6,
       "critic_rating": 73.8,
       "total_rating": 79.7,
-      "total_rating_count": 1820,
+      "total_rating_count": 1821,
       "time_to_beat_hours": {
         "hastily": 7.0,
         "normally": 10.6
@@ -1996,7 +1996,7 @@
       "rating": 82.8,
       "critic_rating": 83.3,
       "total_rating": 83.1,
-      "total_rating_count": 1784,
+      "total_rating_count": 1785,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 22.5,
@@ -2278,7 +2278,7 @@
       "rating": 85.7,
       "critic_rating": 92.5,
       "total_rating": 89.1,
-      "total_rating_count": 1705,
+      "total_rating_count": 1706,
       "time_to_beat_hours": {
         "hastily": 2.2,
         "normally": 3.5,
@@ -2345,6 +2345,54 @@
       "steam_checked_at": null
     },
     {
+      "id": 730,
+      "name": "Grand Theft Auto III",
+      "slug": "grand-theft-auto-iii",
+      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
+      "genres": [
+        "Shooter",
+        "Racing",
+        "Simulator",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2001-10-22",
+      "release_ts": 1003708800,
+      "rating": 84.3,
+      "critic_rating": 95.0,
+      "total_rating": 89.7,
+      "total_rating_count": 1653,
+      "time_to_beat_hours": {
+        "normally": 18.7,
+        "completely": 38.6
+      },
+      "similar_ids": [
+        731,
+        1267,
+        733,
+        732,
+        5503
+      ],
+      "steam_app_id": "12100",
+      "steam_url": "https://store.steampowered.com/app/12100",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 1331,
       "name": "Limbo",
       "slug": "limbo",
@@ -2379,54 +2427,6 @@
       "steam_app_id": "48000",
       "steam_url": "https://store.steampowered.com/app/48000",
       "epic_url": "https://www.epicgames.com/store/p/limbo",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 730,
-      "name": "Grand Theft Auto III",
-      "slug": "grand-theft-auto-iii",
-      "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
-      "genres": [
-        "Shooter",
-        "Racing",
-        "Simulator",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2001-10-22",
-      "release_ts": 1003708800,
-      "rating": 84.3,
-      "critic_rating": 95.0,
-      "total_rating": 89.7,
-      "total_rating_count": 1652,
-      "time_to_beat_hours": {
-        "normally": 18.7,
-        "completely": 38.6
-      },
-      "similar_ids": [
-        731,
-        1267,
-        733,
-        732,
-        5503
-      ],
-      "steam_app_id": "12100",
-      "steam_url": "https://store.steampowered.com/app/12100",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2637,7 +2637,7 @@
       "rating": 86.0,
       "critic_rating": 62.7,
       "total_rating": 74.4,
-      "total_rating_count": 1576,
+      "total_rating_count": 1577,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 20.3,
@@ -2768,7 +2768,7 @@
       "rating": 73.6,
       "critic_rating": 81.2,
       "total_rating": 77.4,
-      "total_rating_count": 1531,
+      "total_rating_count": 1532,
       "time_to_beat_hours": {
         "hastily": 17.5,
         "normally": 21.7,
@@ -2910,7 +2910,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1481,
+      "total_rating_count": 1482,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -3281,7 +3281,7 @@
       "rating": 81.6,
       "critic_rating": 77.3,
       "total_rating": 79.4,
-      "total_rating_count": 1358,
+      "total_rating_count": 1359,
       "time_to_beat_hours": {
         "hastily": 12.8,
         "normally": 12.2,
@@ -3413,7 +3413,7 @@
       "rating": 81.4,
       "critic_rating": 72.6,
       "total_rating": 77.0,
-      "total_rating_count": 1288,
+      "total_rating_count": 1289,
       "time_to_beat_hours": {
         "normally": 15.7,
         "completely": 33.1
@@ -3544,7 +3544,7 @@
       "rating": 77.0,
       "critic_rating": 81.7,
       "total_rating": 79.4,
-      "total_rating_count": 1266,
+      "total_rating_count": 1267,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 17.9,
@@ -4083,7 +4083,7 @@
       "rating": 75.8,
       "critic_rating": 86.4,
       "total_rating": 81.1,
-      "total_rating_count": 1202,
+      "total_rating_count": 1203,
       "time_to_beat_hours": {
         "hastily": 16.2,
         "normally": 26.3,
@@ -4130,7 +4130,7 @@
       "rating": 73.1,
       "critic_rating": 81.1,
       "total_rating": 77.1,
-      "total_rating_count": 1199,
+      "total_rating_count": 1200,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 36.8,
@@ -4147,6 +4147,53 @@
       "steam_app_id": "243470",
       "steam_url": "https://store.steampowered.com/app/243470",
       "epic_url": "https://www.epicgames.com/store/p/watch-dogs",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 960,
+      "name": "Max Payne 3",
+      "slug": "max-payne-3",
+      "summary": "Max Payne 3 is a third-person shooter in which the player assumes the role of its titular character, Max Payne. A new feature to the series, introduced in Max Payne 3, is the cover system, which allows players to gain a tactical advantage, and avoid taking damage from enemies. To progress through the linear story, players take on enemies throughout levels. The game features interactive cutscenes which transition seamlessly into continuing gameplay; there are no loading screens across gameplay and cutscenes.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mjo.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2012-05-15",
+      "release_ts": 1337040000,
+      "rating": 82.0,
+      "critic_rating": 89.3,
+      "total_rating": 85.7,
+      "total_rating_count": 1187,
+      "time_to_beat_hours": {
+        "hastily": 10.6,
+        "normally": 12.0,
+        "completely": 22.0
+      },
+      "similar_ids": [
+        109,
+        1377,
+        529,
+        18,
+        40,
+        1020
+      ],
+      "steam_app_id": "204100",
+      "steam_url": "https://store.steampowered.com/app/204100",
+      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -4195,53 +4242,6 @@
       ],
       "steam_app_id": "42690",
       "steam_url": "https://store.steampowered.com/app/42690/",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 960,
-      "name": "Max Payne 3",
-      "slug": "max-payne-3",
-      "summary": "Max Payne 3 is a third-person shooter in which the player assumes the role of its titular character, Max Payne. A new feature to the series, introduced in Max Payne 3, is the cover system, which allows players to gain a tactical advantage, and avoid taking damage from enemies. To progress through the linear story, players take on enemies throughout levels. The game features interactive cutscenes which transition seamlessly into continuing gameplay; there are no loading screens across gameplay and cutscenes.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mjo.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2012-05-15",
-      "release_ts": 1337040000,
-      "rating": 82.0,
-      "critic_rating": 89.3,
-      "total_rating": 85.7,
-      "total_rating_count": 1186,
-      "time_to_beat_hours": {
-        "hastily": 10.6,
-        "normally": 12.0,
-        "completely": 22.0
-      },
-      "similar_ids": [
-        109,
-        1377,
-        529,
-        18,
-        40,
-        1020
-      ],
-      "steam_app_id": "204100",
-      "steam_url": "https://store.steampowered.com/app/204100",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -4340,6 +4340,55 @@
       "steam_checked_at": null
     },
     {
+      "id": 19562,
+      "name": "Resident Evil 7: Biohazard",
+      "slug": "resident-evil-7-biohazard",
+      "summary": "Resident Evil 7: Biohazard is the first game of the Resident Evil series to switch from 3rd-person to fully 1st-person perspective. A complete refresh of gameplay systems simultaneously propels the survival horror experience to another level. It is as much horror as it is survival, boosting up scare elements and minimizing downright shooting action. The game allows use of Sony's PSVR Headset to play in VR mode.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwh.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2017-01-24",
+      "release_ts": 1485216000,
+      "rating": 84.0,
+      "critic_rating": 85.2,
+      "total_rating": 84.6,
+      "total_rating_count": 1157,
+      "time_to_beat_hours": {
+        "hastily": 6.9,
+        "normally": 10.9,
+        "completely": 26.0
+      },
+      "similar_ids": [
+        19531,
+        11118,
+        1910,
+        3097,
+        37016,
+        4754
+      ],
+      "steam_app_id": "418370",
+      "steam_url": "https://store.steampowered.com/app/418370",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 493,
       "name": "Heavy Rain",
       "slug": "heavy-rain",
@@ -4386,55 +4435,6 @@
       "steam_checked_at": null
     },
     {
-      "id": 19562,
-      "name": "Resident Evil 7: Biohazard",
-      "slug": "resident-evil-7-biohazard",
-      "summary": "Resident Evil 7: Biohazard is the first game of the Resident Evil series to switch from 3rd-person to fully 1st-person perspective. A complete refresh of gameplay systems simultaneously propels the survival horror experience to another level. It is as much horror as it is survival, boosting up scare elements and minimizing downright shooting action. The game allows use of Sony's PSVR Headset to play in VR mode.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwh.jpg",
-      "genres": [
-        "Shooter",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2017-01-24",
-      "release_ts": 1485216000,
-      "rating": 84.0,
-      "critic_rating": 85.2,
-      "total_rating": 84.6,
-      "total_rating_count": 1156,
-      "time_to_beat_hours": {
-        "hastily": 6.9,
-        "normally": 10.9,
-        "completely": 26.0
-      },
-      "similar_ids": [
-        19531,
-        11118,
-        1910,
-        3097,
-        37016,
-        4754
-      ],
-      "steam_app_id": "418370",
-      "steam_url": "https://store.steampowered.com/app/418370",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 28540,
       "name": "Assassin's Creed Origins",
       "slug": "assassins-creed-origins",
@@ -4452,7 +4452,7 @@
       "rating": 81.4,
       "critic_rating": 85.9,
       "total_rating": 83.6,
-      "total_rating_count": 1142,
+      "total_rating_count": 1143,
       "time_to_beat_hours": {
         "hastily": 35.5,
         "normally": 51.0,
@@ -4881,7 +4881,7 @@
       "rating": 85.8,
       "critic_rating": 84.3,
       "total_rating": 85.1,
-      "total_rating_count": 1088,
+      "total_rating_count": 1089,
       "time_to_beat_hours": {
         "hastily": 5.3,
         "normally": 7.3,
@@ -5013,7 +5013,7 @@
       "rating": 82.1,
       "critic_rating": 89.4,
       "total_rating": 85.7,
-      "total_rating_count": 1064,
+      "total_rating_count": 1065,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 28.7,
@@ -5594,7 +5594,7 @@
       "rating": 71.6,
       "critic_rating": 70.9,
       "total_rating": 71.3,
-      "total_rating_count": 1001,
+      "total_rating_count": 1002,
       "time_to_beat_hours": {
         "normally": 27.9,
         "completely": 69.0
@@ -6453,7 +6453,7 @@
       "rating": 79.4,
       "critic_rating": 90.2,
       "total_rating": 84.8,
-      "total_rating_count": 884,
+      "total_rating_count": 885,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 59.3,
@@ -6542,7 +6542,7 @@
       "rating": 74.4,
       "critic_rating": 72.2,
       "total_rating": 73.3,
-      "total_rating_count": 868,
+      "total_rating_count": 869,
       "time_to_beat_hours": {
         "normally": 18.5,
         "completely": 53.5
@@ -6587,8 +6587,8 @@
       "release_ts": 1067385600,
       "rating": 81.0,
       "critic_rating": 86.7,
-      "total_rating": 83.9,
-      "total_rating_count": 867,
+      "total_rating": 83.8,
+      "total_rating_count": 868,
       "time_to_beat_hours": {
         "hastily": 9.8,
         "normally": 11.8,
@@ -6727,7 +6727,7 @@
       "rating": 82.3,
       "critic_rating": 85.2,
       "total_rating": 83.8,
-      "total_rating_count": 852,
+      "total_rating_count": 853,
       "time_to_beat_hours": {
         "hastily": 11.7,
         "completely": 51.0
@@ -7354,7 +7354,7 @@
       "rating": 84.6,
       "critic_rating": 86.1,
       "total_rating": 85.3,
-      "total_rating_count": 793,
+      "total_rating_count": 794,
       "time_to_beat_hours": {
         "hastily": 12.2,
         "normally": 19.6,
@@ -7399,7 +7399,7 @@
       "rating": 78.9,
       "critic_rating": 90.5,
       "total_rating": 84.7,
-      "total_rating_count": 790,
+      "total_rating_count": 791,
       "time_to_beat_hours": {
         "hastily": 357.0,
         "normally": 1506.6,
@@ -7473,6 +7473,48 @@
       "steam_checked_at": null
     },
     {
+      "id": 110248,
+      "name": "Stray",
+      "slug": "stray",
+      "summary": "Stray is a third-person cat adventure game set amidst the detailed neon-lit alleys of a decaying cybercity and the murky environments of its seedy underbelly. Roam surroundings high and low, defend against unforeseen threats and solve the mysteries of this unwelcoming place inhabited by nothing but unassuming droids and dangerous creatures.\n\nSee the world through the eyes of a stray and interact with the environment in playful ways. Be stealthy, nimble, silly, and sometimes as annoying as possible with the strange inhabitants of this foreign world.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tt2.jpg",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2022-07-19",
+      "release_ts": 1658188800,
+      "rating": 81.4,
+      "critic_rating": 85.0,
+      "total_rating": 83.2,
+      "total_rating_count": 782,
+      "time_to_beat_hours": {
+        "hastily": 6.5,
+        "normally": 6.7,
+        "completely": 13.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "1332010",
+      "steam_url": "https://store.steampowered.com/app/1332010",
+      "epic_url": "https://store.epicgames.com/en-US/p/stray-42d658",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 122,
       "name": "Left 4 Dead",
       "slug": "left-4-dead",
@@ -7503,48 +7545,6 @@
       "steam_app_id": "500",
       "steam_url": "https://store.steampowered.com/app/500",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 110248,
-      "name": "Stray",
-      "slug": "stray",
-      "summary": "Stray is a third-person cat adventure game set amidst the detailed neon-lit alleys of a decaying cybercity and the murky environments of its seedy underbelly. Roam surroundings high and low, defend against unforeseen threats and solve the mysteries of this unwelcoming place inhabited by nothing but unassuming droids and dangerous creatures.\n\nSee the world through the eyes of a stray and interact with the environment in playful ways. Be stealthy, nimble, silly, and sometimes as annoying as possible with the strange inhabitants of this foreign world.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tt2.jpg",
-      "genres": [
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2022-07-19",
-      "release_ts": 1658188800,
-      "rating": 81.4,
-      "critic_rating": 85.0,
-      "total_rating": 83.2,
-      "total_rating_count": 781,
-      "time_to_beat_hours": {
-        "hastily": 6.5,
-        "normally": 6.7,
-        "completely": 13.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "1332010",
-      "steam_url": "https://store.steampowered.com/app/1332010",
-      "epic_url": "https://store.epicgames.com/en-US/p/stray-42d658",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -7984,7 +7984,7 @@
       "rating": 78.4,
       "critic_rating": 88.2,
       "total_rating": 83.3,
-      "total_rating_count": 741,
+      "total_rating_count": 742,
       "time_to_beat_hours": null,
       "similar_ids": [],
       "steam_app_id": null,
@@ -8197,7 +8197,7 @@
       "rating": 90.1,
       "critic_rating": 94.5,
       "total_rating": 92.3,
-      "total_rating_count": 723,
+      "total_rating_count": 724,
       "time_to_beat_hours": {
         "hastily": 13.0,
         "normally": 20.2,
@@ -9214,7 +9214,7 @@
       "rating": 89.0,
       "critic_rating": 90.5,
       "total_rating": 89.8,
-      "total_rating_count": 387,
+      "total_rating_count": 389,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9346,7 +9346,7 @@
       "rating": 81.2,
       "critic_rating": 87.7,
       "total_rating": 84.5,
-      "total_rating_count": 331,
+      "total_rating_count": 332,
       "time_to_beat_hours": {
         "completely": 40.0
       },
@@ -9389,7 +9389,7 @@
       "rating": 86.6,
       "critic_rating": 85.0,
       "total_rating": 85.8,
-      "total_rating_count": 328,
+      "total_rating_count": 329,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9480,7 +9480,7 @@
       "total_rating_count": 311,
       "time_to_beat_hours": {
         "hastily": 10.7,
-        "normally": 18.4,
+        "normally": 18.1,
         "completely": 27.5
       },
       "similar_ids": [],
@@ -9757,45 +9757,6 @@
       "steam_checked_at": 1798660132
     },
     {
-      "id": 132516,
-      "name": "Phasmophobia",
-      "slug": "phasmophobia",
-      "summary": "Phasmophobia is a cooperative horror investigation game played from a first-person perspective, supporting one to four players. Players take on the role of ghost hunters who must identify the type of ghost haunting a designated location by gathering evidence using various paranormal investigation equipment. The game features speech recognition, allowing ghosts and certain equipment to respond to words spoken by players. As investigators spend time at the site, their sanity decreases, eventually triggering hunts during which the ghost actively pursues and can kill players. The game includes multiple location types of varying size, twenty-nine ghost types each with unique behaviors and evidence, and a progression system where players earn money to unlock and upgrade equipment. Virtual reality is optionally supported.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamcz.jpg",
-      "genres": [
-        "Puzzle",
-        "Tactical",
-        "Indie"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-12-31",
-      "release_ts": 1798675200,
-      "rating": 67.6,
-      "critic_rating": null,
-      "total_rating": 67.6,
-      "total_rating_count": 254,
-      "time_to_beat_hours": {
-        "normally": 21.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "739630",
-      "steam_url": "https://store.steampowered.com/app/739630",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/9f617245bf09c19f65607dcba43c7805f636c223/header_alt_assets_16.jpg?t=1797955639",
-      "summary_zh": null,
-      "name_zh": "Phasmophobia 恐鬼症",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798746118
-    },
-    {
       "id": 142415,
       "name": "Indiana Jones and the Great Circle",
       "slug": "indiana-jones-and-the-great-circle",
@@ -9879,6 +9840,49 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798660142
+    },
+    {
+      "id": 141114,
+      "name": "007 First Light",
+      "slug": "007-first-light",
+      "summary": "007 First Light is a thrilling espionage action-adventure game from IO Interactive. Players follow James Bond as a young, resourceful, and sometimes reckless recruit in MI6's training program and discover an origin story of the world's most famous spy.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaoiz.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-05-27",
+      "release_ts": 1779840000,
+      "rating": 81.1,
+      "critic_rating": 82.9,
+      "total_rating": 82.0,
+      "total_rating_count": 227,
+      "time_to_beat_hours": {
+        "hastily": 14.0,
+        "normally": 16.9,
+        "completely": 25.0
+      },
+      "similar_ids": [
+        134612,
+        252827
+      ],
+      "steam_app_id": "3768760",
+      "steam_url": "https://store.steampowered.com/app/3768760",
+      "epic_url": "https://store.epicgames.com/en-US/p/007-first-light-182cea",
+      "has_demo": true,
+      "demo_appid": "5283790",
+      "demo_url": "https://store.steampowered.com/app/5283790/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/9a25e1fc644afbd5412b2f97b3be578e2b408c2a/header_tchinese.jpg?t=1796919836",
+      "summary_zh": "贏得你的代號。007 初露锋芒 是由 IO Interactive 推出的刺激間諜動作冒險遊戲。扮演年輕又足智多謀，有時卻有些魯莽的 MI6 訓練計畫新人詹姆士・龐德，探索這位全球最知名間諜的起源故事。",
+      "name_zh": "007 初露鋒芒",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798746123
     },
     {
       "id": 5574,
@@ -9970,49 +9974,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798660152
-    },
-    {
-      "id": 141114,
-      "name": "007 First Light",
-      "slug": "007-first-light",
-      "summary": "007 First Light is a thrilling espionage action-adventure game from IO Interactive. Players follow James Bond as a young, resourceful, and sometimes reckless recruit in MI6's training program and discover an origin story of the world's most famous spy.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaoiz.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-05-27",
-      "release_ts": 1779840000,
-      "rating": 81.1,
-      "critic_rating": 82.9,
-      "total_rating": 82.0,
-      "total_rating_count": 226,
-      "time_to_beat_hours": {
-        "hastily": 14.0,
-        "normally": 16.9,
-        "completely": 25.0
-      },
-      "similar_ids": [
-        134612,
-        252827
-      ],
-      "steam_app_id": "3768760",
-      "steam_url": "https://store.steampowered.com/app/3768760",
-      "epic_url": "https://store.epicgames.com/en-US/p/007-first-light-182cea",
-      "has_demo": true,
-      "demo_appid": "5283790",
-      "demo_url": "https://store.steampowered.com/app/5283790/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/9a25e1fc644afbd5412b2f97b3be578e2b408c2a/header_tchinese.jpg?t=1796919836",
-      "summary_zh": "贏得你的代號。007 初露锋芒 是由 IO Interactive 推出的刺激間諜動作冒險遊戲。扮演年輕又足智多謀，有時卻有些魯莽的 MI6 訓練計畫新人詹姆士・龐德，探索這位全球最知名間諜的起源故事。",
-      "name_zh": "007 初露鋒芒",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798746123
     },
     {
       "id": 90558,
@@ -10108,10 +10069,10 @@
       ],
       "release_date": "2025-10-10",
       "release_ts": 1760054400,
-      "rating": 72.1,
+      "rating": 72.0,
       "critic_rating": 85.7,
       "total_rating": 78.9,
-      "total_rating_count": 200,
+      "total_rating_count": 201,
       "time_to_beat_hours": {
         "hastily": 3.0,
         "normally": 182.0,
@@ -10339,6 +10300,47 @@
       "steam_checked_at": 1798746162
     },
     {
+      "id": 302704,
+      "name": "Doom: The Dark Ages",
+      "slug": "doom-the-dark-ages",
+      "summary": "A single-player first-person shooter and prequel to Doom (2016). Set in the dark medieval world of Argent D'Nur, players control the Doom Slayer in a grounded, weighty combat style that emphasizes strategic engagements over the acrobatic mobility of previous entries. The game introduces a Shield Saw for blocking and parrying, new melee weapons, and drivable vehicles including a cybernetic dragon and a massive mech. The narrative focuses on the Slayer's origin story with expanded cutscenes and character development.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b3o.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-05-15",
+      "release_ts": 1747267200,
+      "rating": 81.8,
+      "critic_rating": 86.7,
+      "total_rating": 84.2,
+      "total_rating_count": 173,
+      "time_to_beat_hours": {
+        "normally": 20.1,
+        "completely": 33.2
+      },
+      "similar_ids": [
+        103298,
+        252837
+      ],
+      "steam_app_id": "3017860",
+      "steam_url": "https://store.steampowered.com/app/3017860",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
+      "summary_zh": "《DOOM: The Dark Ages》是大受好評的《DOOM》(2016) 及《DOOM Eternal》前傳，描寫毀滅戰士之怒的壯闊電影級起源故事。玩家將化身為腳踏鮮血的毀滅戰士，在前所未見、凶險萬分的中世紀戰爭中對抗地獄大軍。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798832516
+    },
+    {
       "id": 133236,
       "name": "Final Fantasy VII Rebirth",
       "slug": "final-fantasy-vii-rebirth",
@@ -10381,7 +10383,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956584
+      "steam_checked_at": 1798832521
     },
     {
       "id": 117170,
@@ -10427,48 +10429,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797955823
-    },
-    {
-      "id": 302704,
-      "name": "Doom: The Dark Ages",
-      "slug": "doom-the-dark-ages",
-      "summary": "A single-player first-person shooter and prequel to Doom (2016). Set in the dark medieval world of Argent D'Nur, players control the Doom Slayer in a grounded, weighty combat style that emphasizes strategic engagements over the acrobatic mobility of previous entries. The game introduces a Shield Saw for blocking and parrying, new melee weapons, and drivable vehicles including a cybernetic dragon and a massive mech. The narrative focuses on the Slayer's origin story with expanded cutscenes and character development.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9b3o.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-05-15",
-      "release_ts": 1747267200,
-      "rating": 81.8,
-      "critic_rating": 86.7,
-      "total_rating": 84.2,
-      "total_rating_count": 172,
-      "time_to_beat_hours": {
-        "normally": 20.1,
-        "completely": 33.2
-      },
-      "similar_ids": [
-        103298,
-        252837
-      ],
-      "steam_app_id": "3017860",
-      "steam_url": "https://store.steampowered.com/app/3017860",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
-      "summary_zh": "《DOOM: The Dark Ages》是大受好評的《DOOM》(2016) 及《DOOM Eternal》前傳，描寫毀滅戰士之怒的壯闊電影級起源故事。玩家將化身為腳踏鮮血的毀滅戰士，在前所未見、凶險萬分的中世紀戰爭中對抗地獄大軍。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797955828
+      "steam_checked_at": 1798832525
     },
     {
       "id": 134612,
@@ -10488,7 +10449,7 @@
       "rating": 86.9,
       "critic_rating": 87.5,
       "total_rating": 87.2,
-      "total_rating_count": 165,
+      "total_rating_count": 167,
       "time_to_beat_hours": {
         "hastily": 10.4,
         "normally": 14.0,
@@ -10511,7 +10472,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956599
+      "steam_checked_at": 1798832529
     },
     {
       "id": 349524,
@@ -10555,7 +10516,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956588
+      "steam_checked_at": 1798832533
     },
     {
       "id": 300976,
@@ -10599,7 +10560,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956595
+      "steam_checked_at": 1798832537
     },
     {
       "id": 101440,
@@ -10643,7 +10604,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956602
+      "steam_checked_at": 1798832541
     },
     {
       "id": 30208,
@@ -10684,7 +10645,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956606
+      "steam_checked_at": 1798832545
     },
     {
       "id": 298915,
@@ -10705,7 +10666,7 @@
       "rating": 80.4,
       "critic_rating": null,
       "total_rating": 80.4,
-      "total_rating_count": 152,
+      "total_rating_count": 153,
       "time_to_beat_hours": {
         "hastily": 3.0,
         "normally": 10.5,
@@ -10721,14 +10682,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/28dc583a01d6ad4df4539f0bcf74c15311a4524e/header_tchinese.jpg?t=1797596315",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/28dc583a01d6ad4df4539f0bcf74c15311a4524e/header_tchinese.jpg?t=1798513239",
       "summary_zh": "《Arena Breakout: Infinite》是一款高風險的戰術撤離射擊遊戲，每一次決策都至關重要。 在激烈交火中生存，搜尋珍貴物資並活著逃脫——否則將失去一切。憑藉令人驚嘆的真實畫面、貼近真實的音效設計，以及殘酷的PvPvE戰鬥，每一次突襲都是一場關乎榮耀或毀滅的豪賭。",
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956609
+      "steam_checked_at": 1798832548
     },
     {
       "id": 255777,
@@ -10748,7 +10709,7 @@
       "rating": 81.1,
       "critic_rating": null,
       "total_rating": 81.1,
-      "total_rating_count": 149,
+      "total_rating_count": 150,
       "time_to_beat_hours": {
         "hastily": 87.2,
         "normally": 608.7,
@@ -10761,14 +10722,14 @@
       "has_demo": true,
       "demo_appid": "2527520",
       "demo_url": "https://store.steampowered.com/app/2527520/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg?t=1796701425",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header.jpg?t=1798508399",
       "summary_zh": null,
       "name_zh": null,
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968868
+      "steam_checked_at": 1798832553
     },
     {
       "id": 252647,
@@ -10871,7 +10832,7 @@
       "rating": 76.4,
       "critic_rating": 77.8,
       "total_rating": 77.1,
-      "total_rating_count": 146,
+      "total_rating_count": 148,
       "time_to_beat_hours": {
         "hastily": 11.6,
         "normally": 12.8,
@@ -11294,8 +11255,8 @@
       "release_ts": 1735257600,
       "rating": 64.1,
       "critic_rating": 55.0,
-      "total_rating": 59.5,
-      "total_rating_count": 124,
+      "total_rating": 59.6,
+      "total_rating_count": 125,
       "time_to_beat_hours": {
         "hastily": 20015.2,
         "normally": 25107.8,
@@ -11364,6 +11325,50 @@
       "steam_checked_at": 1798055079
     },
     {
+      "id": 348330,
+      "name": "Forza Horizon 6",
+      "slug": "forza-horizon-6",
+      "summary": "Discover the breathtaking landscapes of Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Start your journey as a tourist and explore a world full of hit music and Japanese culture. Build a Valley Estate, acquire awe-inspiring homes, and display your prized car collection in fully Customizable Garages. Cruise the roads with your friends and join Car Meets around Japan, unleash your imagination with EventLab and build together in Horizon CoLab.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.jpg",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport",
+        "Arcade"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-05-19",
+      "release_ts": 1779148800,
+      "rating": 81.8,
+      "critic_rating": 90.0,
+      "total_rating": 85.9,
+      "total_rating_count": 123,
+      "time_to_beat_hours": {
+        "hastily": 18.5,
+        "normally": 22.3,
+        "completely": 55.0
+      },
+      "similar_ids": [
+        135994
+      ],
+      "steam_app_id": "2483190",
+      "steam_url": "https://store.steampowered.com/app/2483190",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "summary_zh": "駕駛超過 550 款現實世界的車輛，發掘令人屏息的日本絕景，並成為《極限競速 地平線》史上最大開放世界競速冒險中的賽車界傳奇。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798055089
+    },
+    {
       "id": 328373,
       "name": "Schedule I",
       "slug": "schedule-i",
@@ -11405,50 +11410,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798055084
-    },
-    {
-      "id": 348330,
-      "name": "Forza Horizon 6",
-      "slug": "forza-horizon-6",
-      "summary": "Discover the breathtaking landscapes of Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Start your journey as a tourist and explore a world full of hit music and Japanese culture. Build a Valley Estate, acquire awe-inspiring homes, and display your prized car collection in fully Customizable Garages. Cruise the roads with your friends and join Car Meets around Japan, unleash your imagination with EventLab and build together in Horizon CoLab.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.jpg",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Arcade"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-05-19",
-      "release_ts": 1779148800,
-      "rating": 81.8,
-      "critic_rating": 90.0,
-      "total_rating": 85.9,
-      "total_rating_count": 122,
-      "time_to_beat_hours": {
-        "hastily": 18.5,
-        "normally": 22.3,
-        "completely": 55.0
-      },
-      "similar_ids": [
-        135994
-      ],
-      "steam_app_id": "2483190",
-      "steam_url": "https://store.steampowered.com/app/2483190",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-      "summary_zh": "駕駛超過 550 款現實世界的車輛，發掘令人屏息的日本絕景，並成為《極限競速 地平線》史上最大開放世界競速冒險中的賽車界傳奇。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798055089
     },
     {
       "id": 252837,
@@ -11998,6 +11959,46 @@
       "steam_checked_at": null
     },
     {
+      "id": 166824,
+      "name": "Indika",
+      "slug": "indika",
+      "summary": "Play a third-person, story-driven game set in alternative Russia of the late XIX century where religious visions clash with harsh reality. INDIKA tells the story of a young nun who sets off on a journey of self-discovery with the most unusual companion by her side, the devil himself.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85mc.jpg",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-05-02",
+      "release_ts": 1714608000,
+      "rating": 77.0,
+      "critic_rating": 84.8,
+      "total_rating": 80.9,
+      "total_rating_count": 96,
+      "time_to_beat_hours": {
+        "hastily": 3.7,
+        "normally": 5.1,
+        "completely": 6.5
+      },
+      "similar_ids": [],
+      "steam_app_id": "1373960",
+      "steam_url": "https://store.steampowered.com/app/1373960",
+      "epic_url": "https://store.epicgames.com/en-US/p/indika-296db0",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400",
+      "summary_zh": "《印蒂卡》是一款第三人稱劇情驅動遊戲，故事的舞台設定在十九世紀末，宗教願景與殘酷現實相互衝突的異次元俄羅斯。遊戲講述了一位年輕修女與她不尋常的旅伴——撒旦，一同踏上自我發現之旅的故事。",
+      "name_zh": "印蒂卡",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798141382
+    },
+    {
       "id": 115060,
       "name": "Dragon's Dogma II",
       "slug": "dragons-dogma-ii",
@@ -12038,46 +12039,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798141378
-    },
-    {
-      "id": 166824,
-      "name": "Indika",
-      "slug": "indika",
-      "summary": "Play a third-person, story-driven game set in alternative Russia of the late XIX century where religious visions clash with harsh reality. INDIKA tells the story of a young nun who sets off on a journey of self-discovery with the most unusual companion by her side, the devil himself.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85mc.jpg",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-05-02",
-      "release_ts": 1714608000,
-      "rating": 77.0,
-      "critic_rating": 84.8,
-      "total_rating": 80.9,
-      "total_rating_count": 95,
-      "time_to_beat_hours": {
-        "hastily": 3.7,
-        "normally": 5.1,
-        "completely": 6.5
-      },
-      "similar_ids": [],
-      "steam_app_id": "1373960",
-      "steam_url": "https://store.steampowered.com/app/1373960",
-      "epic_url": "https://store.epicgames.com/en-US/p/indika-296db0",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400",
-      "summary_zh": "《印蒂卡》是一款第三人稱劇情驅動遊戲，故事的舞台設定在十九世紀末，宗教願景與殘酷現實相互衝突的異次元俄羅斯。遊戲講述了一位年輕修女與她不尋常的旅伴——撒旦，一同踏上自我發現之旅的故事。",
-      "name_zh": "印蒂卡",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798141382
     },
     {
       "id": 405028,
@@ -12137,7 +12098,7 @@
       "rating": 80.2,
       "critic_rating": 86.6,
       "total_rating": 83.4,
-      "total_rating_count": 93,
+      "total_rating_count": 94,
       "time_to_beat_hours": {
         "hastily": 22.5,
         "normally": 30.0,
@@ -12645,6 +12606,46 @@
       "steam_checked_at": 1798313635
     },
     {
+      "id": 348220,
+      "name": "Call of Duty: Black Ops 7",
+      "slug": "call-of-duty-black-ops-7",
+      "summary": "Call of Duty: Black Ops 7 is a first-person shooter set in 2035, co-developed by Treyarch and Raven Software. The game features three main modes: a cooperative campaign playable with up to four players or solo, multiplayer with 6v6 and 20v20 modes, and the round-based Zombies mode. Multiplayer features a perk system split into combat specialties, weapon prestige progression, and scorestreak rewards.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwv.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-11-14",
+      "release_ts": 1763078400,
+      "rating": 57.4,
+      "critic_rating": 65.5,
+      "total_rating": 61.5,
+      "total_rating_count": 81,
+      "time_to_beat_hours": {
+        "hastily": 9.0,
+        "normally": 9.0
+      },
+      "similar_ids": [
+        250616
+      ],
+      "steam_app_id": "3606480",
+      "steam_url": "https://store.steampowered.com/app/3606480",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606480/4030fc48f20879568dddcd03981d6e57a698a4b3/header_tchinese.jpg?t=1797359944",
+      "summary_zh": "Treyarch和Raven Software聯手打造的最新力作《決勝時刻®：黑色行動 7》將帶領玩家深入史上規模最大的《黑色行動》，內容囊括創新的合作劇情戰役、火爆激烈的多人遊戲以及傳奇的回合制殭屍模式。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798313642
+    },
+    {
       "id": 252826,
       "name": "South of Midnight",
       "slug": "south-of-midnight",
@@ -12684,46 +12685,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798313638
-    },
-    {
-      "id": 348220,
-      "name": "Call of Duty: Black Ops 7",
-      "slug": "call-of-duty-black-ops-7",
-      "summary": "Call of Duty: Black Ops 7 is a first-person shooter set in 2035, co-developed by Treyarch and Raven Software. The game features three main modes: a cooperative campaign playable with up to four players or solo, multiplayer with 6v6 and 20v20 modes, and the round-based Zombies mode. Multiplayer features a perk system split into combat specialties, weapon prestige progression, and scorestreak rewards.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwv.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-11-14",
-      "release_ts": 1763078400,
-      "rating": 40.3,
-      "critic_rating": 65.5,
-      "total_rating": 52.9,
-      "total_rating_count": 80,
-      "time_to_beat_hours": {
-        "hastily": 9.0,
-        "normally": 9.0
-      },
-      "similar_ids": [
-        250616
-      ],
-      "steam_app_id": "3606480",
-      "steam_url": "https://store.steampowered.com/app/3606480",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3606480/4030fc48f20879568dddcd03981d6e57a698a4b3/header_tchinese.jpg?t=1797359944",
-      "summary_zh": "Treyarch和Raven Software聯手打造的最新力作《決勝時刻®：黑色行動 7》將帶領玩家深入史上規模最大的《黑色行動》，內容囊括創新的合作劇情戰役、火爆激烈的多人遊戲以及傳奇的回合制殭屍模式。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798313642
     },
     {
       "id": 294643,
@@ -12890,6 +12851,48 @@
       "steam_checked_at": 1798313654
     },
     {
+      "id": 262538,
+      "name": "Thank Goodness You're Here!",
+      "slug": "thank-goodness-youre-here",
+      "summary": "Thank Goodness You're Here! is an absurd comedy slapformer set in the bizarre Northern English town of Barnsworth. As a traveling salesman, take the time to see the sights and meet the locals, who are very eager to give you a series of increasingly odd jobs…",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yyq.jpg",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2024-08-01",
+      "release_ts": 1722470400,
+      "rating": 80.8,
+      "critic_rating": 90.0,
+      "total_rating": 85.4,
+      "total_rating_count": 76,
+      "time_to_beat_hours": {
+        "normally": 3.0,
+        "completely": 4.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "2366980",
+      "steam_url": "https://store.steampowered.com/app/2366980",
+      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366980/header.jpg?t=1733154706",
+      "summary_zh": "《Thank Goodness You're Here!》的場景設定在北英格蘭小鎮巴恩茲沃，這是個奇怪的荒誕搞笑鬧劇遊戲。玩家將扮演一名四處旅行的推銷員，在遊戲中到處閒晃並與當地居民交流。而這些居民似乎非常喜歡叫你去做一拖拉庫越來越奇怪的雜事…",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798313661
+    },
+    {
       "id": 262529,
       "name": "Little Nightmares III",
       "slug": "little-nightmares-iii--1",
@@ -12973,48 +12976,6 @@
       "steam_checked_at": 1798313657
     },
     {
-      "id": 262538,
-      "name": "Thank Goodness You're Here!",
-      "slug": "thank-goodness-youre-here",
-      "summary": "Thank Goodness You're Here! is an absurd comedy slapformer set in the bizarre Northern English town of Barnsworth. As a traveling salesman, take the time to see the sights and meet the locals, who are very eager to give you a series of increasingly odd jobs…",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yyq.jpg",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2024-08-01",
-      "release_ts": 1722470400,
-      "rating": 80.8,
-      "critic_rating": 90.0,
-      "total_rating": 85.4,
-      "total_rating_count": 75,
-      "time_to_beat_hours": {
-        "normally": 3.0,
-        "completely": 4.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "2366980",
-      "steam_url": "https://store.steampowered.com/app/2366980",
-      "epic_url": "https://store.epicgames.com/en-US/p/thank-goodness-youre-here-aac813",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2366980/header.jpg?t=1733154706",
-      "summary_zh": "《Thank Goodness You're Here!》的場景設定在北英格蘭小鎮巴恩茲沃，這是個奇怪的荒誕搞笑鬧劇遊戲。玩家將扮演一名四處旅行的推銷員，在遊戲中到處閒晃並與當地居民交流。而這些居民似乎非常喜歡叫你去做一拖拉庫越來越奇怪的雜事…",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798313661
-    },
-    {
       "id": 214394,
       "name": "Dune: Awakening",
       "slug": "dune-awakening",
@@ -13057,6 +13018,44 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400155
+    },
+    {
+      "id": 403310,
+      "name": "Call of Duty: Modern Warfare 4",
+      "slug": "call-of-duty-modern-warfare-4",
+      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2026-10-23",
+      "release_ts": 1792713600,
+      "rating": 77.2,
+      "critic_rating": 86.7,
+      "total_rating": 81.9,
+      "total_rating_count": 73,
+      "time_to_beat_hours": {
+        "hastily": 41.7,
+        "normally": 9.0
+      },
+      "similar_ids": [],
+      "steam_app_id": "4435490",
+      "steam_url": "https://store.steampowered.com/app/4435490",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/f3c9d9d7793ad9259f34e6d671aca97dd35e4ab7/header_tchinese.jpg?t=1797360964",
+      "summary_zh": "在《決勝時刻®：現代戰爭® 4》中，朝鮮半島爆發戰爭，北韓發動全面入侵，世界局勢瀕臨失控。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798400168
     },
     {
       "id": 194558,
@@ -13147,44 +13146,6 @@
       "steam_checked_at": 1798400163
     },
     {
-      "id": 403310,
-      "name": "Call of Duty: Modern Warfare 4",
-      "slug": "call-of-duty-modern-warfare-4",
-      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2026-10-23",
-      "release_ts": 1792713600,
-      "rating": 77.2,
-      "critic_rating": 86.7,
-      "total_rating": 81.9,
-      "total_rating_count": 71,
-      "time_to_beat_hours": {
-        "hastily": 41.7,
-        "normally": 9.0
-      },
-      "similar_ids": [],
-      "steam_app_id": "4435490",
-      "steam_url": "https://store.steampowered.com/app/4435490",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/f3c9d9d7793ad9259f34e6d671aca97dd35e4ab7/header_tchinese.jpg?t=1797360964",
-      "summary_zh": "在《決勝時刻®：現代戰爭® 4》中，朝鮮半島爆發戰爭，北韓發動全面入侵，世界局勢瀕臨失控。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798400168
-    },
-    {
       "id": 305157,
       "name": "Mixtape",
       "slug": "mixtape--1",
@@ -13269,6 +13230,50 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798400172
+    },
+    {
+      "id": 346035,
+      "name": "Ball x Pit",
+      "slug": "ball-x-pit",
+      "summary": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite where you battle hordes of monstrous enemies with your arsenal of ricocheting balls.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xid.jpg",
+      "genres": [
+        "Shooter",
+        "Indie",
+        "Arcade"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2025-10-15",
+      "release_ts": 1760486400,
+      "rating": 74.6,
+      "critic_rating": 82.8,
+      "total_rating": 78.7,
+      "total_rating_count": 69,
+      "time_to_beat_hours": {
+        "hastily": 11.0,
+        "normally": 18.0,
+        "completely": 54.0
+      },
+      "similar_ids": [
+        115289
+      ],
+      "steam_app_id": "2062430",
+      "steam_url": "https://store.steampowered.com/app/2062430",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
     }
   ]
 }
