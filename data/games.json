@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:42:34.799890+00:00",
+  "updated_at": "2027-01-02T19:37:00.829209+00:00",
   "count": 299,
   "games": [
     {
@@ -21,7 +21,7 @@
       "rating": 89.5,
       "critic_rating": 88.1,
       "total_rating": 88.8,
-      "total_rating_count": 6139,
+      "total_rating_count": 6142,
       "time_to_beat_hours": {
         "hastily": 115.1,
         "normally": 123.7,
@@ -68,7 +68,7 @@
       "rating": 93.8,
       "critic_rating": 91.7,
       "total_rating": 92.7,
-      "total_rating_count": 5617,
+      "total_rating_count": 5620,
       "time_to_beat_hours": {
         "hastily": 37.6,
         "normally": 71.9,
@@ -117,7 +117,7 @@
       "rating": 91.3,
       "critic_rating": 92.4,
       "total_rating": 91.9,
-      "total_rating_count": 4594,
+      "total_rating_count": 4596,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 10.3,
@@ -157,7 +157,7 @@
       "rating": 87.7,
       "critic_rating": 79.9,
       "total_rating": 83.8,
-      "total_rating_count": 4427,
+      "total_rating_count": 4428,
       "time_to_beat_hours": {
         "hastily": 25.4,
         "normally": 105.4,
@@ -206,7 +206,7 @@
       "rating": 90.1,
       "critic_rating": 93.1,
       "total_rating": 91.6,
-      "total_rating_count": 4187,
+      "total_rating_count": 4189,
       "time_to_beat_hours": {
         "hastily": 7.3,
         "normally": 34.1,
@@ -254,7 +254,7 @@
       "rating": 86.4,
       "critic_rating": 80.0,
       "total_rating": 83.2,
-      "total_rating_count": 4107,
+      "total_rating_count": 4109,
       "time_to_beat_hours": {
         "hastily": 1.9,
         "normally": 3.9,
@@ -302,7 +302,7 @@
       "rating": 93.3,
       "critic_rating": 94.1,
       "total_rating": 93.7,
-      "total_rating_count": 4026,
+      "total_rating_count": 4030,
       "time_to_beat_hours": {
         "hastily": 48.7,
         "normally": 89.5,
@@ -393,7 +393,7 @@
       "rating": 90.3,
       "critic_rating": 79.1,
       "total_rating": 84.7,
-      "total_rating_count": 3531,
+      "total_rating_count": 3532,
       "time_to_beat_hours": {
         "hastily": 8.8,
         "normally": 13.6,
@@ -489,7 +489,7 @@
       "rating": 86.7,
       "critic_rating": 92.6,
       "total_rating": 89.7,
-      "total_rating_count": 3278,
+      "total_rating_count": 3279,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 15.8,
@@ -539,7 +539,7 @@
       "rating": 87.3,
       "critic_rating": 93.8,
       "total_rating": 90.6,
-      "total_rating_count": 3239,
+      "total_rating_count": 3240,
       "time_to_beat_hours": {
         "hastily": 454.5,
         "normally": 124.4,
@@ -587,7 +587,7 @@
       "rating": 88.4,
       "critic_rating": 80.0,
       "total_rating": 84.2,
-      "total_rating_count": 2984,
+      "total_rating_count": 2986,
       "time_to_beat_hours": {
         "hastily": 7.5,
         "normally": 11.8,
@@ -682,7 +682,7 @@
       "rating": 87.6,
       "critic_rating": 91.2,
       "total_rating": 89.4,
-      "total_rating_count": 2757,
+      "total_rating_count": 2758,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 24.5,
@@ -777,7 +777,7 @@
       "rating": 85.5,
       "critic_rating": 89.4,
       "total_rating": 87.5,
-      "total_rating_count": 2627,
+      "total_rating_count": 2628,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 14.6,
@@ -824,7 +824,7 @@
       "rating": 89.1,
       "critic_rating": 91.8,
       "total_rating": 90.4,
-      "total_rating_count": 2622,
+      "total_rating_count": 2623,
       "time_to_beat_hours": {
         "normally": 25.4,
         "completely": 45.8
@@ -918,7 +918,7 @@
       "rating": 87.2,
       "critic_rating": 88.8,
       "total_rating": 88.0,
-      "total_rating_count": 2532,
+      "total_rating_count": 2533,
       "time_to_beat_hours": {
         "hastily": 23.0,
         "normally": 59.0,
@@ -963,7 +963,7 @@
       "rating": 87.1,
       "critic_rating": 81.9,
       "total_rating": 84.5,
-      "total_rating_count": 2480,
+      "total_rating_count": 2481,
       "time_to_beat_hours": {
         "hastily": 21.1,
         "normally": 52.7,
@@ -1061,7 +1061,7 @@
       "rating": 93.4,
       "critic_rating": 96.9,
       "total_rating": 95.2,
-      "total_rating_count": 2412,
+      "total_rating_count": 2415,
       "time_to_beat_hours": {
         "hastily": 43.6,
         "normally": 115.0,
@@ -1111,7 +1111,7 @@
       "rating": 91.8,
       "critic_rating": 91.2,
       "total_rating": 91.5,
-      "total_rating_count": 2317,
+      "total_rating_count": 2318,
       "time_to_beat_hours": {
         "hastily": 15.6,
         "normally": 37.1,
@@ -1205,7 +1205,7 @@
       "rating": 85.1,
       "critic_rating": 84.4,
       "total_rating": 84.8,
-      "total_rating_count": 2129,
+      "total_rating_count": 2130,
       "time_to_beat_hours": {
         "hastily": 98.4,
         "normally": 955.5,
@@ -1250,7 +1250,7 @@
       "rating": 87.1,
       "critic_rating": 86.1,
       "total_rating": 86.6,
-      "total_rating_count": 2041,
+      "total_rating_count": 2043,
       "time_to_beat_hours": {
         "hastily": 28.4,
         "normally": 50.9,
@@ -1340,7 +1340,7 @@
       "rating": 83.4,
       "critic_rating": 88.1,
       "total_rating": 85.8,
-      "total_rating_count": 1965,
+      "total_rating_count": 1966,
       "time_to_beat_hours": {
         "hastily": 30.0,
         "normally": 52.7,
@@ -1484,7 +1484,7 @@
       "rating": 82.9,
       "critic_rating": 78.8,
       "total_rating": 80.9,
-      "total_rating_count": 1925,
+      "total_rating_count": 1926,
       "time_to_beat_hours": {
         "hastily": 9.5,
         "normally": 15.6,
@@ -1574,7 +1574,7 @@
       "rating": 84.2,
       "critic_rating": 87.9,
       "total_rating": 86.0,
-      "total_rating_count": 1883,
+      "total_rating_count": 1884,
       "time_to_beat_hours": {
         "hastily": 9.1,
         "normally": 9.0,
@@ -1716,7 +1716,7 @@
       "rating": 83.3,
       "critic_rating": 84.6,
       "total_rating": 83.9,
-      "total_rating_count": 1849,
+      "total_rating_count": 1850,
       "time_to_beat_hours": {
         "hastily": 24.1,
         "normally": 36.0,
@@ -1766,7 +1766,7 @@
       "rating": 89.3,
       "critic_rating": 93.5,
       "total_rating": 91.4,
-      "total_rating_count": 1829,
+      "total_rating_count": 1831,
       "time_to_beat_hours": {
         "hastily": 38.7,
         "normally": 68.6,
@@ -2136,7 +2136,7 @@
       "rating": 86.6,
       "critic_rating": 90.6,
       "total_rating": 88.6,
-      "total_rating_count": 1768,
+      "total_rating_count": 1769,
       "time_to_beat_hours": {
         "hastily": 37.3,
         "normally": 49.6,
@@ -2151,6 +2151,54 @@
       ],
       "steam_app_id": null,
       "steam_url": null,
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 119171,
+      "name": "Baldur's Gate III",
+      "slug": "baldurs-gate-iii",
+      "summary": "An ancient evil has returned to Baldur's Gate, intent on devouring it from the inside out. The fate of Faerun lies in your hands. Alone, you may resist. But together, you can overcome.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Adventure"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2023-08-03",
+      "release_ts": 1691020800,
+      "rating": 95.3,
+      "critic_rating": 94.5,
+      "total_rating": 94.9,
+      "total_rating_count": 1727,
+      "time_to_beat_hours": {
+        "hastily": 125.8,
+        "normally": 131.7,
+        "completely": 5225.1
+      },
+      "similar_ids": [
+        1887,
+        125642,
+        119133
+      ],
+      "steam_app_id": "1086940",
+      "steam_url": "https://store.steampowered.com/app/1086940",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -2197,54 +2245,6 @@
       "steam_app_id": "1091500",
       "steam_url": "https://store.steampowered.com/app/1091500",
       "epic_url": "https://store.epicgames.com/en-US/p/cyberpunk-2077",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 119171,
-      "name": "Baldur's Gate III",
-      "slug": "baldurs-gate-iii",
-      "summary": "An ancient evil has returned to Baldur's Gate, intent on devouring it from the inside out. The fate of Faerun lies in your hands. Alone, you may resist. But together, you can overcome.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Adventure"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2023-08-03",
-      "release_ts": 1691020800,
-      "rating": 95.3,
-      "critic_rating": 94.5,
-      "total_rating": 94.9,
-      "total_rating_count": 1724,
-      "time_to_beat_hours": {
-        "hastily": 125.8,
-        "normally": 131.7,
-        "completely": 5225.1
-      },
-      "similar_ids": [
-        1887,
-        125642,
-        119133
-      ],
-      "steam_app_id": "1086940",
-      "steam_url": "https://store.steampowered.com/app/1086940",
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2324,7 +2324,7 @@
       "rating": 88.3,
       "critic_rating": 93.0,
       "total_rating": 90.7,
-      "total_rating_count": 1702,
+      "total_rating_count": 1704,
       "time_to_beat_hours": {
         "normally": 27.9
       },
@@ -2458,7 +2458,7 @@
       "rating": 88.5,
       "critic_rating": 90.0,
       "total_rating": 89.3,
-      "total_rating_count": 1629,
+      "total_rating_count": 1631,
       "time_to_beat_hours": {
         "hastily": 21.5,
         "normally": 49.3,
@@ -2664,6 +2664,51 @@
       "steam_checked_at": null
     },
     {
+      "id": 5503,
+      "name": "Batman: Arkham Knight",
+      "slug": "batman-arkham-knight",
+      "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagib.jpg",
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2015-06-23",
+      "release_ts": 1435017600,
+      "rating": 84.8,
+      "critic_rating": 91.8,
+      "total_rating": 88.3,
+      "total_rating_count": 1567,
+      "time_to_beat_hours": {
+        "hastily": 20.2,
+        "normally": 39.4,
+        "completely": 57.7
+      },
+      "similar_ids": [
+        501,
+        500,
+        2003,
+        3025
+      ],
+      "steam_app_id": "208650",
+      "steam_url": "https://store.steampowered.com/app/208650",
+      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 7344,
       "name": "Ori and the Blind Forest",
       "slug": "ori-and-the-blind-forest",
@@ -2694,51 +2739,6 @@
       "steam_app_id": "261570",
       "steam_url": "https://store.steampowered.com/app/261570",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 5503,
-      "name": "Batman: Arkham Knight",
-      "slug": "batman-arkham-knight",
-      "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagib.jpg",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2015-06-23",
-      "release_ts": 1435017600,
-      "rating": 84.8,
-      "critic_rating": 91.8,
-      "total_rating": 88.3,
-      "total_rating_count": 1566,
-      "time_to_beat_hours": {
-        "hastily": 20.2,
-        "normally": 39.4,
-        "completely": 57.7
-      },
-      "similar_ids": [
-        501,
-        500,
-        2003,
-        3025
-      ],
-      "steam_app_id": "208650",
-      "steam_url": "https://store.steampowered.com/app/208650",
-      "epic_url": "https://www.epicgames.com/store/p/batman-arkham-knight",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -2816,7 +2816,7 @@
       "rating": 90.3,
       "critic_rating": 93.7,
       "total_rating": 92.0,
-      "total_rating_count": 1517,
+      "total_rating_count": 1518,
       "time_to_beat_hours": {
         "hastily": 20.0,
         "normally": 38.8,
@@ -2866,7 +2866,7 @@
       "rating": 86.7,
       "critic_rating": 91.3,
       "total_rating": 89.0,
-      "total_rating_count": 1508,
+      "total_rating_count": 1509,
       "time_to_beat_hours": {
         "hastily": 10.6,
         "normally": 20.1,
@@ -2910,7 +2910,7 @@
       "rating": 87.3,
       "critic_rating": 92.8,
       "total_rating": 90.1,
-      "total_rating_count": 1482,
+      "total_rating_count": 1483,
       "time_to_beat_hours": {
         "hastily": 6.5,
         "normally": 12.9,
@@ -3000,7 +3000,7 @@
       "rating": 89.7,
       "critic_rating": 90.1,
       "total_rating": 89.9,
-      "total_rating_count": 1448,
+      "total_rating_count": 1449,
       "time_to_beat_hours": {
         "hastily": 21.8,
         "normally": 41.6,
@@ -3047,7 +3047,7 @@
       "rating": 79.5,
       "critic_rating": 83.9,
       "total_rating": 81.7,
-      "total_rating_count": 1426,
+      "total_rating_count": 1427,
       "time_to_beat_hours": {
         "normally": 17.9,
         "completely": 56.7
@@ -3326,7 +3326,7 @@
       "rating": 82.4,
       "critic_rating": 77.6,
       "total_rating": 80.0,
-      "total_rating_count": 1345,
+      "total_rating_count": 1347,
       "time_to_beat_hours": {
         "hastily": 11.0,
         "normally": 14.1,
@@ -3460,7 +3460,7 @@
       "rating": 87.9,
       "critic_rating": null,
       "total_rating": 87.9,
-      "total_rating_count": 1275,
+      "total_rating_count": 1277,
       "time_to_beat_hours": null,
       "similar_ids": [
         740
@@ -3591,10 +3591,10 @@
       ],
       "release_date": "2015-07-06",
       "release_ts": 1436140800,
-      "rating": 81.5,
+      "rating": 81.4,
       "critic_rating": 88.7,
       "total_rating": 85.1,
-      "total_rating_count": 1258,
+      "total_rating_count": 1260,
       "time_to_beat_hours": {
         "hastily": 117.0,
         "normally": 115.8,
@@ -3865,7 +3865,7 @@
       "rating": 88.2,
       "critic_rating": 90.3,
       "total_rating": 89.2,
-      "total_rating_count": 1228,
+      "total_rating_count": 1229,
       "time_to_beat_hours": {
         "hastily": 11.2,
         "normally": 14.5,
@@ -4036,7 +4036,7 @@
       "rating": 81.7,
       "critic_rating": 89.1,
       "total_rating": 85.4,
-      "total_rating_count": 1205,
+      "total_rating_count": 1206,
       "time_to_beat_hours": {
         "hastily": 3.0,
         "normally": 810.5,
@@ -4130,7 +4130,7 @@
       "rating": 73.1,
       "critic_rating": 81.1,
       "total_rating": 77.1,
-      "total_rating_count": 1200,
+      "total_rating_count": 1201,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 36.8,
@@ -4317,7 +4317,7 @@
       "rating": 86.8,
       "critic_rating": 89.4,
       "total_rating": 88.1,
-      "total_rating_count": 1158,
+      "total_rating_count": 1159,
       "time_to_beat_hours": {
         "hastily": 16.0,
         "normally": 25.0,
@@ -4359,7 +4359,7 @@
       "rating": 84.0,
       "critic_rating": 85.2,
       "total_rating": 84.6,
-      "total_rating_count": 1157,
+      "total_rating_count": 1158,
       "time_to_beat_hours": {
         "hastily": 6.9,
         "normally": 10.9,
@@ -4718,6 +4718,56 @@
       "steam_checked_at": null
     },
     {
+      "id": 1879,
+      "name": "Terraria",
+      "slug": "terraria",
+      "summary": "Terraria is a 2D sandbox action-adventure game with platforming and role-playing elements. Players create a character and are placed in a procedurally generated world where they mine resources, craft equipment, build structures, and fight enemies. Progression is driven by defeating bosses that unlock new tiers of items, biomes, and challenges. The game features a class system based on equipped gear, NPC recruitment tied to achievements, and supports both single-player and multiplayer modes. Terraria also includes official modding support through the tModLoader framework.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaamg.jpg",
+      "genres": [
+        "Platform",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "linux",
+        "windows",
+        "mac"
+      ],
+      "release_date": "2011-05-16",
+      "release_ts": 1305504000,
+      "rating": 82.4,
+      "critic_rating": 81.0,
+      "total_rating": 81.7,
+      "total_rating_count": 1095,
+      "time_to_beat_hours": {
+        "hastily": 28.8,
+        "normally": 69.9,
+        "completely": 702.0
+      },
+      "similar_ids": [
+        3225,
+        1164,
+        3042
+      ],
+      "steam_app_id": "105600",
+      "steam_url": "https://store.steampowered.com/app/105600",
+      "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 3042,
       "name": "Dying Light",
       "slug": "dying-light",
@@ -4754,56 +4804,6 @@
       ],
       "steam_app_id": "239140",
       "steam_url": "https://store.steampowered.com/app/239140",
-      "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1879,
-      "name": "Terraria",
-      "slug": "terraria",
-      "summary": "Terraria is a 2D sandbox action-adventure game with platforming and role-playing elements. Players create a character and are placed in a procedurally generated world where they mine resources, craft equipment, build structures, and fight enemies. Progression is driven by defeating bosses that unlock new tiers of items, biomes, and challenges. The game features a class system based on equipped gear, NPC recruitment tied to achievements, and supports both single-player and multiplayer modes. Terraria also includes official modding support through the tModLoader framework.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaamg.jpg",
-      "genres": [
-        "Platform",
-        "Role-playing (RPG)",
-        "Simulator",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "linux",
-        "windows",
-        "mac"
-      ],
-      "release_date": "2011-05-16",
-      "release_ts": 1305504000,
-      "rating": 82.4,
-      "critic_rating": 81.0,
-      "total_rating": 81.7,
-      "total_rating_count": 1094,
-      "time_to_beat_hours": {
-        "hastily": 28.8,
-        "normally": 69.9,
-        "completely": 702.0
-      },
-      "similar_ids": [
-        3225,
-        1164,
-        3042
-      ],
-      "steam_app_id": "105600",
-      "steam_url": "https://store.steampowered.com/app/105600",
       "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
@@ -5153,7 +5153,7 @@
       "rating": 92.1,
       "critic_rating": 87.0,
       "total_rating": 89.5,
-      "total_rating_count": 1041,
+      "total_rating_count": 1046,
       "time_to_beat_hours": {
         "hastily": 28.5,
         "normally": 41.7,
@@ -5369,7 +5369,7 @@
       "rating": 83.6,
       "critic_rating": 87.0,
       "total_rating": 85.3,
-      "total_rating_count": 1028,
+      "total_rating_count": 1029,
       "time_to_beat_hours": {
         "hastily": 1.1,
         "normally": 2.5,
@@ -5869,7 +5869,7 @@
       "rating": 85.8,
       "critic_rating": 84.4,
       "total_rating": 85.1,
-      "total_rating_count": 938,
+      "total_rating_count": 939,
       "time_to_beat_hours": {
         "hastily": 36.4,
         "normally": 62.1,
@@ -6098,7 +6098,7 @@
       "rating": 89.1,
       "critic_rating": null,
       "total_rating": 89.1,
-      "total_rating_count": 917,
+      "total_rating_count": 918,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 46.7,
@@ -6951,7 +6951,7 @@
       "rating": 92.8,
       "critic_rating": 77.3,
       "total_rating": 85.1,
-      "total_rating_count": 845,
+      "total_rating_count": 846,
       "time_to_beat_hours": {
         "hastily": 17.4,
         "normally": 18.8,
@@ -7399,7 +7399,7 @@
       "rating": 78.9,
       "critic_rating": 90.5,
       "total_rating": 84.7,
-      "total_rating_count": 791,
+      "total_rating_count": 792,
       "time_to_beat_hours": {
         "hastily": 357.0,
         "normally": 1506.6,
@@ -7575,7 +7575,7 @@
       "rating": 76.4,
       "critic_rating": 81.3,
       "total_rating": 78.9,
-      "total_rating_count": 777,
+      "total_rating_count": 778,
       "time_to_beat_hours": {
         "normally": 38.2,
         "completely": 43.0
@@ -7623,7 +7623,7 @@
       "rating": 80.7,
       "critic_rating": 77.7,
       "total_rating": 79.2,
-      "total_rating_count": 772,
+      "total_rating_count": 773,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 3.6,
@@ -8022,7 +8022,7 @@
       "rating": 76.8,
       "critic_rating": 77.2,
       "total_rating": 77.0,
-      "total_rating_count": 740,
+      "total_rating_count": 741,
       "time_to_beat_hours": {
         "hastily": 4.6,
         "normally": 6.0,
@@ -8072,7 +8072,7 @@
       "rating": 90.0,
       "critic_rating": 91.0,
       "total_rating": 90.5,
-      "total_rating_count": 740,
+      "total_rating_count": 741,
       "time_to_beat_hours": {
         "completely": 70.0
       },
@@ -8080,6 +8080,49 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": null,
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 136625,
+      "name": "Hogwarts Legacy",
+      "slug": "hogwarts-legacy",
+      "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2023-02-10",
+      "release_ts": 1675987200,
+      "rating": 78.7,
+      "critic_rating": 84.9,
+      "total_rating": 81.8,
+      "total_rating_count": 728,
+      "time_to_beat_hours": {
+        "hastily": 24.0,
+        "normally": 52.5,
+        "completely": 81.3
+      },
+      "similar_ids": [
+        135994,
+        115289
+      ],
+      "steam_app_id": "990080",
+      "steam_url": "https://store.steampowered.com/app/990080",
+      "epic_url": "https://store.epicgames.com/en-US/p/hogwarts-legacy",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8135,49 +8178,6 @@
       "steam_checked_at": null
     },
     {
-      "id": 136625,
-      "name": "Hogwarts Legacy",
-      "slug": "hogwarts-legacy",
-      "summary": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2023-02-10",
-      "release_ts": 1675987200,
-      "rating": 78.7,
-      "critic_rating": 84.9,
-      "total_rating": 81.8,
-      "total_rating_count": 727,
-      "time_to_beat_hours": {
-        "hastily": 24.0,
-        "normally": 52.5,
-        "completely": 81.3
-      },
-      "similar_ids": [
-        135994,
-        115289
-      ],
-      "steam_app_id": "990080",
-      "steam_url": "https://store.steampowered.com/app/990080",
-      "epic_url": "https://store.epicgames.com/en-US/p/hogwarts-legacy",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
       "id": 132181,
       "name": "Resident Evil 4",
       "slug": "resident-evil-4--1",
@@ -8197,7 +8197,7 @@
       "rating": 90.1,
       "critic_rating": 94.5,
       "total_rating": 92.3,
-      "total_rating_count": 724,
+      "total_rating_count": 725,
       "time_to_beat_hours": {
         "hastily": 13.0,
         "normally": 20.2,
@@ -8550,7 +8550,7 @@
       "rating": 78.6,
       "critic_rating": 83.3,
       "total_rating": 80.9,
-      "total_rating_count": 698,
+      "total_rating_count": 699,
       "time_to_beat_hours": {
         "hastily": 468.5,
         "normally": 819.1,
@@ -8563,6 +8563,48 @@
       "steam_app_id": null,
       "steam_url": null,
       "epic_url": "https://store.epicgames.com/en-US/p/genshin-impact",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
+      "id": 1277,
+      "name": "Plants vs. Zombies",
+      "slug": "plants-vs-zombies",
+      "summary": "Plants vs. Zombies is a tower defense game in which players protect their suburban home from waves of approaching zombies by placing various plants on a grid-based lawn. Each plant has a unique defensive function, from shooting projectiles to blocking or exploding, while different zombie types require specific strategies to defeat. The game spans five stages across daytime, nighttime, backyard pool, fog, and rooftop settings, with additional puzzle, mini-game, and survival modes.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69id.jpg",
+      "genres": [
+        "Puzzle",
+        "Real Time Strategy (RTS)",
+        "Strategy",
+        "Tactical"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "release_date": "2009-05-05",
+      "release_ts": 1241481600,
+      "rating": 78.7,
+      "critic_rating": 70.9,
+      "total_rating": 74.8,
+      "total_rating_count": 696,
+      "time_to_beat_hours": {
+        "normally": 14.0,
+        "completely": 52.3
+      },
+      "similar_ids": [],
+      "steam_app_id": null,
+      "steam_url": null,
+      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8611,48 +8653,6 @@
       "steam_app_id": "282140",
       "steam_url": "https://store.steampowered.com/app/282140",
       "epic_url": "https://www.epicgames.com/store/p/soma",
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 1277,
-      "name": "Plants vs. Zombies",
-      "slug": "plants-vs-zombies",
-      "summary": "Plants vs. Zombies is a tower defense game in which players protect their suburban home from waves of approaching zombies by placing various plants on a grid-based lawn. Each plant has a unique defensive function, from shooting projectiles to blocking or exploding, while different zombie types require specific strategies to defeat. The game spans five stages across daytime, nighttime, backyard pool, fog, and rooftop settings, with additional puzzle, mini-game, and survival modes.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69id.jpg",
-      "genres": [
-        "Puzzle",
-        "Real Time Strategy (RTS)",
-        "Strategy",
-        "Tactical"
-      ],
-      "platforms": [
-        "windows",
-        "mac"
-      ],
-      "release_date": "2009-05-05",
-      "release_ts": 1241481600,
-      "rating": 78.8,
-      "critic_rating": 70.9,
-      "total_rating": 74.9,
-      "total_rating_count": 695,
-      "time_to_beat_hours": {
-        "normally": 14.0,
-        "completely": 52.3
-      },
-      "similar_ids": [],
-      "steam_app_id": null,
-      "steam_url": null,
-      "epic_url": null,
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -8864,7 +8864,7 @@
       "rating": 71.7,
       "critic_rating": 73.8,
       "total_rating": 72.8,
-      "total_rating_count": 685,
+      "total_rating_count": 686,
       "time_to_beat_hours": {
         "hastily": 31.0,
         "normally": 77.0,
@@ -8974,6 +8974,49 @@
       "steam_checked_at": null
     },
     {
+      "id": 25657,
+      "name": "Destiny 2",
+      "slug": "destiny-2",
+      "summary": "Dive into the world of Destiny 2 to explore the mysteries of the solar system and experience responsive first-person shooter combat. Unlock powerful elemental abilities and collect unique gear to customize your Guardian's look and playstyle. Enjoy Destiny 2’s cinematic story, challenging co-op missions, and a variety of PvP modes alone or with friends. Download for free today and write your legend in the stars.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc89g.jpg",
+      "genres": [
+        "Shooter",
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2017-09-06",
+      "release_ts": 1504656000,
+      "rating": 74.4,
+      "critic_rating": 82.4,
+      "total_rating": 78.4,
+      "total_rating_count": 669,
+      "time_to_beat_hours": {
+        "hastily": 5.0,
+        "normally": 10.5,
+        "completely": 10.0
+      },
+      "similar_ids": [
+        17447
+      ],
+      "steam_app_id": "1085660",
+      "steam_url": "https://store.steampowered.com/app/1085660",
+      "epic_url": "https://www.epicgames.com/store/p/destiny-2",
+      "has_demo": null,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": null,
+      "summary_zh": null,
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": null
+    },
+    {
       "id": 36952,
       "name": "Wolfenstein II: The New Colossus",
       "slug": "wolfenstein-ii-the-new-colossus",
@@ -9006,49 +9049,6 @@
       "steam_app_id": "612880",
       "steam_url": "https://store.steampowered.com/app/612880",
       "epic_url": null,
-      "has_demo": null,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": null,
-      "summary_zh": null,
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": null
-    },
-    {
-      "id": 25657,
-      "name": "Destiny 2",
-      "slug": "destiny-2",
-      "summary": "Dive into the world of Destiny 2 to explore the mysteries of the solar system and experience responsive first-person shooter combat. Unlock powerful elemental abilities and collect unique gear to customize your Guardian's look and playstyle. Enjoy Destiny 2’s cinematic story, challenging co-op missions, and a variety of PvP modes alone or with friends. Download for free today and write your legend in the stars.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc89g.jpg",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2017-09-06",
-      "release_ts": 1504656000,
-      "rating": 74.4,
-      "critic_rating": 82.4,
-      "total_rating": 78.4,
-      "total_rating_count": 668,
-      "time_to_beat_hours": {
-        "hastily": 5.0,
-        "normally": 10.5,
-        "completely": 10.0
-      },
-      "similar_ids": [
-        17447
-      ],
-      "steam_app_id": "1085660",
-      "steam_url": "https://store.steampowered.com/app/1085660",
-      "epic_url": "https://www.epicgames.com/store/p/destiny-2",
       "has_demo": null,
       "demo_appid": null,
       "demo_url": null,
@@ -9214,7 +9214,7 @@
       "rating": 89.0,
       "critic_rating": 90.5,
       "total_rating": 89.8,
-      "total_rating_count": 389,
+      "total_rating_count": 390,
       "time_to_beat_hours": {
         "hastily": 7.6,
         "normally": 13.1,
@@ -9257,7 +9257,7 @@
       "rating": 75.5,
       "critic_rating": 78.5,
       "total_rating": 77.0,
-      "total_rating_count": 374,
+      "total_rating_count": 375,
       "time_to_beat_hours": {
         "hastily": 2.0,
         "normally": 13.5,
@@ -9389,7 +9389,7 @@
       "rating": 86.6,
       "critic_rating": 85.0,
       "total_rating": 85.8,
-      "total_rating_count": 329,
+      "total_rating_count": 330,
       "time_to_beat_hours": {
         "hastily": 9.0,
         "normally": 9.5,
@@ -9477,7 +9477,7 @@
       "rating": 90.5,
       "critic_rating": 86.6,
       "total_rating": 88.5,
-      "total_rating_count": 311,
+      "total_rating_count": 312,
       "time_to_beat_hours": {
         "hastily": 10.7,
         "normally": 18.1,
@@ -9775,7 +9775,7 @@
       "rating": 87.0,
       "critic_rating": 89.3,
       "total_rating": 88.2,
-      "total_rating_count": 250,
+      "total_rating_count": 251,
       "time_to_beat_hours": {
         "hastily": 16.7,
         "normally": 29.4,
@@ -9859,7 +9859,7 @@
       "rating": 81.1,
       "critic_rating": 82.9,
       "total_rating": 82.0,
-      "total_rating_count": 227,
+      "total_rating_count": 228,
       "time_to_beat_hours": {
         "hastily": 14.0,
         "normally": 16.9,
@@ -9883,6 +9883,48 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798746123
+    },
+    {
+      "id": 277143,
+      "name": "The Last of Us Part II Remastered",
+      "slug": "the-last-of-us-part-ii-remastered",
+      "summary": "Experience the winner of over 300 Game of the Year awards now with an array of technical enhancements that make The Last of Us Part Il Remastered the definitive way to play Ellie and Abby's critically acclaimed story.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gr.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-01-19",
+      "release_ts": 1705622400,
+      "rating": 92.0,
+      "critic_rating": 87.2,
+      "total_rating": 89.6,
+      "total_rating_count": 227,
+      "time_to_beat_hours": {
+        "hastily": 19.2,
+        "normally": 25.4,
+        "completely": 39.8
+      },
+      "similar_ids": [
+        37016
+      ],
+      "steam_app_id": "2531310",
+      "steam_url": "https://store.steampowered.com/app/2531310",
+      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-ii-remastered",
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
+      "summary_zh": "體驗這個榮獲超過300項年度最佳遊戲獎項肯定的作品，現已登陸PC。透過強化的圖形效果、Roguelike生存體驗「浴血無歸」等遊戲模式以及更多其他內容，探索艾莉和艾比的故事。",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798660152
     },
     {
       "id": 5574,
@@ -9932,48 +9974,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798660146
-    },
-    {
-      "id": 277143,
-      "name": "The Last of Us Part II Remastered",
-      "slug": "the-last-of-us-part-ii-remastered",
-      "summary": "Experience the winner of over 300 Game of the Year awards now with an array of technical enhancements that make The Last of Us Part Il Remastered the definitive way to play Ellie and Abby's critically acclaimed story.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gr.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-01-19",
-      "release_ts": 1705622400,
-      "rating": 92.0,
-      "critic_rating": 87.2,
-      "total_rating": 89.6,
-      "total_rating_count": 226,
-      "time_to_beat_hours": {
-        "hastily": 19.2,
-        "normally": 25.4,
-        "completely": 39.8
-      },
-      "similar_ids": [
-        37016
-      ],
-      "steam_app_id": "2531310",
-      "steam_url": "https://store.steampowered.com/app/2531310",
-      "epic_url": "https://store.epicgames.com/en-US/p/the-last-of-us-part-ii-remastered",
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
-      "summary_zh": "體驗這個榮獲超過300項年度最佳遊戲獎項肯定的作品，現已登陸PC。透過強化的圖形效果、Roguelike生存體驗「浴血無歸」等遊戲模式以及更多其他內容，探索艾莉和艾比的故事。",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798660152
     },
     {
       "id": 90558,
@@ -10241,7 +10241,7 @@
       "rating": 69.5,
       "critic_rating": 72.5,
       "total_rating": 71.0,
-      "total_rating_count": 178,
+      "total_rating_count": 179,
       "time_to_beat_hours": null,
       "similar_ids": [
         202956
@@ -10534,10 +10534,10 @@
       ],
       "release_date": "2025-03-20",
       "release_ts": 1742428800,
-      "rating": 73.0,
+      "rating": 72.6,
       "critic_rating": 85.0,
-      "total_rating": 79.0,
-      "total_rating_count": 161,
+      "total_rating": 78.8,
+      "total_rating_count": 162,
       "time_to_beat_hours": {
         "hastily": 15.0,
         "normally": 47.5,
@@ -10732,6 +10732,48 @@
       "steam_checked_at": 1798832553
     },
     {
+      "id": 314276,
+      "name": "Mafia: The Old Country",
+      "slug": "mafia-the-old-country",
+      "summary": "Mafia: The Old Country is a third-person action-adventure game set in early 1900s Sicily. It follows Enzo Favara, a former forced laborer who joins the Torrisi crime family in search of a better life and becomes involved in the violent world of organized crime.\n\nThe game follows a linear narrative structure and combines gunfights, knife combat, stealth, and exploration. Enzo travels across Sicilian towns and countryside on foot, horseback, and in period automobiles while carrying out assignments for the Torrisi family.",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9dq.jpg",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2025-08-07",
+      "release_ts": 1754524800,
+      "rating": 76.4,
+      "critic_rating": 77.8,
+      "total_rating": 77.1,
+      "total_rating_count": 149,
+      "time_to_beat_hours": {
+        "hastily": 11.6,
+        "normally": 12.8,
+        "completely": 21.7
+      },
+      "similar_ids": [
+        135994
+      ],
+      "steam_app_id": "1941540",
+      "steam_url": "https://store.steampowered.com/app/1941540",
+      "epic_url": null,
+      "has_demo": false,
+      "demo_appid": null,
+      "demo_url": null,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865",
+      "summary_zh": "《四海兄弟：故鄉》講述的是以1900年代西西里殘酷地下世界為背景的寫實粗獷黑幫故事，為大家揭開組織犯罪的起源。在這令人沉醉的第三人稱動作冒險遊戲中，化身為恩佐·法瓦拉奮力求生，證明自己是夠格的家族成員。",
+      "name_zh": "四海兄弟：故鄉",
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798918580
+    },
+    {
       "id": 252647,
       "name": "Persona 3 Reload",
       "slug": "persona-3-reload",
@@ -10771,7 +10813,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797956612
+      "steam_checked_at": 1798918584
     },
     {
       "id": 252476,
@@ -10812,49 +10854,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968872
-    },
-    {
-      "id": 314276,
-      "name": "Mafia: The Old Country",
-      "slug": "mafia-the-old-country",
-      "summary": "Mafia: The Old Country is a third-person action-adventure game set in early 1900s Sicily. It follows Enzo Favara, a former forced laborer who joins the Torrisi crime family in search of a better life and becomes involved in the violent world of organized crime.\n\nThe game follows a linear narrative structure and combines gunfights, knife combat, stealth, and exploration. Enzo travels across Sicilian towns and countryside on foot, horseback, and in period automobiles while carrying out assignments for the Torrisi family.",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9dq.jpg",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2025-08-07",
-      "release_ts": 1754524800,
-      "rating": 76.4,
-      "critic_rating": 77.8,
-      "total_rating": 77.1,
-      "total_rating_count": 148,
-      "time_to_beat_hours": {
-        "hastily": 11.6,
-        "normally": 12.8,
-        "completely": 21.7
-      },
-      "similar_ids": [
-        135994
-      ],
-      "steam_app_id": "1941540",
-      "steam_url": "https://store.steampowered.com/app/1941540",
-      "epic_url": null,
-      "has_demo": false,
-      "demo_appid": null,
-      "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865",
-      "summary_zh": "《四海兄弟：故鄉》講述的是以1900年代西西里殘酷地下世界為背景的寫實粗獷黑幫故事，為大家揭開組織犯罪的起源。在這令人沉醉的第三人稱動作冒險遊戲中，化身為恩佐·法瓦拉奮力求生，證明自己是夠格的家族成員。",
-      "name_zh": "四海兄弟：故鄉",
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1797968877
+      "steam_checked_at": 1798918588
     },
     {
       "id": 222343,
@@ -10900,7 +10900,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968882
+      "steam_checked_at": 1798918592
     },
     {
       "id": 125633,
@@ -10936,14 +10936,14 @@
       "has_demo": false,
       "demo_appid": null,
       "demo_url": null,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1797929664",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72efcb534db478c7d14997e7b08054942974ebc8/header_tchinese.jpg?t=1798107232",
       "summary_zh": "以帕衛爾大陸為舞台展開的開放世界動作冒險遊戲——《赤血沙漠》。 你將化身灰鬃的克里夫，踏上奪回失去的一切、並從迫近的威脅中拯救世界的旅程。 在遼闊的原野上馳騁、深入隱藏的古代遺跡、踏入神祕的「阿比斯」領域，在戰鬥、探索與發現之中，開創只屬於你的道路。",
       "name_zh": "赤血沙漠：強化版",
       "steam_review_desc": null,
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968897
+      "steam_checked_at": 1798918597
     },
     {
       "id": 149657,
@@ -10988,7 +10988,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968892
+      "steam_checked_at": 1798918601
     },
     {
       "id": 217590,
@@ -11026,7 +11026,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968887
+      "steam_checked_at": 1798918606
     },
     {
       "id": 127346,
@@ -11047,7 +11047,7 @@
       "rating": 73.9,
       "critic_rating": null,
       "total_rating": 73.9,
-      "total_rating_count": 133,
+      "total_rating_count": 134,
       "time_to_beat_hours": {
         "hastily": 17.0,
         "normally": 32.8,
@@ -11067,7 +11067,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968902
+      "steam_checked_at": 1798918610
     },
     {
       "id": 264410,
@@ -11107,7 +11107,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968912
+      "steam_checked_at": 1798918614
     },
     {
       "id": 191435,
@@ -11149,7 +11149,7 @@
       "steam_review_pct": null,
       "steam_review_count": null,
       "steam_reviews": [],
-      "steam_checked_at": 1797968907
+      "steam_checked_at": 1798918618
     },
     {
       "id": 228530,
@@ -11506,10 +11506,10 @@
       ],
       "release_date": "2025-05-30",
       "release_ts": 1748563200,
-      "rating": 79.2,
+      "rating": 78.2,
       "critic_rating": 85.2,
-      "total_rating": 82.2,
-      "total_rating_count": 114,
+      "total_rating": 81.7,
+      "total_rating_count": 116,
       "time_to_beat_hours": {
         "hastily": 10.0,
         "normally": 26.4,
@@ -11805,7 +11805,7 @@
       "rating": 79.8,
       "critic_rating": 81.3,
       "total_rating": 80.6,
-      "total_rating_count": 102,
+      "total_rating_count": 103,
       "time_to_beat_hours": {
         "hastily": 5.5,
         "normally": 6.0,
@@ -12362,6 +12362,46 @@
       "steam_checked_at": 1798227661
     },
     {
+      "id": 228539,
+      "name": "Banishers: Ghosts of New Eden",
+      "slug": "banishers-ghosts-of-new-eden",
+      "summary": "Hunt ghosts as two memorable characters in a story-driven Action-RPG where your decisions carry dramatic consequences. Torn between honoring your oath to the living and saving your departed partner, how far will you go for love?",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lmo.jpg",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "release_date": "2024-02-13",
+      "release_ts": 1707782400,
+      "rating": 75.9,
+      "critic_rating": 78.3,
+      "total_rating": 77.1,
+      "total_rating_count": 87,
+      "time_to_beat_hours": {
+        "hastily": 23.0,
+        "normally": 44.7,
+        "completely": 72.5
+      },
+      "similar_ids": [],
+      "steam_app_id": "1493640",
+      "steam_url": "https://store.steampowered.com/app/1493640",
+      "epic_url": "https://store.epicgames.com/en-US/p/banishers-ghosts-of-new-eden-f9e3f2",
+      "has_demo": true,
+      "demo_appid": "2856140",
+      "demo_url": "https://store.steampowered.com/app/2856140/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+      "summary_zh": "在此以劇情主導的動作 RPG 遊戲，您可扮演兩位精彩的人物，執行獵鬼任務，過程中所作的決定會引發戲劇性的後果。在實現對生者許下的諾言，以及救回逝去的夥伴這兩者之間，為了愛，您願意付出多少？",
+      "name_zh": null,
+      "steam_review_desc": null,
+      "steam_review_pct": null,
+      "steam_review_count": null,
+      "steam_reviews": [],
+      "steam_checked_at": 1798227672
+    },
+    {
       "id": 274920,
       "name": "Supermarket Simulator",
       "slug": "supermarket-simulator--3",
@@ -12400,46 +12440,6 @@
       "steam_review_count": null,
       "steam_reviews": [],
       "steam_checked_at": 1798227669
-    },
-    {
-      "id": 228539,
-      "name": "Banishers: Ghosts of New Eden",
-      "slug": "banishers-ghosts-of-new-eden",
-      "summary": "Hunt ghosts as two memorable characters in a story-driven Action-RPG where your decisions carry dramatic consequences. Torn between honoring your oath to the living and saving your departed partner, how far will you go for love?",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lmo.jpg",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "windows"
-      ],
-      "release_date": "2024-02-13",
-      "release_ts": 1707782400,
-      "rating": 75.9,
-      "critic_rating": 78.3,
-      "total_rating": 77.1,
-      "total_rating_count": 86,
-      "time_to_beat_hours": {
-        "hastily": 23.0,
-        "normally": 44.7,
-        "completely": 72.5
-      },
-      "similar_ids": [],
-      "steam_app_id": "1493640",
-      "steam_url": "https://store.steampowered.com/app/1493640",
-      "epic_url": "https://store.epicgames.com/en-US/p/banishers-ghosts-of-new-eden-f9e3f2",
-      "has_demo": true,
-      "demo_appid": "2856140",
-      "demo_url": "https://store.steampowered.com/app/2856140/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
-      "summary_zh": "在此以劇情主導的動作 RPG 遊戲，您可扮演兩位精彩的人物，執行獵鬼任務，過程中所作的決定會引發戲劇性的後果。在實現對生者許下的諾言，以及救回逝去的夥伴這兩者之間，為了愛，您願意付出多少？",
-      "name_zh": null,
-      "steam_review_desc": null,
-      "steam_review_pct": null,
-      "steam_review_count": null,
-      "steam_reviews": [],
-      "steam_checked_at": 1798227672
     },
     {
       "id": 279661,
